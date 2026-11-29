@@ -44,9 +44,11 @@ if (-not $NoModels) {
 if (-not $NoSkillLink) {
   # like install.sh: make /football-story available in Claude Code (a directory junction, no admin rights needed)
   $Skills = Join-Path $env:USERPROFILE '.claude\skills'; New-Item -ItemType Directory -Force -Path $Skills | Out-Null
-  $Dst = Join-Path $Skills 'football-story'; $Src = Join-Path $Root 'skills\football-story'
-  if (Test-Path $Dst) { $item = Get-Item $Dst -Force; if ($item.LinkType) { Remove-Item $Dst -Force } else { Write-Host "skip skill link: $Dst exists and is not a link" } }
-  if (-not (Test-Path $Dst)) { New-Item -ItemType Junction -Path $Dst -Target $Src | Out-Null; Say "linked /football-story -> $Src" }
+  foreach ($Name in @('football-story')) {   # /football-shorts has its own repo: github.com/nikolajtodorovic1-lab/football-shorts
+    $Dst = Join-Path $Skills $Name; $Src = Join-Path $Root "skills\$Name"
+    if (Test-Path $Dst) { $item = Get-Item $Dst -Force; if ($item.LinkType) { [System.IO.Directory]::Delete($Dst, $false) } else { Write-Host "skip skill link: $Dst exists and is not a link" } }
+    if (-not (Test-Path $Dst)) { New-Item -ItemType Junction -Path $Dst -Target $Src | Out-Null; Say "linked /$Name -> $Src" }
+  }
 }
 Say 'checking'
 & (Join-Path $Root 'fcs.cmd') doctor

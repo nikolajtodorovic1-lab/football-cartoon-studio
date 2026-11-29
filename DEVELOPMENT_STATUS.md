@@ -23,6 +23,10 @@ The first autoboard picked places and cast from single keywords ("landed in the 
 - Keyword fallback tightened to phrases (`flew to`, `landed in` but not `landed in the mud`); a keeper scene needs an explicit save/dive/fumble.
 Tested on a 4-scene shot-list script (lint clean, review sheet correct). On the existing stories, lint flags the airport scene and the 11× keeper shot in `wall_of_grunwald`. The two long stories have **not** been re-boarded or re-rendered with shot lines yet.
 
+## Shorts series (`fcs shorts`; the skill is its own repo: https://github.com/nikolajtodorovic1-lab/football-shorts)
+Cuts a finished video into 9:16 parts labelled "PART N", with the video centred over a blurred copy of itself. For our stories, every part ends at a scene end (chapter ends preferred). For any other MP4, every part ends at a voice pause, found in the speech band relative to the video's own speech level, with sentence-length pauses preferred.
+Tested on `lamine_yamal` (339 s -> 7 parts of 36-59 s, 50 s to render with NVENC): no spoken word crosses a cut, and parts 2-7 open on their own scene. Parts that start on a transition hold the first clean frame. Also tested on a renamed copy without scene data: 7 parts, every cut at a sentence end.
+
 ## Known issues / limits (honest)
 - **Autoboard is heuristic.** It produces a complete, valid storyboard, but story-telling quality depends on refining the key scenes (hook, goals, climax, ending) by hand or by Claude through the skill. Seen in `wall_of_grunwald` (unrefined on purpose): the keeper rule fires on every stadium sentence mentioning goals/penalties, so ~12 scenes reuse the same wide striker-vs-keeper setup; "landed in the mud" sent two childhood scenes to the airport; the bus parade became a street. Compare `kid_from_sao_miguel`, whose hook and ending were directed by hand.
 - SAPI fallback voice tested (word timings from the engine); Kokoro is the tested default.

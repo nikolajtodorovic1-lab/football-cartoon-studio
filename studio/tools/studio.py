@@ -15,6 +15,8 @@
   fcs final <story>                   join the scenes, add the mix, normalise loudness -> output/<story>.mp4
   fcs qc <story>                      quality report + contact sheet
   fcs build <story> [--preview]       all of the above in order (preview = silent animatic, no voice)
+  fcs shorts <story|video.mp4> [--max 60] [--min 25] [--parts N] [--title ".."] [--dry]
+                                      cut a finished video into a 9:16 Shorts series (Part 1, Part 2, ...)
 A <story> is a folder name under stories/ or a path.
 """
 import json, os, sys, subprocess, shutil, re, time
@@ -179,6 +181,11 @@ def main(argv):
         sd = story_path(args[0]); os.makedirs(sd, exist_ok=True); p = os.path.join(sd, 'story.json')
         if os.path.exists(p): raise SystemExit(f'{p} already exists')
         json.dump(TEMPLATE, open(p, 'w', encoding='utf8'), indent=1); print('created', p); return
+    if cmd == 'shorts':
+        import shorts
+        if not args: raise SystemExit('usage: fcs shorts <story | video.mp4> [--max 60] [--min 25] [--parts N] [--title "..."] [--dry]')
+        n = flag(args, 'parts')
+        shorts.run(args[0], float(flag(args, 'max', 60)), float(flag(args, 'min', 25)), flag(args, 'title'), int(n) if n else None, bool(flag(args, 'dry'))); return
     if cmd == 'autoboard':
         import autoboard
         sd = story_path(args[1]); os.makedirs(sd, exist_ok=True)
