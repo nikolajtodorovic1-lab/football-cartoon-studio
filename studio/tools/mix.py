@@ -18,6 +18,7 @@ ACT_MOOD = {'hook': 'epic', 'intro': 'calm', 'introduction': 'calm', 'background
 
 
 def db(x): return 10 ** (x / 20)
+def is_crowd(name): return name.startswith('crowd_') or name == 'applause'
 
 
 def load_audio(path):
@@ -114,9 +115,13 @@ def run(story_dir):
         a = load_audio(os.path.join(story_dir, v['file'])).mean(1)
         i = int(round(v['start'] * SR)); j = min(n, i + len(a)); vo[i:j] += a[:j - i]
     fx = np.zeros((n, 2), np.float32)
+    fxc = np.zeros((n, 2), np.float32)      # crowd bus: long broadband noise masks the voice, so it gets its own level and deeper ducking
     events = [((s['name'], s.get('dur')), s['at'], s.get('gain', 1.0)) for s in tl['audio']['sfx']]
     if A.get('auto_sfx', True):
-        events += auto_sfx(tl)
+        # an automatic roar/applause is dropped when the scene already has a crowd sound within 2 s (they stacked up)
+        crowd_at = [at for (nm, _), at, _ in events if is_crowd(nm)]
+        events += [e for e in auto_sfx(tl) if not (is_crowd(e[0][0] if isinstance(e[0], tuple) else e[0]) and not (e[0][0] if isinstance(e[0], tuple) else e[0]) == 'crowd_ambience'
+                                                     and any(abs(e[1] - t) < 2 for t in crowd_at))]
     missing = set()
     for name, at, g in events:
         nm, d = (name if isinstance(name, tuple) else (name, None))
@@ -128,7 +133,7 @@ def run(story_dir):
         if x.ndim == 1: x = x[:, None].repeat(2, 1)
         i = int(at * SR)
         if i < 0: x = x[-i:]; i = 0
-        j = min(n, i + len(x)); fx[i:j] += x[:j - i] * g
+        j = min(n, i + len(x)); (fxc if is_crowd(nm) else fx)[i:j] += x[:j - i] * g
     if missing:
         print('unknown sound effects (skipped, add a file to studio/assets/audio/sfx/ or fix the name):', ', '.join(sorted(missing)))
     # music
@@ -160,8 +165,9 @@ def run(story_dir):
         cur += (v - cur) * (att if v > cur else rel); sm[k] = cur
     env = np.interp(np.arange(n), np.arange(len(sm)) * 64, sm).astype(np.float32)
     duck = db(A['duck_db'] * env)
-    mixL = vo * db(A['voice_gain_db']) + fx[:, 0] * db(A['sfx_gain_db']) * (1 - .35 * env) + bed[:, 0] * db(A['music_gain_db']) * duck
-    mixR = vo * db(A['voice_gain_db']) + fx[:, 1] * db(A['sfx_gain_db']) * (1 - .35 * env) + bed[:, 1] * db(A['music_gain_db']) * duck
+    crowd = db(A['sfx_gain_db'] + A.get('crowd_gain_db', -6)) * (1 - A.get('crowd_duck', .65) * env)
+    mixL = vo * db(A['voice_gain_db']) + fx[:, 0] * db(A['sfx_gain_db']) * (1 - .35 * env) + fxc[:, 0] * crowd + bed[:, 0] * db(A['music_gain_db']) * duck
+    mixR = vo * db(A['voice_gain_db']) + fx[:, 1] * db(A['sfx_gain_db']) * (1 - .35 * env) + fxc[:, 1] * crowd + bed[:, 1] * db(A['music_gain_db']) * duck
     mix = np.stack([mixL, mixR], 1)
     peak = float(np.max(np.abs(mix))) or 1.0
     if peak > .89: mix *= .89 / peak           # never clip; final loudness is set by the 2-pass loudnorm at the mux

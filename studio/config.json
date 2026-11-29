@@ -5,7 +5,7 @@
   "style": { "charScale": 0.95, "dof": 1.0, "handheld": 4, "grain": 0.05, "vignette": 0.3, "flares": true, "captions": false, "watermark": "" },
   "voice": { "engine": "kokoro", "narrator": "am_michael", "dialogue_default": "am_adam", "speed": 1.0, "lang": "en-us", "align": "parakeet" },
   "timing": { "first_pad_in": 0.15, "pad_in": 0.2, "gap_same_speaker": 0.22, "gap_speaker_change": 0.38, "hold": 0.45, "min_scene": 2.4 },
-  "audio": { "sample_rate": 48000, "voice_gain_db": 0, "sfx_gain_db": -7, "music_gain_db": -17, "duck_db": -9, "lufs": -14, "true_peak": -1.5, "music_fade": 2.5 },
+  "audio": { "sample_rate": 48000, "voice_gain_db": 0, "sfx_gain_db": -7, "music_gain_db": -17, "crowd_gain_db": -6, "crowd_duck": 0.65, "duck_db": -9, "lufs": -14, "true_peak": -1.5, "music_fade": 2.5 },
   "qc": { "min_motion": 0.6, "min_luma_std": 6, "contact_cols": 6 },
   "paths": { "home": "%USERPROFILE%/.football-studio" }
 }
