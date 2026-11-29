@@ -1,0 +1,4497 @@
+{
+"b1b1c4e8e598f494": {
+"file": "audio/clips/b1b1c4e8e598f494.wav",
+"dur": 1.361,
+"words": [
+{
+"w": "One",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "kick",
+"s": 0.4,
+"e": 0.78
+},
+{
+"w": "left.",
+"s": 0.8,
+"e": 1.341
+}
+],
+"voice": "bm_george",
+"text": "One kick left.",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"2f7fb7e297ad442b": {
+"file": "audio/clips/2f7fb7e297ad442b.wav",
+"dur": 5.87,
+"words": [
+{
+"w": "If",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "Sam",
+"s": 0.16,
+"e": 0.74
+},
+{
+"w": "Okafor",
+"s": 0.76,
+"e": 1.34
+},
+{
+"w": "scores,",
+"s": 1.36,
+"e": 2.06
+},
+{
+"w": "Grunwald",
+"s": 2.08,
+"e": 2.78
+},
+{
+"w": "lose",
+"s": 2.8,
+"e": 3.02
+},
+{
+"w": "the",
+"s": 3.04,
+"e": 3.18
+},
+{
+"w": "final,",
+"s": 3.2,
+"e": 3.82
+},
+{
+"w": "and",
+"s": 3.84,
+"e": 3.98
+},
+{
+"w": "the",
+"s": 4.0,
+"e": 4.06
+},
+{
+"w": "club",
+"s": 4.08,
+"e": 4.38
+},
+{
+"w": "might",
+"s": 4.4,
+"e": 4.62
+},
+{
+"w": "disappear",
+"s": 4.64,
+"e": 5.26
+},
+{
+"w": "forever.",
+"s": 5.28,
+"e": 5.85
+}
+],
+"voice": "bm_george",
+"text": "If Sam Okafor scores, Grunwald lose the final, and the club might disappear forever.",
+"engine": "kokoro",
+"timing": "parakeet 12/14"
+},
+"38dd68b99b6121e5": {
+"file": "audio/clips/38dd68b99b6121e5.wav",
+"dur": 6.493,
+"words": [
+{
+"w": "Standing",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "in",
+"s": 0.48,
+"e": 0.62
+},
+{
+"w": "goal",
+"s": 0.64,
+"e": 1.1
+},
+{
+"w": "is",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "Ivan",
+"s": 1.28,
+"e": 1.66
+},
+{
+"w": "Petrov,",
+"s": 1.68,
+"e": 2.78
+},
+{
+"w": "a",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "man",
+"s": 2.96,
+"e": 3.18
+},
+{
+"w": "who",
+"s": 3.2,
+"e": 3.34
+},
+{
+"w": "had",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "never",
+"s": 3.52,
+"e": 3.74
+},
+{
+"w": "saved",
+"s": 3.76,
+"e": 4.14
+},
+{
+"w": "a",
+"s": 4.16,
+"e": 4.3
+},
+{
+"w": "penalty",
+"s": 4.32,
+"e": 4.94
+},
+{
+"w": "in",
+"s": 4.96,
+"e": 5.18
+},
+{
+"w": "his",
+"s": 5.2,
+"e": 5.42
+},
+{
+"w": "entire",
+"s": 5.44,
+"e": 5.82
+},
+{
+"w": "career.",
+"s": 5.84,
+"e": 6.473
+}
+],
+"voice": "bm_george",
+"text": "Standing in goal is Ivan Petrov, a man who had never saved a penalty in his entire career.",
+"engine": "kokoro",
+"timing": "parakeet 18/18"
+},
+"fa727aa6a43d5822": {
+"file": "audio/clips/fa727aa6a43d5822.wav",
+"dur": 4.892,
+"words": [
+{
+"w": "How",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "did",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "a",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "fish",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "market",
+"s": 0.88,
+"e": 1.26
+},
+{
+"w": "worker",
+"s": 1.28,
+"e": 1.74
+},
+{
+"w": "end",
+"s": 1.76,
+"e": 1.98
+},
+{
+"w": "up",
+"s": 2.0,
+"e": 2.22
+},
+{
+"w": "here,",
+"s": 2.24,
+"e": 2.7
+},
+{
+"w": "with",
+"s": 2.72,
+"e": 2.94
+},
+{
+"w": "a",
+"s": 2.96,
+"e": 3.1
+},
+{
+"w": "whole",
+"s": 3.12,
+"e": 3.42
+},
+{
+"w": "city",
+"s": 3.44,
+"e": 3.74
+},
+{
+"w": "on",
+"s": 3.76,
+"e": 3.98
+},
+{
+"w": "his",
+"s": 4.0,
+"e": 4.22
+},
+{
+"w": "shoulders?",
+"s": 4.24,
+"e": 4.872
+}
+],
+"voice": "bm_george",
+"text": "How did a fish market worker end up here, with a whole city on his shoulders?",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"3eaa383938c1cd97": {
+"file": "audio/clips/3eaa383938c1cd97.wav",
+"dur": 4.955,
+"words": [
+{
+"w": "Ivan",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "grew",
+"s": 0.48,
+"e": 0.7
+},
+{
+"w": "up",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "in",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "a",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "cold",
+"s": 1.2,
+"e": 1.66
+},
+{
+"w": "harbour",
+"s": 1.68,
+"e": 2.14
+},
+{
+"w": "town,",
+"s": 2.16,
+"e": 2.7
+},
+{
+"w": "where",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "the",
+"s": 2.88,
+"e": 3.1
+},
+{
+"w": "wind",
+"s": 3.12,
+"e": 3.5
+},
+{
+"w": "never",
+"s": 3.52,
+"e": 3.82
+},
+{
+"w": "stopped",
+"s": 3.84,
+"e": 4.3
+},
+{
+"w": "blowing.",
+"s": 4.32,
+"e": 4.935
+}
+],
+"voice": "bm_george",
+"text": "Ivan grew up in a cold harbour town, where the wind never stopped blowing.",
+"engine": "kokoro",
+"timing": "parakeet 13/14"
+},
+"6df1dfccc4682b06": {
+"file": "audio/clips/6df1dfccc4682b06.wav",
+"dur": 6.031,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "2012",
+"s": 0.24,
+"e": 1.42
+},
+{
+"w": "he",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "was",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "the",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "tallest",
+"s": 2.08,
+"e": 2.54
+},
+{
+"w": "kid",
+"s": 2.56,
+"e": 2.86
+},
+{
+"w": "in",
+"s": 2.88,
+"e": 3.02
+},
+{
+"w": "his",
+"s": 3.04,
+"e": 3.26
+},
+{
+"w": "school,",
+"s": 3.28,
+"e": 3.9
+},
+{
+"w": "so",
+"s": 3.92,
+"e": 4.14
+},
+{
+"w": "everybody",
+"s": 4.16,
+"e": 4.62
+},
+{
+"w": "pushed",
+"s": 4.64,
+"e": 5.02
+},
+{
+"w": "him",
+"s": 5.04,
+"e": 5.18
+},
+{
+"w": "into",
+"s": 5.2,
+"e": 5.42
+},
+{
+"w": "goal.",
+"s": 5.44,
+"e": 6.011
+}
+],
+"voice": "bm_george",
+"text": "In 2012 he was the tallest kid in his school, so everybody pushed him into goal.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"d18cecf9aad46c16": {
+"file": "audio/clips/d18cecf9aad46c16.wav",
+"dur": 1.878,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "hated",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "it",
+"s": 0.64,
+"e": 1.02
+},
+{
+"w": "at",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "first.",
+"s": 1.28,
+"e": 1.858
+}
+],
+"voice": "bm_george",
+"text": "He hated it at first.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"c0df9e6ecb5d9eec": {
+"file": "audio/clips/c0df9e6ecb5d9eec.wav",
+"dur": 5.003,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "he",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "dived",
+"s": 0.4,
+"e": 0.78
+},
+{
+"w": "for",
+"s": 0.8,
+"e": 0.94
+},
+{
+"w": "his",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "first",
+"s": 1.2,
+"e": 1.42
+},
+{
+"w": "save,",
+"s": 1.44,
+"e": 2.3
+},
+{
+"w": "landed",
+"s": 2.32,
+"e": 2.7
+},
+{
+"w": "in",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "the",
+"s": 2.88,
+"e": 2.94
+},
+{
+"w": "mud,",
+"s": 2.96,
+"e": 3.5
+},
+{
+"w": "and",
+"s": 3.52,
+"e": 3.66
+},
+{
+"w": "laughed",
+"s": 3.68,
+"e": 4.14
+},
+{
+"w": "for",
+"s": 4.16,
+"e": 4.3
+},
+{
+"w": "an",
+"s": 4.32,
+"e": 4.46
+},
+{
+"w": "hour.",
+"s": 4.48,
+"e": 4.983
+}
+],
+"voice": "bm_george",
+"text": "Then he dived for his first save, landed in the mud, and laughed for an hour.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"16c4d7739b13c20b": {
+"file": "audio/clips/16c4d7739b13c20b.wav",
+"dur": 4.851,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "mother",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "washed",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "his",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "muddy",
+"s": 1.04,
+"e": 1.5
+},
+{
+"w": "kit",
+"s": 1.52,
+"e": 1.98
+},
+{
+"w": "every",
+"s": 2.0,
+"e": 2.3
+},
+{
+"w": "single",
+"s": 2.32,
+"e": 2.7
+},
+{
+"w": "night",
+"s": 2.72,
+"e": 3.34
+},
+{
+"w": "without",
+"s": 3.36,
+"e": 3.82
+},
+{
+"w": "one",
+"s": 3.84,
+"e": 4.06
+},
+{
+"w": "complaint.",
+"s": 4.08,
+"e": 4.831
+}
+],
+"voice": "bm_george",
+"text": "His mother washed his muddy kit every single night without one complaint.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"a8920eef08df3c98": {
+"file": "audio/clips/a8920eef08df3c98.wav",
+"dur": 3.814,
+"words": [
+{
+"w": "If",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "you",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "are",
+"s": 0.4,
+"e": 0.46
+},
+{
+"w": "going",
+"s": 0.48,
+"e": 0.62
+},
+{
+"w": "to",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "fall",
+"s": 0.8,
+"e": 1.18
+},
+{
+"w": "down,",
+"s": 1.2,
+"e": 1.66
+},
+{
+"w": "at",
+"s": 1.68,
+"e": 1.82
+},
+{
+"w": "least",
+"s": 1.84,
+"e": 2.06
+},
+{
+"w": "fall",
+"s": 2.08,
+"e": 2.46
+},
+{
+"w": "down",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "for",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "something",
+"s": 2.88,
+"e": 3.18
+},
+{
+"w": "you",
+"s": 3.2,
+"e": 3.34
+},
+{
+"w": "love.",
+"s": 3.36,
+"e": 3.794
+}
+],
+"voice": "af_heart",
+"text": "If you are going to fall down, at least fall down for something you love.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"acd6cdff46aed6cf": {
+"file": "audio/clips/acd6cdff46aed6cf.wav",
+"dur": 2.96,
+"words": [
+{
+"w": "But",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "talent",
+"s": 0.24,
+"e": 0.78
+},
+{
+"w": "alone",
+"s": 0.8,
+"e": 1.26
+},
+{
+"w": "does",
+"s": 1.28,
+"e": 1.58
+},
+{
+"w": "not",
+"s": 1.6,
+"e": 1.82
+},
+{
+"w": "pay",
+"s": 1.84,
+"e": 2.14
+},
+{
+"w": "the",
+"s": 2.16,
+"e": 2.3
+},
+{
+"w": "bills.",
+"s": 2.32,
+"e": 2.94
+}
+],
+"voice": "bm_george",
+"text": "But talent alone does not pay the bills.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"efd2d15f5eaa20b8": {
+"file": "audio/clips/efd2d15f5eaa20b8.wav",
+"dur": 6.281,
+"words": [
+{
+"w": "At",
+"s": 0.0,
+"e": 0.5
+},
+{
+"w": "nineteen,",
+"s": 0.52,
+"e": 1.02
+},
+{
+"w": "Ivan",
+"s": 1.04,
+"e": 1.58
+},
+{
+"w": "worked",
+"s": 1.6,
+"e": 1.82
+},
+{
+"w": "nights",
+"s": 1.84,
+"e": 2.14
+},
+{
+"w": "at",
+"s": 2.16,
+"e": 2.3
+},
+{
+"w": "the",
+"s": 2.32,
+"e": 2.38
+},
+{
+"w": "fish",
+"s": 2.4,
+"e": 2.7
+},
+{
+"w": "market",
+"s": 2.72,
+"e": 3.26
+},
+{
+"w": "and",
+"s": 3.28,
+"e": 3.5
+},
+{
+"w": "trained",
+"s": 3.52,
+"e": 3.98
+},
+{
+"w": "in",
+"s": 4.0,
+"e": 4.06
+},
+{
+"w": "the",
+"s": 4.08,
+"e": 4.22
+},
+{
+"w": "mornings",
+"s": 4.24,
+"e": 4.7
+},
+{
+"w": "with",
+"s": 4.72,
+"e": 4.94
+},
+{
+"w": "tiny",
+"s": 4.96,
+"e": 5.5
+},
+{
+"w": "Grunwald.",
+"s": 5.52,
+"e": 6.261
+}
+],
+"voice": "bm_george",
+"text": "At nineteen, Ivan worked nights at the fish market and trained in the mornings with tiny Grunwald.",
+"engine": "kokoro",
+"timing": "parakeet 16/17"
+},
+"10ec5af2c9b8067a": {
+"file": "audio/clips/10ec5af2c9b8067a.wav",
+"dur": 6.103,
+"words": [
+{
+"w": "Grunwald",
+"s": 0.0,
+"e": 0.7
+},
+{
+"w": "was",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "a",
+"s": 0.88,
+"e": 0.94
+},
+{
+"w": "club",
+"s": 0.96,
+"e": 1.26
+},
+{
+"w": "with",
+"s": 1.28,
+"e": 1.5
+},
+{
+"w": "no",
+"s": 1.52,
+"e": 1.74
+},
+{
+"w": "money,",
+"s": 1.76,
+"e": 2.38
+},
+{
+"w": "an",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "old",
+"s": 2.56,
+"e": 2.86
+},
+{
+"w": "stadium,",
+"s": 2.88,
+"e": 3.66
+},
+{
+"w": "and",
+"s": 3.68,
+"e": 3.9
+},
+{
+"w": "fans",
+"s": 3.92,
+"e": 4.46
+},
+{
+"w": "who",
+"s": 4.48,
+"e": 4.7
+},
+{
+"w": "never",
+"s": 4.72,
+"e": 4.94
+},
+{
+"w": "stopped",
+"s": 4.96,
+"e": 5.5
+},
+{
+"w": "believing.",
+"s": 5.52,
+"e": 6.083
+}
+],
+"voice": "bm_george",
+"text": "Grunwald was a club with no money, an old stadium, and fans who never stopped believing.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"d07a1930b500d369": {
+"file": "audio/clips/d07a1930b500d369.wav",
+"dur": 5.227,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "one",
+"s": 0.4,
+"e": 0.62
+},
+{
+"w": "evening,",
+"s": 0.64,
+"e": 1.26
+},
+{
+"w": "the",
+"s": 1.28,
+"e": 1.42
+},
+{
+"w": "club",
+"s": 1.44,
+"e": 1.82
+},
+{
+"w": "president",
+"s": 1.84,
+"e": 2.38
+},
+{
+"w": "called",
+"s": 2.4,
+"e": 2.7
+},
+{
+"w": "the",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "whole",
+"s": 2.88,
+"e": 3.26
+},
+{
+"w": "team",
+"s": 3.28,
+"e": 3.74
+},
+{
+"w": "into",
+"s": 3.76,
+"e": 3.98
+},
+{
+"w": "the",
+"s": 4.0,
+"e": 4.22
+},
+{
+"w": "dressing",
+"s": 4.24,
+"e": 4.7
+},
+{
+"w": "room.",
+"s": 4.72,
+"e": 5.207
+}
+],
+"voice": "bm_george",
+"text": "Then one evening, the club president called the whole team into the dressing room.",
+"engine": "kokoro",
+"timing": "parakeet 14/14"
+},
+"4f1cf7983c50c57f": {
+"file": "audio/clips/4f1cf7983c50c57f.wav",
+"dur": 3.882,
+"words": [
+{
+"w": "I",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "am",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "sorry.",
+"s": 0.4,
+"e": 0.86
+},
+{
+"w": "If",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "we",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "do",
+"s": 1.2,
+"e": 1.26
+},
+{
+"w": "not",
+"s": 1.28,
+"e": 1.42
+},
+{
+"w": "win",
+"s": 1.44,
+"e": 1.66
+},
+{
+"w": "something",
+"s": 1.68,
+"e": 1.98
+},
+{
+"w": "this",
+"s": 2.0,
+"e": 2.22
+},
+{
+"w": "season,",
+"s": 2.24,
+"e": 2.62
+},
+{
+"w": "the",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "club",
+"s": 2.8,
+"e": 3.1
+},
+{
+"w": "will",
+"s": 3.12,
+"e": 3.26
+},
+{
+"w": "close.",
+"s": 3.28,
+"e": 3.862
+}
+],
+"voice": "bm_daniel",
+"text": "I am sorry. If we do not win something this season, the club will close.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"c42395d74519a62f": {
+"file": "audio/clips/c42395d74519a62f.wav",
+"dur": 2.805,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "players",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "looked",
+"s": 0.72,
+"e": 1.18
+},
+{
+"w": "at",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "each",
+"s": 1.36,
+"e": 1.74
+},
+{
+"w": "other",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "in",
+"s": 1.92,
+"e": 2.14
+},
+{
+"w": "shock.",
+"s": 2.16,
+"e": 2.785
+}
+],
+"voice": "bm_george",
+"text": "The players looked at each other in shock.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"153f516d6e607460": {
+"file": "audio/clips/153f516d6e607460.wav",
+"dur": 2.116,
+"words": [
+{
+"w": "Ivan",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "just",
+"s": 0.56,
+"e": 0.78
+},
+{
+"w": "stared",
+"s": 0.8,
+"e": 1.18
+},
+{
+"w": "at",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "his",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "gloves.",
+"s": 1.52,
+"e": 2.096
+}
+],
+"voice": "bm_george",
+"text": "Ivan just stared at his gloves.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"73a900ef31b469ee": {
+"file": "audio/clips/73a900ef31b469ee.wav",
+"dur": 1.86,
+"words": [
+{
+"w": "So",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "Ivan",
+"s": 0.24,
+"e": 0.78
+},
+{
+"w": "made",
+"s": 0.8,
+"e": 0.94
+},
+{
+"w": "a",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "promise.",
+"s": 1.12,
+"e": 1.84
+}
+],
+"voice": "bm_george",
+"text": "So Ivan made a promise.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"b7334729dc3b1b89": {
+"file": "audio/clips/b7334729dc3b1b89.wav",
+"dur": 2.825,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "started",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "sleeping",
+"s": 0.64,
+"e": 1.34
+},
+{
+"w": "at",
+"s": 1.36,
+"e": 1.58
+},
+{
+"w": "the",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "training",
+"s": 1.76,
+"e": 2.22
+},
+{
+"w": "ground.",
+"s": 2.24,
+"e": 2.805
+}
+],
+"voice": "bm_george",
+"text": "He started sleeping at the training ground.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"a4e85c569f05b24f": {
+"file": "audio/clips/a4e85c569f05b24f.wav",
+"dur": 5.492,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "trained",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "before",
+"s": 0.72,
+"e": 0.94
+},
+{
+"w": "sunrise,",
+"s": 0.96,
+"e": 1.98
+},
+{
+"w": "diving",
+"s": 2.0,
+"e": 2.54
+},
+{
+"w": "left",
+"s": 2.56,
+"e": 2.94
+},
+{
+"w": "and",
+"s": 2.96,
+"e": 3.26
+},
+{
+"w": "right",
+"s": 3.28,
+"e": 3.58
+},
+{
+"w": "until",
+"s": 3.6,
+"e": 4.06
+},
+{
+"w": "his",
+"s": 4.08,
+"e": 4.22
+},
+{
+"w": "shoulders",
+"s": 4.24,
+"e": 4.7
+},
+{
+"w": "were",
+"s": 4.72,
+"e": 4.86
+},
+{
+"w": "purple.",
+"s": 4.88,
+"e": 5.472
+}
+],
+"voice": "bm_george",
+"text": "He trained before sunrise, diving left and right until his shoulders were purple.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"c869026959cbacee": {
+"file": "audio/clips/c869026959cbacee.wav",
+"dur": 2.974,
+"words": [
+{
+"w": "Week",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "after",
+"s": 0.4,
+"e": 0.62
+},
+{
+"w": "week,",
+"s": 0.64,
+"e": 1.1
+},
+{
+"w": "the",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "clean",
+"s": 1.28,
+"e": 1.66
+},
+{
+"w": "sheets",
+"s": 1.68,
+"e": 2.14
+},
+{
+"w": "piled",
+"s": 2.16,
+"e": 2.62
+},
+{
+"w": "up.",
+"s": 2.64,
+"e": 2.954
+}
+],
+"voice": "bm_george",
+"text": "Week after week, the clean sheets piled up.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"352e185978ae0136": {
+"file": "audio/clips/352e185978ae0136.wav",
+"dur": 3.439,
+"words": [
+{
+"w": "Eleven",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "games",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "in",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "a",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "row",
+"s": 1.2,
+"e": 1.74
+},
+{
+"w": "without",
+"s": 1.76,
+"e": 2.06
+},
+{
+"w": "conceding",
+"s": 2.08,
+"e": 2.78
+},
+{
+"w": "a",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "goal.",
+"s": 2.96,
+"e": 3.419
+}
+],
+"voice": "bm_george",
+"text": "Eleven games in a row without conceding a goal.",
+"engine": "kokoro",
+"timing": "parakeet 8/9"
+},
+"064647a2889c3a1b": {
+"file": "audio/clips/064647a2889c3a1b.wav",
+"dur": 2.458,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "fans",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "gave",
+"s": 0.72,
+"e": 1.1
+},
+{
+"w": "him",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "a",
+"s": 1.36,
+"e": 1.58
+},
+{
+"w": "nickname.",
+"s": 1.6,
+"e": 2.438
+}
+],
+"voice": "bm_george",
+"text": "The fans gave him a nickname.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"1bd0e59f0a480099": {
+"file": "audio/clips/1bd0e59f0a480099.wav",
+"dur": 1.9,
+"words": [
+{
+"w": "They",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "called",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "him",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "\"The",
+"s": 0.88,
+"e": 1.11
+},
+{
+"w": "Wall\".",
+"s": 1.13,
+"e": 1.88
+}
+],
+"voice": "bm_george",
+"text": "They called him \"The Wall\".",
+"engine": "kokoro",
+"timing": "parakeet 4/5"
+},
+"16df9cf3616e0e8e": {
+"file": "audio/clips/16df9cf3616e0e8e.wav",
+"dur": 5.854,
+"words": [
+{
+"w": "Grunwald",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "won",
+"s": 0.64,
+"e": 0.86
+},
+{
+"w": "in",
+"s": 0.88,
+"e": 0.94
+},
+{
+"w": "the",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "rain,",
+"s": 1.12,
+"e": 1.74
+},
+{
+"w": "they",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "won",
+"s": 1.92,
+"e": 2.22
+},
+{
+"w": "in",
+"s": 2.24,
+"e": 2.38
+},
+{
+"w": "the",
+"s": 2.4,
+"e": 2.46
+},
+{
+"w": "snow,",
+"s": 2.48,
+"e": 3.26
+},
+{
+"w": "and",
+"s": 3.28,
+"e": 3.42
+},
+{
+"w": "somehow",
+"s": 3.44,
+"e": 3.9
+},
+{
+"w": "they",
+"s": 3.92,
+"e": 4.06
+},
+{
+"w": "reached",
+"s": 4.08,
+"e": 4.38
+},
+{
+"w": "the",
+"s": 4.4,
+"e": 4.46
+},
+{
+"w": "cup",
+"s": 4.48,
+"e": 4.71
+},
+{
+"w": "semi",
+"s": 4.73,
+"e": 4.96
+},
+{
+"w": "final.",
+"s": 4.98,
+"e": 5.834
+}
+],
+"voice": "bm_george",
+"text": "Grunwald won in the rain, they won in the snow, and somehow they reached the cup semi final.",
+"engine": "kokoro",
+"timing": "parakeet 16/18"
+},
+"ef969a1658cd86ae": {
+"file": "audio/clips/ef969a1658cd86ae.wav",
+"dur": 3.315,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "whole",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "town",
+"s": 0.64,
+"e": 1.1
+},
+{
+"w": "was",
+"s": 1.12,
+"e": 1.42
+},
+{
+"w": "painted",
+"s": 1.44,
+"e": 1.98
+},
+{
+"w": "red",
+"s": 2.0,
+"e": 2.46
+},
+{
+"w": "and",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "white.",
+"s": 2.72,
+"e": 3.295
+}
+],
+"voice": "bm_george",
+"text": "The whole town was painted red and white.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"7861083f2c44214a": {
+"file": "audio/clips/7861083f2c44214a.wav",
+"dur": 3.104,
+"words": [
+{
+"w": "Even",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "the",
+"s": 0.32,
+"e": 0.38
+},
+{
+"w": "bus",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "driver",
+"s": 0.72,
+"e": 1.42
+},
+{
+"w": "wore",
+"s": 1.44,
+"e": 1.66
+},
+{
+"w": "a",
+"s": 1.68,
+"e": 2.1
+},
+{
+"w": "Grunwald",
+"s": 2.12,
+"e": 2.54
+},
+{
+"w": "scarf.",
+"s": 2.56,
+"e": 3.084
+}
+],
+"voice": "bm_george",
+"text": "Even the bus driver wore a Grunwald scarf.",
+"engine": "kokoro",
+"timing": "parakeet 7/8"
+},
+"efd818a07416fbee": {
+"file": "audio/clips/efd818a07416fbee.wav",
+"dur": 3.371,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "came",
+"s": 0.4,
+"e": 0.62
+},
+{
+"w": "the",
+"s": 0.64,
+"e": 1.047
+},
+{
+"w": "semi",
+"s": 1.067,
+"e": 1.473
+},
+{
+"w": "final",
+"s": 1.493,
+"e": 1.9
+},
+{
+"w": "against",
+"s": 1.92,
+"e": 2.3
+},
+{
+"w": "the",
+"s": 2.32,
+"e": 2.46
+},
+{
+"w": "champions.",
+"s": 2.48,
+"e": 3.351
+}
+],
+"voice": "bm_george",
+"text": "Then came the semi final against the champions.",
+"engine": "kokoro",
+"timing": "parakeet 6/8"
+},
+"b026db35d1a0043f": {
+"file": "audio/clips/b026db35d1a0043f.wav",
+"dur": 6.41,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "last",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "minute,",
+"s": 0.56,
+"e": 1.1
+},
+{
+"w": "a",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "simple",
+"s": 1.36,
+"e": 1.74
+},
+{
+"w": "cross",
+"s": 1.76,
+"e": 2.22
+},
+{
+"w": "floated",
+"s": 2.24,
+"e": 2.7
+},
+{
+"w": "towards",
+"s": 2.72,
+"e": 3.1
+},
+{
+"w": "Ivan,",
+"s": 3.12,
+"e": 3.9
+},
+{
+"w": "and",
+"s": 3.92,
+"e": 4.06
+},
+{
+"w": "the",
+"s": 4.08,
+"e": 4.14
+},
+{
+"w": "ball",
+"s": 4.16,
+"e": 4.54
+},
+{
+"w": "slipped",
+"s": 4.56,
+"e": 5.02
+},
+{
+"w": "straight",
+"s": 5.04,
+"e": 5.34
+},
+{
+"w": "through",
+"s": 5.36,
+"e": 5.58
+},
+{
+"w": "his",
+"s": 5.6,
+"e": 5.82
+},
+{
+"w": "hands.",
+"s": 5.84,
+"e": 6.39
+}
+],
+"voice": "bm_george",
+"text": "In the last minute, a simple cross floated towards Ivan, and the ball slipped straight through his hands.",
+"engine": "kokoro",
+"timing": "parakeet 18/18"
+},
+"60bb31d68f895375": {
+"file": "audio/clips/60bb31d68f895375.wav",
+"dur": 0.823,
+"words": [
+{
+"w": "Goal.",
+"s": 0.16,
+"e": 0.803
+}
+],
+"voice": "bm_george",
+"text": "Goal.",
+"engine": "kokoro",
+"timing": "parakeet 1/1"
+},
+"3e768a38f31c0d6a": {
+"file": "audio/clips/3e768a38f31c0d6a.wav",
+"dur": 4.651,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "stadium",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "went",
+"s": 0.72,
+"e": 1.02
+},
+{
+"w": "silent,",
+"s": 1.04,
+"e": 1.74
+},
+{
+"w": "and",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "Grunwald",
+"s": 1.92,
+"e": 2.7
+},
+{
+"w": "needed",
+"s": 2.72,
+"e": 2.94
+},
+{
+"w": "extra",
+"s": 2.96,
+"e": 3.42
+},
+{
+"w": "time",
+"s": 3.44,
+"e": 3.66
+},
+{
+"w": "to",
+"s": 3.68,
+"e": 3.9
+},
+{
+"w": "survive.",
+"s": 3.92,
+"e": 4.631
+}
+],
+"voice": "bm_george",
+"text": "The stadium went silent, and Grunwald needed extra time to survive.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"bec9e4549807c7ee": {
+"file": "audio/clips/bec9e4549807c7ee.wav",
+"dur": 3.611,
+"words": [
+{
+"w": "They",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "won",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "on",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "penalties,",
+"s": 0.72,
+"e": 1.66
+},
+{
+"w": "but",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "nobody",
+"s": 1.92,
+"e": 2.3
+},
+{
+"w": "talked",
+"s": 2.32,
+"e": 2.78
+},
+{
+"w": "about",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "the",
+"s": 2.96,
+"e": 3.1
+},
+{
+"w": "win.",
+"s": 3.12,
+"e": 3.591
+}
+],
+"voice": "bm_george",
+"text": "They won on penalties, but nobody talked about the win.",
+"engine": "kokoro",
+"timing": "parakeet 10/10"
+},
+"1730118bd4505602": {
+"file": "audio/clips/1730118bd4505602.wav",
+"dur": 4.879,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "next",
+"s": 0.16,
+"e": 0.38
+},
+{
+"w": "morning",
+"s": 0.4,
+"e": 1.02
+},
+{
+"w": "the",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "newspapers",
+"s": 1.2,
+"e": 1.98
+},
+{
+"w": "had",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "only",
+"s": 2.16,
+"e": 2.46
+},
+{
+"w": "one",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "word",
+"s": 2.72,
+"e": 3.02
+},
+{
+"w": "for",
+"s": 3.04,
+"e": 3.18
+},
+{
+"w": "him,",
+"s": 3.2,
+"e": 3.74
+},
+{
+"w": "\"Butterfingers\".",
+"s": 3.76,
+"e": 4.859
+}
+],
+"voice": "bm_george",
+"text": "The next morning the newspapers had only one word for him, \"Butterfingers\".",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"61d6f53be68ff525": {
+"file": "audio/clips/61d6f53be68ff525.wav",
+"dur": 4.214,
+"words": [
+{
+"w": "On",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "television,",
+"s": 0.32,
+"e": 1.18
+},
+{
+"w": "the",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "pundits",
+"s": 1.36,
+"e": 1.9
+},
+{
+"w": "laughed",
+"s": 1.92,
+"e": 2.22
+},
+{
+"w": "at",
+"s": 2.24,
+"e": 2.38
+},
+{
+"w": "the",
+"s": 2.4,
+"e": 2.46
+},
+{
+"w": "replay",
+"s": 2.48,
+"e": 3.1
+},
+{
+"w": "again",
+"s": 3.12,
+"e": 3.42
+},
+{
+"w": "and",
+"s": 3.44,
+"e": 3.66
+},
+{
+"w": "again.",
+"s": 3.68,
+"e": 4.194
+}
+],
+"voice": "bm_george",
+"text": "On television, the pundits laughed at the replay again and again.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"9cf7582d3e4c8aea": {
+"file": "audio/clips/9cf7582d3e4c8aea.wav",
+"dur": 4.479,
+"words": [
+{
+"w": "That",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "night,",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "a",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "famous",
+"s": 0.88,
+"e": 1.26
+},
+{
+"w": "agent",
+"s": 1.28,
+"e": 1.9
+},
+{
+"w": "called",
+"s": 1.92,
+"e": 2.22
+},
+{
+"w": "with",
+"s": 2.24,
+"e": 2.46
+},
+{
+"w": "an",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "offer",
+"s": 2.72,
+"e": 3.1
+},
+{
+"w": "from",
+"s": 3.12,
+"e": 3.34
+},
+{
+"w": "a",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "giant",
+"s": 3.52,
+"e": 3.9
+},
+{
+"w": "club.",
+"s": 3.92,
+"e": 4.459
+}
+],
+"voice": "bm_george",
+"text": "That night, a famous agent called with an offer from a giant club.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"4686dedc14c4e9e6": {
+"file": "audio/clips/4686dedc14c4e9e6.wav",
+"dur": 3.674,
+"words": [
+{
+"w": "Forty",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "million.",
+"s": 0.48,
+"e": 0.86
+},
+{
+"w": "Leave",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "this",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "little",
+"s": 1.28,
+"e": 1.42
+},
+{
+"w": "club",
+"s": 1.44,
+"e": 1.82
+},
+{
+"w": "behind.",
+"s": 1.84,
+"e": 2.3
+},
+{
+"w": "They",
+"s": 2.32,
+"e": 2.46
+},
+{
+"w": "will",
+"s": 2.48,
+"e": 2.62
+},
+{
+"w": "forget",
+"s": 2.64,
+"e": 2.94
+},
+{
+"w": "you",
+"s": 2.96,
+"e": 3.1
+},
+{
+"w": "in",
+"s": 3.12,
+"e": 3.18
+},
+{
+"w": "a",
+"s": 3.2,
+"e": 3.26
+},
+{
+"w": "week.",
+"s": 3.28,
+"e": 3.654
+}
+],
+"voice": "am_eric",
+"text": "Forty million. Leave this little club behind. They will forget you in a week.",
+"engine": "kokoro",
+"timing": "parakeet 13/14"
+},
+"d62b0e464257ba2c": {
+"file": "audio/clips/d62b0e464257ba2c.wav",
+"dur": 4.156,
+"words": [
+{
+"w": "Ivan",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "put",
+"s": 0.48,
+"e": 0.62
+},
+{
+"w": "down",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "the",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "phone",
+"s": 1.04,
+"e": 1.5
+},
+{
+"w": "and",
+"s": 1.52,
+"e": 1.82
+},
+{
+"w": "walked",
+"s": 1.84,
+"e": 2.22
+},
+{
+"w": "out",
+"s": 2.24,
+"e": 2.38
+},
+{
+"w": "into",
+"s": 2.4,
+"e": 2.62
+},
+{
+"w": "the",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "cold",
+"s": 2.8,
+"e": 3.18
+},
+{
+"w": "night",
+"s": 3.2,
+"e": 3.58
+},
+{
+"w": "alone.",
+"s": 3.6,
+"e": 4.136
+}
+],
+"voice": "bm_george",
+"text": "Ivan put down the phone and walked out into the cold night alone.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"74c54b894cd3cb25": {
+"file": "audio/clips/74c54b894cd3cb25.wav",
+"dur": 4.353,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "his",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "hotel",
+"s": 0.4,
+"e": 0.86
+},
+{
+"w": "room,",
+"s": 0.88,
+"e": 1.34
+},
+{
+"w": "he",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "could",
+"s": 1.52,
+"e": 1.74
+},
+{
+"w": "not",
+"s": 1.76,
+"e": 1.98
+},
+{
+"w": "sleep,",
+"s": 2.0,
+"e": 2.62
+},
+{
+"w": "so",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "he",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "opened",
+"s": 2.96,
+"e": 3.34
+},
+{
+"w": "his",
+"s": 3.36,
+"e": 3.58
+},
+{
+"w": "laptop.",
+"s": 3.6,
+"e": 4.333
+}
+],
+"voice": "bm_george",
+"text": "In his hotel room, he could not sleep, so he opened his laptop.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"944ddcb837ceff64": {
+"file": "audio/clips/944ddcb837ceff64.wav",
+"dur": 3.93,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "watched",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "every",
+"s": 0.64,
+"e": 0.86
+},
+{
+"w": "penalty",
+"s": 0.88,
+"e": 1.5
+},
+{
+"w": "Sam",
+"s": 1.52,
+"e": 2.18
+},
+{
+"w": "Okafor",
+"s": 2.2,
+"e": 2.86
+},
+{
+"w": "had",
+"s": 2.88,
+"e": 3.02
+},
+{
+"w": "ever",
+"s": 3.04,
+"e": 3.34
+},
+{
+"w": "taken.",
+"s": 3.36,
+"e": 3.91
+}
+],
+"voice": "bm_george",
+"text": "He watched every penalty Sam Okafor had ever taken.",
+"engine": "kokoro",
+"timing": "parakeet 8/9"
+},
+"74db95ea451c1939": {
+"file": "audio/clips/74db95ea451c1939.wav",
+"dur": 1.519,
+"words": [
+{
+"w": "Hundreds",
+"s": 0.0,
+"e": 0.7
+},
+{
+"w": "of",
+"s": 0.72,
+"e": 0.94
+},
+{
+"w": "them.",
+"s": 0.96,
+"e": 1.499
+}
+],
+"voice": "bm_george",
+"text": "Hundreds of them.",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"5b6cc702126c6b88": {
+"file": "audio/clips/5b6cc702126c6b88.wav",
+"dur": 2.921,
+"words": [
+{
+"w": "And",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "at",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "three",
+"s": 0.4,
+"e": 0.62
+},
+{
+"w": "in",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "the",
+"s": 0.8,
+"e": 0.86
+},
+{
+"w": "morning,",
+"s": 0.88,
+"e": 1.42
+},
+{
+"w": "he",
+"s": 1.44,
+"e": 1.66
+},
+{
+"w": "finally",
+"s": 1.68,
+"e": 2.14
+},
+{
+"w": "saw",
+"s": 2.16,
+"e": 2.54
+},
+{
+"w": "it.",
+"s": 2.56,
+"e": 2.901
+}
+],
+"voice": "bm_george",
+"text": "And at three in the morning, he finally saw it.",
+"engine": "kokoro",
+"timing": "parakeet 10/10"
+},
+"8bbad45023ab95bd": {
+"file": "audio/clips/8bbad45023ab95bd.wav",
+"dur": 4.631,
+"words": [
+{
+"w": "When",
+"s": 0.0,
+"e": 0.42
+},
+{
+"w": "Okafor",
+"s": 0.44,
+"e": 0.86
+},
+{
+"w": "was",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "nervous,",
+"s": 1.04,
+"e": 1.74
+},
+{
+"w": "he",
+"s": 1.76,
+"e": 1.98
+},
+{
+"w": "always",
+"s": 2.0,
+"e": 2.22
+},
+{
+"w": "looked",
+"s": 2.24,
+"e": 2.7
+},
+{
+"w": "right,",
+"s": 2.72,
+"e": 3.18
+},
+{
+"w": "and",
+"s": 3.2,
+"e": 3.34
+},
+{
+"w": "then",
+"s": 3.36,
+"e": 3.58
+},
+{
+"w": "shot",
+"s": 3.6,
+"e": 4.06
+},
+{
+"w": "left.",
+"s": 4.08,
+"e": 4.611
+}
+],
+"voice": "bm_george",
+"text": "When Okafor was nervous, he always looked right, and then shot left.",
+"engine": "kokoro",
+"timing": "parakeet 11/12"
+},
+"b7573675b185f206": {
+"file": "audio/clips/b7573675b185f206.wav",
+"dur": 3.989,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "next",
+"s": 0.24,
+"e": 0.46
+},
+{
+"w": "day,",
+"s": 0.48,
+"e": 0.94
+},
+{
+"w": "the",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "captain",
+"s": 1.12,
+"e": 1.66
+},
+{
+"w": "found",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "Ivan",
+"s": 1.92,
+"e": 2.62
+},
+{
+"w": "in",
+"s": 2.64,
+"e": 2.86
+},
+{
+"w": "the",
+"s": 2.88,
+"e": 3.02
+},
+{
+"w": "dressing",
+"s": 3.04,
+"e": 3.42
+},
+{
+"w": "room.",
+"s": 3.44,
+"e": 3.969
+}
+],
+"voice": "bm_george",
+"text": "The next day, the captain found Ivan in the dressing room.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"cfc7ec2e02aa875c": {
+"file": "audio/clips/cfc7ec2e02aa875c.wav",
+"dur": 3.1,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "whole",
+"s": 0.24,
+"e": 0.46
+},
+{
+"w": "town",
+"s": 0.48,
+"e": 0.94
+},
+{
+"w": "still",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "believes",
+"s": 1.2,
+"e": 1.74
+},
+{
+"w": "in",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "you.",
+"s": 1.92,
+"e": 2.46
+},
+{
+"w": "Do",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "you?",
+"s": 2.72,
+"e": 3.08
+}
+],
+"voice": "bm_george",
+"text": "The whole town still believes in you. Do you?",
+"engine": "kokoro",
+"timing": "parakeet 9/9"
+},
+"a65b09842adb3ba7": {
+"file": "audio/clips/a65b09842adb3ba7.wav",
+"dur": 2.914,
+"words": [
+{
+"w": "Ivan",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "smiled",
+"s": 0.48,
+"e": 1.1
+},
+{
+"w": "for",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "the",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "first",
+"s": 1.52,
+"e": 1.74
+},
+{
+"w": "time",
+"s": 1.76,
+"e": 2.06
+},
+{
+"w": "in",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "a",
+"s": 2.24,
+"e": 2.38
+},
+{
+"w": "week.",
+"s": 2.4,
+"e": 2.894
+}
+],
+"voice": "bm_george",
+"text": "Ivan smiled for the first time in a week.",
+"engine": "kokoro",
+"timing": "parakeet 9/9"
+},
+"d7a41eb381b2d979": {
+"file": "audio/clips/d7a41eb381b2d979.wav",
+"dur": 1.984,
+"words": [
+{
+"w": "Tell",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.24,
+"e": 0.3
+},
+{
+"w": "boys",
+"s": 0.32,
+"e": 0.7
+},
+{
+"w": "I",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "am",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "not",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "going",
+"s": 1.2,
+"e": 1.42
+},
+{
+"w": "anywhere.",
+"s": 1.44,
+"e": 1.964
+}
+],
+"voice": "am_fenrir",
+"text": "Tell the boys I am not going anywhere.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"be91261625990541": {
+"file": "audio/clips/be91261625990541.wav",
+"dur": 0.979,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "final.",
+"s": 0.32,
+"e": 0.959
+}
+],
+"voice": "bm_george",
+"text": "The final.",
+"engine": "kokoro",
+"timing": "parakeet 2/2"
+},
+"a845024eaad23bd8": {
+"file": "audio/clips/a845024eaad23bd8.wav",
+"dur": 4.85,
+"words": [
+{
+"w": "Grunwald",
+"s": 0.0,
+"e": 0.7
+},
+{
+"w": "against",
+"s": 0.72,
+"e": 0.94
+},
+{
+"w": "Port",
+"s": 0.96,
+"e": 1.26
+},
+{
+"w": "Royal,",
+"s": 1.28,
+"e": 1.9
+},
+{
+"w": "and",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "their",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "superstar",
+"s": 2.24,
+"e": 2.94
+},
+{
+"w": "striker,",
+"s": 2.96,
+"e": 3.66
+},
+{
+"w": "Sam",
+"s": 3.68,
+"e": 3.91
+},
+{
+"w": "Okafor.",
+"s": 3.93,
+"e": 4.83
+}
+],
+"voice": "bm_george",
+"text": "Grunwald against Port Royal, and their superstar striker, Sam Okafor.",
+"engine": "kokoro",
+"timing": "parakeet 9/10"
+},
+"6143d1247cbeb6a0": {
+"file": "audio/clips/6143d1247cbeb6a0.wav",
+"dur": 3.408,
+"words": [
+{
+"w": "For",
+"s": 0.0,
+"e": 0.268
+},
+{
+"w": "one",
+"s": 0.288,
+"e": 0.556
+},
+{
+"w": "hundred",
+"s": 0.576,
+"e": 0.844
+},
+{
+"w": "and",
+"s": 0.864,
+"e": 1.132
+},
+{
+"w": "twenty",
+"s": 1.152,
+"e": 1.42
+},
+{
+"w": "minutes,",
+"s": 1.44,
+"e": 2.14
+},
+{
+"w": "nobody",
+"s": 2.16,
+"e": 2.7
+},
+{
+"w": "scored.",
+"s": 2.72,
+"e": 3.388
+}
+],
+"voice": "bm_george",
+"text": "For one hundred and twenty minutes, nobody scored.",
+"engine": "kokoro",
+"timing": "parakeet 4/8"
+},
+"0f4a83e5d2b580fe": {
+"file": "audio/clips/0f4a83e5d2b580fe.wav",
+"dur": 2.035,
+"words": [
+{
+"w": "Ivan",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "saved",
+"s": 0.64,
+"e": 1.34
+},
+{
+"w": "everything.",
+"s": 1.36,
+"e": 2.015
+}
+],
+"voice": "bm_george",
+"text": "Ivan saved everything.",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"d7d495cf0b423d59": {
+"file": "audio/clips/d7d495cf0b423d59.wav",
+"dur": 2.257,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "came",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "the",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "penalty",
+"s": 0.88,
+"e": 1.5
+},
+{
+"w": "shootout.",
+"s": 1.52,
+"e": 2.237
+}
+],
+"voice": "bm_george",
+"text": "Then came the penalty shootout.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"9ce94761ba79e8e9": {
+"file": "audio/clips/9ce94761ba79e8e9.wav",
+"dur": 2.021,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "saved",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "the",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "first",
+"s": 0.88,
+"e": 1.18
+},
+{
+"w": "penalty.",
+"s": 1.2,
+"e": 2.001
+}
+],
+"voice": "bm_george",
+"text": "He saved the first penalty.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"7473995eca6cd6c7": {
+"file": "audio/clips/7473995eca6cd6c7.wav",
+"dur": 1.625,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "saved",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "the",
+"s": 0.72,
+"e": 0.94
+},
+{
+"w": "third.",
+"s": 0.96,
+"e": 1.605
+}
+],
+"voice": "bm_george",
+"text": "He saved the third.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"13a211c7a33362b6": {
+"file": "audio/clips/13a211c7a33362b6.wav",
+"dur": 2.268,
+"words": [
+{
+"w": "Grunwald",
+"s": 0.0,
+"e": 0.78
+},
+{
+"w": "were",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "one",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "kick",
+"s": 1.28,
+"e": 1.66
+},
+{
+"w": "away.",
+"s": 1.68,
+"e": 2.248
+}
+],
+"voice": "bm_george",
+"text": "Grunwald were one kick away.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"1765454cc8dfc868": {
+"file": "audio/clips/1765454cc8dfc868.wav",
+"dur": 4.328,
+"words": [
+{
+"w": "And",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "then,",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "of",
+"s": 0.56,
+"e": 0.78
+},
+{
+"w": "course,",
+"s": 0.8,
+"e": 1.34
+},
+{
+"w": "it",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "was",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "Sam",
+"s": 1.68,
+"e": 2.3
+},
+{
+"w": "Okafor",
+"s": 2.32,
+"e": 2.94
+},
+{
+"w": "who",
+"s": 2.96,
+"e": 3.1
+},
+{
+"w": "walked",
+"s": 3.12,
+"e": 3.34
+},
+{
+"w": "up",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "to",
+"s": 3.52,
+"e": 3.58
+},
+{
+"w": "the",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "spot.",
+"s": 3.76,
+"e": 4.308
+}
+],
+"voice": "bm_george",
+"text": "And then, of course, it was Sam Okafor who walked up to the spot.",
+"engine": "kokoro",
+"timing": "parakeet 13/14"
+},
+"c3a0471dd55d77b3": {
+"file": "audio/clips/c3a0471dd55d77b3.wav",
+"dur": 1.663,
+"words": [
+{
+"w": "Okafor",
+"s": 0.0,
+"e": 0.86
+},
+{
+"w": "looked",
+"s": 0.88,
+"e": 1.18
+},
+{
+"w": "right.",
+"s": 1.2,
+"e": 1.643
+}
+],
+"voice": "bm_george",
+"text": "Okafor looked right.",
+"engine": "kokoro",
+"timing": "parakeet 2/3"
+},
+"6e77217f18077a39": {
+"file": "audio/clips/6e77217f18077a39.wav",
+"dur": 2.093,
+"words": [
+{
+"w": "Ivan's",
+"s": 0.0,
+"e": 0.7
+},
+{
+"w": "heart",
+"s": 0.72,
+"e": 1.02
+},
+{
+"w": "was",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "pounding.",
+"s": 1.28,
+"e": 2.073
+}
+],
+"voice": "bm_george",
+"text": "Ivan's heart was pounding.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"2884d4fed775ad38": {
+"file": "audio/clips/2884d4fed775ad38.wav",
+"dur": 3.563,
+"words": [
+{
+"w": "Okafor",
+"s": 0.0,
+"e": 0.7
+},
+{
+"w": "shot",
+"s": 0.72,
+"e": 1.18
+},
+{
+"w": "left,",
+"s": 1.2,
+"e": 1.66
+},
+{
+"w": "and",
+"s": 1.68,
+"e": 1.82
+},
+{
+"w": "Ivan",
+"s": 1.84,
+"e": 2.3
+},
+{
+"w": "was",
+"s": 2.32,
+"e": 2.46
+},
+{
+"w": "already",
+"s": 2.48,
+"e": 2.86
+},
+{
+"w": "flying.",
+"s": 2.88,
+"e": 3.543
+}
+],
+"voice": "bm_george",
+"text": "Okafor shot left, and Ivan was already flying.",
+"engine": "kokoro",
+"timing": "parakeet 7/8"
+},
+"cb4582f9d379abfb": {
+"file": "audio/clips/cb4582f9d379abfb.wav",
+"dur": 1.128,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "saved",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "it!",
+"s": 0.72,
+"e": 1.108
+}
+],
+"voice": "bm_george",
+"text": "He saved it!",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"e0165f3cbe46a27b": {
+"file": "audio/clips/e0165f3cbe46a27b.wav",
+"dur": 4.627,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "man",
+"s": 0.24,
+"e": 0.46
+},
+{
+"w": "who",
+"s": 0.48,
+"e": 0.62
+},
+{
+"w": "had",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "never",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "stopped",
+"s": 1.04,
+"e": 1.42
+},
+{
+"w": "a",
+"s": 1.44,
+"e": 1.58
+},
+{
+"w": "penalty",
+"s": 1.6,
+"e": 2.38
+},
+{
+"w": "had",
+"s": 2.4,
+"e": 2.62
+},
+{
+"w": "saved",
+"s": 2.64,
+"e": 3.18
+},
+{
+"w": "three",
+"s": 3.2,
+"e": 3.5
+},
+{
+"w": "in",
+"s": 3.52,
+"e": 3.82
+},
+{
+"w": "one",
+"s": 3.84,
+"e": 4.06
+},
+{
+"w": "night.",
+"s": 4.08,
+"e": 4.607
+}
+],
+"voice": "bm_george",
+"text": "The man who had never stopped a penalty had saved three in one night.",
+"engine": "kokoro",
+"timing": "parakeet 14/14"
+},
+"75da77cb5c3f58b9": {
+"file": "audio/clips/75da77cb5c3f58b9.wav",
+"dur": 4.579,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "whole",
+"s": 0.24,
+"e": 0.46
+},
+{
+"w": "team",
+"s": 0.48,
+"e": 0.78
+},
+{
+"w": "piled",
+"s": 0.8,
+"e": 1.34
+},
+{
+"w": "on",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "top",
+"s": 1.52,
+"e": 1.82
+},
+{
+"w": "of",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "him,",
+"s": 2.0,
+"e": 2.38
+},
+{
+"w": "and",
+"s": 2.4,
+"e": 2.62
+},
+{
+"w": "the",
+"s": 2.64,
+"e": 2.7
+},
+{
+"w": "fans",
+"s": 2.72,
+"e": 3.1
+},
+{
+"w": "poured",
+"s": 3.12,
+"e": 3.58
+},
+{
+"w": "onto",
+"s": 3.6,
+"e": 3.9
+},
+{
+"w": "the",
+"s": 3.92,
+"e": 3.98
+},
+{
+"w": "pitch.",
+"s": 4.0,
+"e": 4.559
+}
+],
+"voice": "bm_george",
+"text": "The whole team piled on top of him, and the fans poured onto the pitch.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"440fdd07e66b04e6": {
+"file": "audio/clips/440fdd07e66b04e6.wav",
+"dur": 4.38,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "next",
+"s": 0.16,
+"e": 0.46
+},
+{
+"w": "day,",
+"s": 0.48,
+"e": 0.94
+},
+{
+"w": "an",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "open",
+"s": 1.2,
+"e": 1.5
+},
+{
+"w": "top",
+"s": 1.52,
+"e": 1.98
+},
+{
+"w": "bus",
+"s": 2.0,
+"e": 2.38
+},
+{
+"w": "carried",
+"s": 2.4,
+"e": 2.78
+},
+{
+"w": "the",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "team",
+"s": 2.96,
+"e": 3.34
+},
+{
+"w": "through",
+"s": 3.36,
+"e": 3.58
+},
+{
+"w": "the",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "town.",
+"s": 3.76,
+"e": 4.36
+}
+],
+"voice": "bm_george",
+"text": "The next day, an open top bus carried the team through the town.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"038fac93f0131086": {
+"file": "audio/clips/038fac93f0131086.wav",
+"dur": 5.571,
+"words": [
+{
+"w": "Thousands",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "of",
+"s": 0.56,
+"e": 0.78
+},
+{
+"w": "people",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "were",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "singing",
+"s": 1.28,
+"e": 1.74
+},
+{
+"w": "his",
+"s": 1.76,
+"e": 1.98
+},
+{
+"w": "name,",
+"s": 2.0,
+"e": 2.7
+},
+{
+"w": "and",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "the",
+"s": 2.88,
+"e": 3.02
+},
+{
+"w": "president",
+"s": 3.04,
+"e": 3.58
+},
+{
+"w": "was",
+"s": 3.6,
+"e": 3.82
+},
+{
+"w": "crying",
+"s": 3.84,
+"e": 4.38
+},
+{
+"w": "in",
+"s": 4.4,
+"e": 4.54
+},
+{
+"w": "the",
+"s": 4.56,
+"e": 4.7
+},
+{
+"w": "front",
+"s": 4.72,
+"e": 5.02
+},
+{
+"w": "seat.",
+"s": 5.04,
+"e": 5.551
+}
+],
+"voice": "bm_george",
+"text": "Thousands of people were singing his name, and the president was crying in the front seat.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"ccbbd0bb468e6d48": {
+"file": "audio/clips/ccbbd0bb468e6d48.wav",
+"dur": 3.276,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "prize",
+"s": 0.16,
+"e": 0.54
+},
+{
+"w": "money",
+"s": 0.56,
+"e": 1.02
+},
+{
+"w": "saved",
+"s": 1.04,
+"e": 1.34
+},
+{
+"w": "the",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "club,",
+"s": 1.52,
+"e": 2.22
+},
+{
+"w": "just",
+"s": 2.24,
+"e": 2.46
+},
+{
+"w": "in",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "time.",
+"s": 2.72,
+"e": 3.256
+}
+],
+"voice": "bm_george",
+"text": "The prize money saved the club, just in time.",
+"engine": "kokoro",
+"timing": "parakeet 9/9"
+},
+"bcaf4f87e2114cc7": {
+"file": "audio/clips/bcaf4f87e2114cc7.wav",
+"dur": 2.641,
+"words": [
+{
+"w": "Ivan",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "said",
+"s": 0.56,
+"e": 0.78
+},
+{
+"w": "no",
+"s": 0.8,
+"e": 1.1
+},
+{
+"w": "to",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "the",
+"s": 1.36,
+"e": 1.7
+},
+{
+"w": "forty",
+"s": 1.72,
+"e": 2.06
+},
+{
+"w": "million.",
+"s": 2.08,
+"e": 2.621
+}
+],
+"voice": "bm_george",
+"text": "Ivan said no to the forty million.",
+"engine": "kokoro",
+"timing": "parakeet 6/7"
+},
+"7efdcbeffa073cb1": {
+"file": "audio/clips/7efdcbeffa073cb1.wav",
+"dur": 3.832,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "signed",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "a",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "new",
+"s": 0.72,
+"e": 0.94
+},
+{
+"w": "contract",
+"s": 0.96,
+"e": 1.66
+},
+{
+"w": "with",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "little",
+"s": 1.92,
+"e": 2.22
+},
+{
+"w": "Grunwald",
+"s": 2.24,
+"e": 3.1
+},
+{
+"w": "instead.",
+"s": 3.12,
+"e": 3.812
+}
+],
+"voice": "bm_george",
+"text": "He signed a new contract with little Grunwald instead.",
+"engine": "kokoro",
+"timing": "parakeet 9/9"
+},
+"8ac989cf62d1ea1a": {
+"file": "audio/clips/8ac989cf62d1ea1a.wav",
+"dur": 2.961,
+"words": [
+{
+"w": "When",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "a",
+"s": 0.24,
+"e": 0.3
+},
+{
+"w": "reporter",
+"s": 0.32,
+"e": 0.78
+},
+{
+"w": "asked",
+"s": 0.8,
+"e": 1.1
+},
+{
+"w": "him",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "why,",
+"s": 1.28,
+"e": 1.82
+},
+{
+"w": "he",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "just",
+"s": 2.0,
+"e": 2.22
+},
+{
+"w": "shrugged.",
+"s": 2.24,
+"e": 2.941
+}
+],
+"voice": "bm_george",
+"text": "When a reporter asked him why, he just shrugged.",
+"engine": "kokoro",
+"timing": "parakeet 9/9"
+},
+"a60d6d0835f053ed": {
+"file": "audio/clips/a60d6d0835f053ed.wav",
+"dur": 3.278,
+"words": [
+{
+"w": "Big",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "clubs",
+"s": 0.32,
+"e": 0.7
+},
+{
+"w": "have",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "plenty",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "of",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "walls.",
+"s": 1.28,
+"e": 1.82
+},
+{
+"w": "This",
+"s": 1.84,
+"e": 2.06
+},
+{
+"w": "town",
+"s": 2.08,
+"e": 2.38
+},
+{
+"w": "only",
+"s": 2.4,
+"e": 2.62
+},
+{
+"w": "has",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "one.",
+"s": 2.8,
+"e": 3.258
+}
+],
+"voice": "am_fenrir",
+"text": "Big clubs have plenty of walls. This town only has one.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"a5390793b68e9543": {
+"file": "audio/clips/a5390793b68e9543.wav",
+"dur": 6.804,
+"words": [
+{
+"w": "And",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "that",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "is",
+"s": 0.4,
+"e": 0.62
+},
+{
+"w": "how",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "a",
+"s": 0.8,
+"e": 0.94
+},
+{
+"w": "fish",
+"s": 0.96,
+"e": 1.26
+},
+{
+"w": "market",
+"s": 1.28,
+"e": 1.74
+},
+{
+"w": "worker",
+"s": 1.76,
+"e": 2.3
+},
+{
+"w": "became",
+"s": 2.32,
+"e": 2.7
+},
+{
+"w": "the",
+"s": 2.72,
+"e": 2.94
+},
+{
+"w": "most",
+"s": 2.96,
+"e": 3.18
+},
+{
+"w": "famous",
+"s": 3.2,
+"e": 3.74
+},
+{
+"w": "goalkeeper",
+"s": 3.76,
+"e": 4.62
+},
+{
+"w": "the",
+"s": 4.64,
+"e": 5.02
+},
+{
+"w": "harbour",
+"s": 5.04,
+"e": 5.42
+},
+{
+"w": "town",
+"s": 5.44,
+"e": 5.74
+},
+{
+"w": "had",
+"s": 5.76,
+"e": 5.98
+},
+{
+"w": "ever",
+"s": 6.0,
+"e": 6.22
+},
+{
+"w": "known.",
+"s": 6.24,
+"e": 6.784
+}
+],
+"voice": "bm_george",
+"text": "And that is how a fish market worker became the most famous goalkeeper the harbour town had ever known.",
+"engine": "kokoro",
+"timing": "parakeet 18/19"
+},
+"a489ea3ff0aa1b40": {
+"file": "audio/clips/a489ea3ff0aa1b40.wav",
+"dur": 5.269,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.24,
+"e": 0.3
+},
+{
+"w": "dressing",
+"s": 0.32,
+"e": 0.7
+},
+{
+"w": "room,",
+"s": 0.72,
+"e": 1.26
+},
+{
+"w": "the",
+"s": 1.28,
+"e": 1.42
+},
+{
+"w": "big",
+"s": 1.44,
+"e": 1.74
+},
+{
+"w": "defender",
+"s": 1.76,
+"e": 2.3
+},
+{
+"w": "joked",
+"s": 2.32,
+"e": 2.86
+},
+{
+"w": "that",
+"s": 2.88,
+"e": 3.1
+},
+{
+"w": "Ivan",
+"s": 3.12,
+"e": 3.58
+},
+{
+"w": "must",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "have",
+"s": 3.76,
+"e": 3.9
+},
+{
+"w": "glue",
+"s": 3.92,
+"e": 4.3
+},
+{
+"w": "on",
+"s": 4.32,
+"e": 4.46
+},
+{
+"w": "his",
+"s": 4.48,
+"e": 4.62
+},
+{
+"w": "gloves.",
+"s": 4.64,
+"e": 5.249
+}
+],
+"voice": "bm_george",
+"text": "In the dressing room, the big defender joked that Ivan must have glue on his gloves.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"a61fb51ca51a8af4": {
+"file": "audio/clips/a61fb51ca51a8af4.wav",
+"dur": 3.716,
+"words": [
+{
+"w": "Nobody",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "gets",
+"s": 0.48,
+"e": 0.78
+},
+{
+"w": "past",
+"s": 0.8,
+"e": 1.18
+},
+{
+"w": "you.",
+"s": 1.2,
+"e": 1.58
+},
+{
+"w": "Not",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "even",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "the",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "ball",
+"s": 2.08,
+"e": 2.46
+},
+{
+"w": "wants",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "to",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "try",
+"s": 2.88,
+"e": 3.1
+},
+{
+"w": "anymore.",
+"s": 3.12,
+"e": 3.696
+}
+],
+"voice": "am_onyx",
+"text": "Nobody gets past you. Not even the ball wants to try anymore.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"48f35c10ff23ab3b": {
+"file": "audio/clips/48f35c10ff23ab3b.wav",
+"dur": 3.572,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "second",
+"s": 0.16,
+"e": 0.54
+},
+{
+"w": "one",
+"s": 0.56,
+"e": 0.78
+},
+{
+"w": "hit",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "the",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "post,",
+"s": 1.2,
+"e": 1.82
+},
+{
+"w": "and",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "the",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "whole",
+"s": 2.16,
+"e": 2.38
+},
+{
+"w": "crowd",
+"s": 2.4,
+"e": 2.86
+},
+{
+"w": "gasped.",
+"s": 2.88,
+"e": 3.552
+}
+],
+"voice": "bm_george",
+"text": "The second one hit the post, and the whole crowd gasped.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"48668bb27e112f51": {
+"file": "audio/clips/48668bb27e112f51.wav",
+"dur": 7.693,
+"words": [
+{
+"w": "Outside",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "the",
+"s": 0.48,
+"e": 0.62
+},
+{
+"w": "old",
+"s": 0.64,
+"e": 0.94
+},
+{
+"w": "stadium,",
+"s": 0.96,
+"e": 1.74
+},
+{
+"w": "the",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "fans",
+"s": 1.92,
+"e": 2.38
+},
+{
+"w": "tied",
+"s": 2.4,
+"e": 2.78
+},
+{
+"w": "hundreds",
+"s": 2.8,
+"e": 3.18
+},
+{
+"w": "of",
+"s": 3.2,
+"e": 3.34
+},
+{
+"w": "red",
+"s": 3.36,
+"e": 3.66
+},
+{
+"w": "and",
+"s": 3.68,
+"e": 3.9
+},
+{
+"w": "white",
+"s": 3.92,
+"e": 4.22
+},
+{
+"w": "scarves",
+"s": 4.24,
+"e": 4.7
+},
+{
+"w": "to",
+"s": 4.72,
+"e": 4.86
+},
+{
+"w": "the",
+"s": 4.88,
+"e": 5.02
+},
+{
+"w": "fence,",
+"s": 5.04,
+"e": 5.82
+},
+{
+"w": "a",
+"s": 5.84,
+"e": 5.98
+},
+{
+"w": "wall",
+"s": 6.0,
+"e": 6.3
+},
+{
+"w": "of",
+"s": 6.32,
+"e": 6.58
+},
+{
+"w": "colour",
+"s": 6.6,
+"e": 6.86
+},
+{
+"w": "for",
+"s": 6.88,
+"e": 7.02
+},
+{
+"w": "The",
+"s": 7.04,
+"e": 7.18
+},
+{
+"w": "Wall.",
+"s": 7.2,
+"e": 7.673
+}
+],
+"voice": "bm_george",
+"text": "Outside the old stadium, the fans tied hundreds of red and white scarves to the fence, a wall of colour for The Wall.",
+"engine": "kokoro",
+"timing": "parakeet 22/23"
+}
+}

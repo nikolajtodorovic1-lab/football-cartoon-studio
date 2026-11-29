@@ -1,0 +1,2669 @@
+{
+ "title": "The Kid From Sao Miguel",
+ "voice": {
+  "narrator": "am_michael",
+  "speed": 0.94
+ },
+ "music": {
+  "mood": "epic"
+ },
+ "cast": [
+  "agent_mendes",
+  "coach_romano",
+  "dad_carlos",
+  "ivan_keeper",
+  "journalist_amy",
+  "marco_silva",
+  "mum_elena",
+  "rico_mendoza"
+ ],
+ "scenes": [
+  {
+   "id": "s001",
+   "act": "hook",
+   "lines": [
+    {
+     "narration": "The stadium was shaking."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night",
+    "view": "crowd",
+    "crowd": [
+     "#d8262c",
+     "#f2c230",
+     "#ffffff"
+    ]
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.05,
+     "dir": "camera",
+     "expr": "focused",
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "low_angle",
+    "focus": "rico_mendoza",
+    "move": "crane_up"
+   },
+   "hold": 0.75,
+   "fx": [
+    {
+     "at": 0.1,
+     "type": "shake",
+     "dur": 1.6,
+     "amount": 14
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "name": "crowd_roar",
+     "dur": 4
+    }
+   ],
+   "transition": "cut"
+  },
+  {
+   "id": "s002",
+   "act": "hook",
+   "lines": [
+    {
+     "narration": "Ninety thousand fans were screaming his name."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night",
+    "view": "crowd",
+    "crowd": [
+     "#d8262c",
+     "#f2c230",
+     "#ffffff"
+    ]
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.05,
+     "dir": "camera",
+     "expr": "determined",
+     "exprs": [
+      {
+       "at": "w:screaming",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:screaming",
+       "do": "celebrate",
+       "style": "arms_up",
+       "dur": 3
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "focus": "rico_mendoza",
+    "move": "push_in"
+   },
+   "hold": 0.75,
+   "transition": "cut",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "heartbeat"
+    },
+    {
+     "at": 1.2,
+     "name": "heartbeat"
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:screaming",
+     "type": "flash"
+    }
+   ]
+  },
+  {
+   "id": "s003",
+   "act": "hook",
+   "lines": [
+    {
+     "narration": "But one year earlier, doctors told Rico Mendoza he might never play again."
+    }
+   ],
+   "location": "hospital",
+   "env": {},
+   "lighting": "dramatic",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "variant": "casual",
+     "x": 0.5,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "worried",
+     "exprs": [
+      {
+       "at": "w:never",
+       "expr": "sad"
+      }
+     ],
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "closeup",
+    "focus": "rico_mendoza",
+    "move": "slow_push"
+   },
+   "transition": "zoom",
+   "hold": 0.75,
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "heartbeat"
+    },
+    {
+     "at": 1.2,
+     "name": "heartbeat"
+    }
+   ]
+  },
+  {
+   "id": "s004",
+   "act": "hook",
+   "lines": [
+    {
+     "narration": "This is the story of how a skinny kid from a dusty town became a legend."
+    }
+   ],
+   "location": "street",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "variant": "casual",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "closeup",
+    "move": "slow_push",
+    "focus": "rico_mendoza"
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s005",
+   "act": "intro",
+   "lines": [
+    {
+     "narration": "Rico grew up in Sao Miguel, a tiny town where the only pitch was a field of dirt."
+    }
+   ],
+   "location": "street",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "orbit",
+    "focus": "rico_mendoza"
+   },
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 1",
+     "text": "Introduction"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s006",
+   "act": "intro",
+   "lines": [
+    {
+     "narration": "In 2009 he was nine years old, and he played barefoot with a ball that was more tape than leather."
+    }
+   ],
+   "location": "park",
+   "env": {},
+   "lighting": "warm",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "variant": "kid",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "pull_out",
+    "focus": "rico_mendoza"
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.25,
+     "until": "end-0.3",
+     "text": "2009"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s007",
+   "act": "intro",
+   "lines": [
+    {
+     "narration": "His mother sewed his first football shirt from an old yellow curtain, and he wore it until it fell apart."
+    }
+   ],
+   "location": "park",
+   "env": {},
+   "lighting": "warm",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "kid",
+     "look": "mum_elena",
+     "expr": "neutral"
+    },
+    {
+     "id": "mum_elena",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "pan_right"
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s008",
+   "act": "intro",
+   "lines": [
+    {
+     "narration": "Every evening his father came home tired from two jobs, but he always stopped to watch."
+    }
+   ],
+   "location": "home",
+   "env": {
+    "time": "night"
+   },
+   "lighting": "warm",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "kid",
+     "look": "dad_carlos",
+     "expr": "neutral"
+    },
+    {
+     "id": "dad_carlos",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium_close",
+    "move": "push_in",
+    "focus": "rico_mendoza"
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s009",
+   "act": "intro",
+   "lines": [
+    {
+     "speaker": "dad_carlos",
+     "text": "One day, you will play in a real stadium."
+    }
+   ],
+   "location": "home",
+   "env": {},
+   "lighting": "warm",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "kid",
+     "look": "dad_carlos",
+     "expr": "neutral"
+    },
+    {
+     "id": "dad_carlos",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:0",
+      "shot": "closeup",
+      "focus": "dad_carlos",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s010",
+   "act": "intro",
+   "lines": [
+    {
+     "narration": "Rico laughed."
+    },
+    {
+     "narration": "He thought his father was joking."
+    }
+   ],
+   "location": "home",
+   "env": {},
+   "lighting": "warm",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "kid",
+     "look": "dad_carlos",
+     "expr": "laughing",
+     "action": "laugh"
+    },
+    {
+     "id": "dad_carlos",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "low_angle",
+    "move": "crane_up",
+    "focus": "rico_mendoza"
+   },
+   "transition": "dissolve",
+   "hold": 0.75
+  },
+  {
+   "id": "s011",
+   "act": "background",
+   "lines": [
+    {
+     "narration": "At fourteen, Rico finally got a trial at the Aurora FC academy."
+    },
+    {
+     "narration": "The coach watched him for ten minutes, then shook his head."
+    }
+   ],
+   "location": "training",
+   "env": {},
+   "lighting": "warm",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "kid",
+     "look": "coach_romano",
+     "expr": "neutral"
+    },
+    {
+     "id": "coach_romano",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "full",
+      "move": "drift"
+     },
+     {
+      "at": "w:academy",
+      "shot": "medium_close",
+      "focus": "rico_mendoza",
+      "move": "push_in"
+     }
+    ]
+   },
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 2",
+     "text": "Background"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s012",
+   "act": "background",
+   "lines": [
+    {
+     "speaker": "coach_romano",
+     "text": "Too small. Too slow. Go home, kid."
+    }
+   ],
+   "location": "training",
+   "env": {},
+   "lighting": "warm",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "kid",
+     "look": "coach_romano",
+     "expr": "neutral"
+    },
+    {
+     "id": "coach_romano",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:0",
+      "shot": "closeup",
+      "focus": "coach_romano",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s013",
+   "act": "background",
+   "lines": [
+    {
+     "narration": "Rico walked home in the rain and cried the whole way."
+    },
+    {
+     "narration": "His mother found him sitting alone in the kitchen."
+    }
+   ],
+   "location": "home",
+   "env": {},
+   "lighting": "dramatic",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": -0.08,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "kid",
+     "look": "mum_elena",
+     "expr": "sad",
+     "actions": [
+      {
+       "at": 0.1,
+       "do": "walk",
+       "to": {
+        "x": 0.42
+       }
+      }
+     ]
+    },
+    {
+     "id": "mum_elena",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "worried"
+    }
+   ],
+   "camera": {
+    "shot": "two_shot",
+    "move": "pull_out"
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s014",
+   "act": "background",
+   "lines": [
+    {
+     "speaker": "mum_elena",
+     "text": "Then get bigger. Get faster. And go back."
+    }
+   ],
+   "location": "home",
+   "env": {},
+   "lighting": "warm",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "kid",
+     "look": "mum_elena",
+     "expr": "neutral"
+    },
+    {
+     "id": "mum_elena",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:0",
+      "shot": "closeup",
+      "focus": "mum_elena",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s015",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "So he trained."
+    },
+    {
+     "narration": "Before school, after school, and long after the street lights came on."
+    }
+   ],
+   "location": "training",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral",
+     "action": "juggle"
+    }
+   ],
+   "camera": {
+    "shot": "low_angle",
+    "move": "crane_up",
+    "focus": "rico_mendoza"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.5,
+     "z": 0.07,
+     "anim": {
+      "type": "juggle",
+      "actor": "rico_mendoza",
+      "at": 0
+     }
+    }
+   ],
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 3",
+     "text": "Development"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s016",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "He ran up the hill behind his house until his legs were shaking."
+    }
+   ],
+   "location": "home",
+   "env": {},
+   "lighting": "indoor",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": -0.1,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "expr": "neutral",
+     "actions": [
+      {
+       "at": 0.2,
+       "do": "run",
+       "to": {
+        "x": 0.78
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "closeup",
+    "move": "slow_push",
+    "focus": "rico_mendoza"
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s017",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "He juggled the ball one thousand times every single night."
+    },
+    {
+     "narration": "Two years later, he walked back into the academy, and this time the coach could not stop watching."
+    }
+   ],
+   "location": "training",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "coach_romano",
+     "expr": "neutral",
+     "action": "juggle"
+    },
+    {
+     "id": "coach_romano",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "establishing",
+      "move": "pan_left"
+     },
+     {
+      "at": "w:walked",
+      "shot": "medium_close",
+      "focus": "rico_mendoza",
+      "move": "push_in"
+     }
+    ]
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.3,
+     "z": 0.07,
+     "anim": {
+      "type": "juggle",
+      "actor": "rico_mendoza",
+      "at": 0
+     }
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s018",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "In 2016 Rico signed his first professional contract."
+    },
+    {
+     "narration": "His father framed it and hung it above the sofa."
+    }
+   ],
+   "location": "office",
+   "env": {},
+   "lighting": "indoor",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "look": "dad_carlos",
+     "expr": "neutral",
+     "hold": {
+      "N": "pen",
+      "F": "contract"
+     },
+     "actions": [
+      {
+       "at": "w:signed",
+       "do": "write",
+       "dur": 2.2
+      }
+     ]
+    },
+    {
+     "id": "dad_carlos",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "move": "drift"
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.25,
+     "until": "end-0.3",
+     "text": "2016"
+    }
+   ],
+   "sfx": [
+    {
+     "at": "w:signed",
+     "name": "scribble"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s019",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "On the day of his debut, the old coach put an arm around his shoulder."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "coach_romano",
+     "expr": "neutral"
+    },
+    {
+     "id": "coach_romano",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "orbit",
+    "focus": "rico_mendoza"
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s020",
+   "act": "development",
+   "lines": [
+    {
+     "speaker": "coach_romano",
+     "text": "Remember me, kid? I was wrong about you."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "coach_romano",
+     "expr": "neutral"
+    },
+    {
+     "id": "coach_romano",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:0",
+      "shot": "closeup",
+      "focus": "coach_romano",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "question",
+     "target": "rico_mendoza"
+    }
+   ],
+   "transition": "dissolve",
+   "hold": 0.75
+  },
+  {
+   "id": "s021",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "At eighteen he made his debut, and in his first game he scored twice."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.32,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:scored+0.6",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:scored-0.45",
+       "do": "kick",
+       "dur": 1.1
+      },
+      {
+       "at": "w:scored+1.2",
+       "do": "celebrate",
+       "style": "arms_up",
+       "dur": 3
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "pan_right"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.39,
+     "z": 0.07,
+     "anim": {
+      "type": "kick",
+      "at": "w:scored",
+      "dur": 0.7,
+      "to": {
+       "x": 1.35,
+       "z": 0.55
+      },
+      "height": 260
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:scored",
+     "type": "punch"
+    },
+    {
+     "at": "w:scored+0.9",
+     "type": "speedlines"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s022",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "The newspapers called him \"The Kid From Nowhere\"."
+    },
+    {
+     "narration": "By his third season he had scored 61 goals, and the biggest clubs in Europe were calling."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.32,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:scored+0.6",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:scored-0.45",
+       "do": "kick",
+       "dur": 1.1
+      },
+      {
+       "at": "w:scored+1.2",
+       "do": "celebrate",
+       "style": "knee_slide",
+       "dur": 3
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "full",
+      "move": "push_in"
+     },
+     {
+      "at": "w:he",
+      "shot": "medium_close",
+      "focus": "rico_mendoza",
+      "move": "push_in"
+     }
+    ]
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.39,
+     "z": 0.07,
+     "anim": {
+      "type": "kick",
+      "at": "w:scored",
+      "dur": 0.7,
+      "to": {
+       "x": 1.35,
+       "z": 0.55
+      },
+      "height": 260
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:scored",
+     "type": "punch"
+    },
+    {
+     "at": "w:scored+0.9",
+     "type": "speedlines"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "stat",
+     "at": "w:61",
+     "until": "end-0.2",
+     "value": 61,
+     "label": "goals",
+     "x": 0.78,
+     "y": 0.32
+    },
+    {
+     "type": "newspaper",
+     "at": 0.4,
+     "until": "end",
+     "text": "THE KID FROM NOWHERE"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s023",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "But success brought a new problem."
+    },
+    {
+     "narration": "His name was Marco Silva."
+    },
+    {
+     "narration": "Marco was the star of Port Royal, fast, arrogant, and loud."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "view": "tunnel"
+   },
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "closeup",
+    "move": "slow_push",
+    "focus": "rico_mendoza"
+   },
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 4",
+     "text": "Conflict"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s024",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "At a press conference, a journalist asked Marco about Rico."
+    },
+    {
+     "speaker": "marco_silva",
+     "text": "Rico? He is a nice story. But stories do not win finals."
+    }
+   ],
+   "location": "press_room",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "journalist_amy",
+     "expr": "neutral"
+    },
+    {
+     "id": "journalist_amy",
+     "x": 0.5,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "talk",
+     "expr": "neutral"
+    },
+    {
+     "id": "marco_silva",
+     "x": 0.7,
+     "z": 0.08,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "talk",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:1",
+      "shot": "closeup",
+      "focus": "marco_silva",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "question",
+     "target": "rico_mendoza"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s025",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "Rico read the headline the next morning and felt something burning inside him."
+    }
+   ],
+   "location": "press_room",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "journalist_amy",
+     "expr": "neutral"
+    },
+    {
+     "id": "journalist_amy",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "move": "drift"
+   },
+   "transition": "dissolve",
+   "hold": 0.75
+  },
+  {
+   "id": "s026",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "Then, in a cold night match in February, everything went wrong."
+    },
+    {
+     "narration": "Rico chased a long ball, a defender slid in, and he heard a terrible crack."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night"
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "marco_silva",
+     "expr": "neutral"
+    },
+    {
+     "id": "marco_silva",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "orbit",
+    "focus": "rico_mendoza"
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s027",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "He was carried off the pitch, and the whole stadium went silent."
+    },
+    {
+     "narration": "At the hospital, the doctor did not even try to smile."
+    }
+   ],
+   "location": "hospital",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "expr": "happy"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "pull_out",
+    "focus": "rico_mendoza"
+   },
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s028",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "The ligament in his knee was torn."
+    },
+    {
+     "narration": "Nine months out, maybe longer."
+    },
+    {
+     "narration": "Some people said his career was over."
+    }
+   ],
+   "location": "hospital",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "variant": "casual",
+     "expr": "scared",
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "pan_right"
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s029",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "His agent tried to cheer him up in the hospital room."
+    },
+    {
+     "speaker": "agent_mendes",
+     "text": "Nine months is nothing. Legends always come back."
+    }
+   ],
+   "location": "hospital",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "look": "agent_mendes",
+     "expr": "neutral"
+    },
+    {
+     "id": "agent_mendes",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:1",
+      "shot": "closeup",
+      "focus": "agent_mendes",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s030",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "But Rico just stared at the ceiling and said nothing."
+    }
+   ],
+   "location": "hospital",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "variant": "casual",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "push_in",
+    "focus": "rico_mendoza"
+   },
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s031",
+   "act": "turning_point",
+   "lines": [
+    {
+     "narration": "For weeks Rico barely left his hotel room."
+    },
+    {
+     "narration": "Then one night his phone rang."
+    }
+   ],
+   "location": "hotel",
+   "env": {
+    "time": "night"
+   },
+   "lighting": "indoor",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": -0.1,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "expr": "neutral",
+     "actions": [
+      {
+       "at": 0.2,
+       "do": "run",
+       "to": {
+        "x": 0.78
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "establishing",
+    "move": "pan_left"
+   },
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 5",
+     "text": "Turning point"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s032",
+   "act": "turning_point",
+   "lines": [
+    {
+     "narration": "It was his father."
+    },
+    {
+     "speaker": "dad_carlos",
+     "text": "Do you remember the dirt field? You did not need a stadium then. You only needed a ball."
+    }
+   ],
+   "location": "hotel",
+   "env": {},
+   "lighting": "indoor",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "look": "dad_carlos",
+     "expr": "neutral"
+    },
+    {
+     "id": "dad_carlos",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:1",
+      "shot": "closeup",
+      "focus": "dad_carlos",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "question",
+     "target": "rico_mendoza"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s033",
+   "act": "turning_point",
+   "lines": [
+    {
+     "narration": "The next morning, Rico was back at the training ground before anyone else."
+    }
+   ],
+   "location": "training",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral",
+     "action": "juggle"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "orbit",
+    "focus": "rico_mendoza"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.5,
+     "z": 0.07,
+     "anim": {
+      "type": "juggle",
+      "actor": "rico_mendoza",
+      "at": 0
+     }
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s034",
+   "act": "turning_point",
+   "lines": [
+    {
+     "narration": "He walked with crutches."
+    },
+    {
+     "narration": "Then he walked without them."
+    },
+    {
+     "narration": "Then he ran."
+    },
+    {
+     "narration": "His coach watched from the side and could not believe what he was seeing."
+    }
+   ],
+   "location": "training",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": -0.1,
+     "z": 0.08,
+     "dir": "right",
+     "look": "coach_romano",
+     "expr": "neutral",
+     "actions": [
+      {
+       "at": 0.2,
+       "do": "run",
+       "to": {
+        "x": 0.78
+       }
+      }
+     ]
+    },
+    {
+     "id": "coach_romano",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "two_shot",
+    "move": "pull_out"
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s035",
+   "act": "turning_point",
+   "lines": [
+    {
+     "narration": "Seven months after the injury, Rico was fit again, just in time for the final."
+    }
+   ],
+   "location": "hospital",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "expr": "scared",
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "pan_right"
+   },
+   "transition": "dissolve",
+   "hold": 0.75
+  },
+  {
+   "id": "s036",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "The final."
+    },
+    {
+     "narration": "Aurora FC against Port Royal."
+    },
+    {
+     "narration": "Rico against Marco."
+    },
+    {
+     "narration": "Marco scored after twenty minutes and ran to the Aurora fans with his finger on his lips."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night"
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.32,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:scored+0.6",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:scored-0.45",
+       "do": "kick",
+       "dur": 1.1
+      },
+      {
+       "at": "w:scored+1.2",
+       "do": "celebrate",
+       "style": "fist_pump",
+       "dur": 3
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "full",
+      "move": "crane_up"
+     },
+     {
+      "at": "w:twenty",
+      "shot": "medium_close",
+      "focus": "rico_mendoza",
+      "move": "push_in"
+     }
+    ]
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.39,
+     "z": 0.07,
+     "anim": {
+      "type": "kick",
+      "at": "w:scored",
+      "dur": 0.7,
+      "to": {
+       "x": 1.35,
+       "z": 0.55
+      },
+      "height": 260
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:scored",
+     "type": "punch"
+    },
+    {
+     "at": "w:scored+0.9",
+     "type": "confetti"
+    }
+   ],
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 6",
+     "text": "Climax"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s037",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "The score stayed one nil for over an hour."
+    },
+    {
+     "narration": "Time was running out."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.32,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:score+0.6",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:score-0.45",
+       "do": "kick",
+       "dur": 1.1
+      },
+      {
+       "at": "w:score+1.2",
+       "do": "celebrate",
+       "style": "arms_up",
+       "dur": 3
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "move": "slow_push"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.39,
+     "z": 0.07,
+     "anim": {
+      "type": "kick",
+      "at": "w:score",
+      "dur": 0.7,
+      "to": {
+       "x": 1.35,
+       "z": 0.55
+      },
+      "height": 260
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:score",
+     "type": "punch"
+    },
+    {
+     "at": "w:score+0.9",
+     "type": "confetti"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s038",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "In the dugout, coach Romano was pacing up and down, shouting until he lost his voice."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "dramatic",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "coach_romano",
+     "expr": "sad",
+     "action": "sad"
+    },
+    {
+     "id": "coach_romano",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "talk",
+     "expr": "worried"
+    }
+   ],
+   "camera": {
+    "shot": "establishing",
+    "move": "pan_left"
+   },
+   "hold": 0.75
+  },
+  {
+   "id": "s039",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "In the stands, his father held his mother's hand so tight that it hurt."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "view": "tunnel"
+   },
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "dad_carlos",
+     "expr": "scared",
+     "action": "injured"
+    },
+    {
+     "id": "dad_carlos",
+     "x": 0.5,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    },
+    {
+     "id": "mum_elena",
+     "x": 0.7,
+     "z": 0.08,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "move": "drift"
+   },
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s040",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "In the 88th minute, Rico picked up the ball on the halfway line."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "view": "crowd"
+   },
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "orbit",
+    "focus": "rico_mendoza"
+   },
+   "transition": "dissolve",
+   "hold": 0.75
+  },
+  {
+   "id": "s041",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "He ran past one defender."
+    },
+    {
+     "narration": "Then two."
+    },
+    {
+     "narration": "Then three."
+    },
+    {
+     "narration": "He looked up, saw the keeper off his line, and struck it with everything he had."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.32,
+     "z": 0.08,
+     "dir": "right",
+     "look": "marco_silva",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:struck+0.6",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:struck-0.45",
+       "do": "kick",
+       "dur": 1.1
+      },
+      {
+       "at": "w:struck+1.2",
+       "do": "celebrate",
+       "style": "arms_up",
+       "dur": 3
+      }
+     ]
+    },
+    {
+     "id": "marco_silva",
+     "x": 0.5,
+     "z": 0.14,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    },
+    {
+     "id": "ivan_keeper",
+     "x": 0.7,
+     "z": 0.08,
+     "dir": "left",
+     "look": "rico_mendoza",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "full",
+      "move": "pull_out"
+     },
+     {
+      "at": "w:saw",
+      "shot": "medium_close",
+      "focus": "rico_mendoza",
+      "move": "push_in"
+     }
+    ]
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.39,
+     "z": 0.07,
+     "anim": {
+      "type": "kick",
+      "at": "w:struck",
+      "dur": 0.7,
+      "to": {
+       "x": 1.35,
+       "z": 0.55
+      },
+      "height": 260
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:struck",
+     "type": "punch"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s042",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "Goal!"
+    },
+    {
+     "narration": "One all, and the stadium exploded."
+    },
+    {
+     "narration": "Two minutes later, the ball fell to Rico again on the edge of the box."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.32,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:Goal+0.6",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:Goal-0.45",
+       "do": "kick",
+       "dur": 1.1
+      },
+      {
+       "at": "w:Goal+1.2",
+       "do": "celebrate",
+       "style": "knee_slide",
+       "dur": 3
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "pan_right"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.39,
+     "z": 0.07,
+     "anim": {
+      "type": "kick",
+      "at": "w:Goal",
+      "dur": 0.7,
+      "to": {
+       "x": 1.35,
+       "z": 0.55
+      },
+      "height": 260
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:Goal",
+     "type": "punch"
+    },
+    {
+     "at": "w:Goal+0.9",
+     "type": "confetti"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.75
+  },
+  {
+   "id": "s043",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "Nobody breathed."
+    },
+    {
+     "narration": "He curled it into the top corner."
+    },
+    {
+     "narration": "Two one!"
+    },
+    {
+     "narration": "Aurora FC were champions, and Rico slid across the grass on his knees."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "camera",
+     "expr": "excited",
+     "action": "lift_trophy",
+     "hold": {
+      "N": "trophy"
+     }
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "full",
+      "move": "push_in"
+     },
+     {
+      "at": "w:FC",
+      "shot": "medium_close",
+      "focus": "rico_mendoza",
+      "move": "push_in"
+     }
+    ]
+   },
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "confetti",
+     "dur": 6
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s044",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "That night, Rico lifted the trophy above his head under a storm of confetti."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night"
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "camera",
+     "expr": "excited",
+     "action": "lift_trophy",
+     "hold": {
+      "N": "trophy"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "confetti",
+     "dur": 6
+    }
+   ],
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 7",
+     "text": "Conclusion"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "s045",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "Marco walked over and shook his hand."
+    },
+    {
+     "narration": "For once, he had nothing to say."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night",
+    "crowd": [
+     "#d8262c",
+     "#f2c230",
+     "#ffffff"
+    ]
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "marco_silva",
+     "x": -0.05,
+     "z": 0.1,
+     "dir": "right",
+     "expr": "sad",
+     "actions": [
+      {
+       "at": 0,
+       "do": "walk",
+       "to": {
+        "x": 0.38
+       }
+      },
+      {
+       "at": "w:shook",
+       "do": "shake_hands",
+       "dur": 2.2
+      }
+     ],
+     "look": "rico_mendoza"
+    },
+    {
+     "id": "rico_mendoza",
+     "x": 0.62,
+     "z": 0.1,
+     "dir": "left",
+     "expr": "proud",
+     "actions": [
+      {
+       "at": "w:shook",
+       "do": "shake_hands",
+       "dur": 2.2
+      }
+     ],
+     "look": "marco_silva",
+     "exprs": [
+      {
+       "at": "w:nothing",
+       "expr": "smile"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "w:nothing",
+      "shot": "closeup",
+      "focus": "marco_silva",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "transition": "cut",
+   "hold": 0.75
+  },
+  {
+   "id": "s046",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "In the stands, a tired man in a green shirt was crying the happiest tears of his life."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night",
+    "crowd": [
+     "#d8262c",
+     "#f2c230",
+     "#ffffff"
+    ],
+    "view": "crowd"
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "dad_carlos",
+     "x": 0.4,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "crying",
+     "action": "clap"
+    },
+    {
+     "id": "mum_elena",
+     "x": 0.68,
+     "z": 0.1,
+     "dir": "left",
+     "expr": "crying",
+     "action": "pray",
+     "look": "dad_carlos"
+    }
+   ],
+   "camera": {
+    "shot": "two_shot",
+    "move": "slow_push"
+   },
+   "hold": 0.75,
+   "transition": "dissolve",
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "confetti",
+     "dur": 7
+    }
+   ]
+  },
+  {
+   "id": "s047",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "A few months later, Rico won the award for the best young player in the world."
+    }
+   ],
+   "location": "stage",
+   "env": {
+    "colors": [
+     "#f2c230",
+     "#ffffff",
+     "#2a4fa8"
+    ]
+   },
+   "lighting": "golden",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "variant": "suit",
+     "x": 0.5,
+     "z": 0.15,
+     "dir": "camera",
+     "expr": "excited",
+     "action": "hold_up",
+     "hold": {
+      "N": "golden_ball"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "focus": "rico_mendoza",
+    "move": "push_in"
+   },
+   "hold": 0.75,
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "lower_third",
+     "at": 0.6,
+     "text": "Rico Mendoza",
+     "sub": "Best young player in the world",
+     "color": "#f2c230"
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "fanfare"
+    },
+    {
+     "at": 0.4,
+     "name": "applause",
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "id": "s048",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "On stage, he looked at the crowd and said just one thing."
+    }
+   ],
+   "location": "stage",
+   "env": {
+    "colors": [
+     "#f2c230",
+     "#ffffff",
+     "#2a4fa8"
+    ]
+   },
+   "lighting": "golden",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "variant": "suit",
+     "x": 0.5,
+     "z": 0.15,
+     "dir": "camera",
+     "expr": "thinking",
+     "exprs": [
+      {
+       "at": "w:crowd",
+       "expr": "smile"
+      }
+     ],
+     "action": "look_around",
+     "hold": {
+      "N": "microphone"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "focus": "rico_mendoza",
+    "move": "slow_push"
+   },
+   "transition": "cut",
+   "hold": 0.75
+  },
+  {
+   "id": "s049",
+   "act": "conclusion",
+   "lines": [
+    {
+     "speaker": "rico_mendoza",
+     "text": "This is for the kid on the dirt field. Never let anyone tell you that you are too small."
+    }
+   ],
+   "location": "stage",
+   "env": {
+    "colors": [
+     "#f2c230",
+     "#ffffff",
+     "#2a4fa8"
+    ]
+   },
+   "lighting": "golden",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "variant": "suit",
+     "x": 0.5,
+     "z": 0.15,
+     "dir": "camera",
+     "expr": "proud",
+     "action": "talk",
+     "hold": {
+      "N": "microphone"
+     },
+     "exprs": [
+      {
+       "at": "w:Never",
+       "expr": "determined"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "closeup",
+      "focus": "rico_mendoza",
+      "move": "slow_push"
+     },
+     {
+      "at": "w:Never",
+      "shot": "ecu",
+      "focus": "rico_mendoza",
+      "move": "push_in"
+     }
+    ]
+   },
+   "hold": 0.75,
+   "transition": "cut"
+  },
+  {
+   "id": "s050",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "And somewhere in Sao Miguel, on a field of dirt, a little kid picked up a ball and started to dream."
+    }
+   ],
+   "location": "park",
+   "env": {
+    "time": "sunset"
+   },
+   "lighting": "warm",
+   "actors": [
+    {
+     "id": "rico_mendoza",
+     "variant": "kid",
+     "as": "little_kid",
+     "x": 0.5,
+     "z": 0.45,
+     "dir": "right",
+     "expr": "happy",
+     "action": "juggle",
+     "outfit": {
+      "type": "casual",
+      "top": "#7cc0ea",
+      "trousers": "#3b6fb6"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "drift"
+   },
+   "transition": "dissolve",
+   "hold": 2.2,
+   "props": [
+    {
+     "type": "ball",
+     "anim": {
+      "type": "juggle",
+      "actor": "little_kid",
+      "at": 0
+     }
+    }
+   ],
+   "overlays": [
+    {
+     "type": "title",
+     "at": "w:dream+0.3",
+     "text": "The Kid From Sao Miguel",
+     "color": "#1d2a5a"
+    }
+   ]
+  }
+ ],
+ "_autoboard": "generated by tools/autoboard.py from script.txt - refine freely"
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Mr. Mendes",
+ "role": "super agent",
+ "voice": "am_eric",
+ "skin": "olive",
+ "hair": {
+  "style": "slick",
+  "color": "black"
+ },
+ "features": {
+  "glasses": "#1b1b1f"
+ },
+ "beard": {
+  "style": "stubble",
+  "color": "black"
+ },
+ "outfit": {
+  "type": "suit",
+  "jacket": "#3a3f4f",
+  "tie": "#f2c230",
+  "trousers": "#3a3f4f"
+ },
+ "id": "agent_mendes"
+}

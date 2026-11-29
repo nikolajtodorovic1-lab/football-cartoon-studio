@@ -1,0 +1,18 @@
+{
+ "name": "Sam Okafor",
+ "role": "forward",
+ "voice": "am_onyx",
+ "skin": "dark",
+ "hair": {
+  "style": "dreads",
+  "color": "black",
+  "highlight": "#e9d48a"
+ },
+ "outfit": {
+  "type": "kit",
+  "team": "port_royal",
+  "number": 11,
+  "shirtName": "OKAFOR"
+ },
+ "id": "sam_okafor"
+}

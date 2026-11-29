@@ -1,0 +1,30 @@
+{
+ "name": "Marco Silva",
+ "role": "winger, the rival",
+ "voice": "am_liam",
+ "skin": "tan",
+ "hair": {
+  "style": "curly",
+  "color": "black",
+  "highlight": "blonde"
+ },
+ "nose": {
+  "type": "round"
+ },
+ "outfit": {
+  "type": "kit",
+  "team": "la_roja",
+  "number": 19,
+  "shirtName": "SILVA"
+ },
+ "variants": {
+  "casual": {
+   "outfit": {
+    "type": "casual",
+    "top": "#e8e8e8",
+    "trousers": "#2a2f3a"
+   }
+  }
+ },
+ "id": "marco_silva"
+}

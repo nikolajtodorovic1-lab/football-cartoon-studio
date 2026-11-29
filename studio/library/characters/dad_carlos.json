@@ -1,0 +1,25 @@
+{
+ "name": "Carlos",
+ "role": "father",
+ "voice": "am_santa",
+ "skin": "light",
+ "hair": {
+  "style": "short",
+  "color": "black"
+ },
+ "beard": {
+  "style": "mustache",
+  "color": "black"
+ },
+ "head": {
+  "w": 1.04,
+  "h": 1.0,
+  "jaw": 0.86
+ },
+ "outfit": {
+  "type": "casual",
+  "top": "#5a7f3a",
+  "trousers": "#3a3f4f"
+ },
+ "id": "dad_carlos"
+}

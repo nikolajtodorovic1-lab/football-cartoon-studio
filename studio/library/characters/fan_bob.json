@@ -1,0 +1,27 @@
+{
+ "name": "Bob",
+ "role": "superfan",
+ "voice": "bm_fable",
+ "skin": "pale",
+ "hair": {
+  "style": "spiky",
+  "color": "ginger"
+ },
+ "features": {
+  "freckles": true
+ },
+ "beard": {
+  "style": "stubble",
+  "color": "ginger"
+ },
+ "build": {
+  "width": 1.15
+ },
+ "outfit": {
+  "type": "kit",
+  "team": "aurora_fc",
+  "number": 12,
+  "shirtName": "BOB"
+ },
+ "id": "fan_bob"
+}

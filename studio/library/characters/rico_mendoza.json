@@ -1,0 +1,57 @@
+{
+ "name": "Rico Mendoza",
+ "role": "striker",
+ "voice": "am_echo",
+ "skin": "brown",
+ "hair": {
+  "style": "twists",
+  "color": "black",
+  "highlight": "#d9b45a"
+ },
+ "nose": {
+  "type": "round",
+  "size": 1.05
+ },
+ "outfit": {
+  "type": "kit",
+  "team": "aurora_fc",
+  "number": 9,
+  "shirtName": "MENDOZA"
+ },
+ "id": "rico_mendoza",
+ "variants": {
+  "kid": {
+   "build": {
+    "height": 0.64,
+    "width": 0.8,
+    "head": 1.14
+   },
+   "hair": {
+    "style": "short",
+    "highlight": null
+   },
+   "outfit": {
+    "type": "casual",
+    "top": "#f2c230",
+    "trousers": "#3b6fb6",
+    "shoes": "#e8e8e8"
+   }
+  },
+  "casual": {
+   "outfit": {
+    "type": "casual",
+    "top": "#2b2f3a",
+    "trousers": "#3b4a6b",
+    "shoes": "#e8e8e8"
+   }
+  },
+  "suit": {
+   "outfit": {
+    "type": "suit",
+    "jacket": "#1d2a6b",
+    "tie": "#f2c230",
+    "trousers": "#1d2a6b"
+   }
+  }
+ }
+}

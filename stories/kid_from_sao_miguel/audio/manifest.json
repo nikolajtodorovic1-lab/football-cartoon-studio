@@ -1,0 +1,9442 @@
+{
+"f589837d788eb5e5": {
+"file": "audio/clips/f589837d788eb5e5.wav",
+"dur": 1.492,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "stadium",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "was",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "shaking.",
+"s": 0.88,
+"e": 1.472
+}
+],
+"voice": "am_michael",
+"text": "The stadium was shaking.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"a7db48e131465667": {
+"file": "audio/clips/a7db48e131465667.wav",
+"dur": 2.488,
+"words": [
+{
+"w": "Ninety",
+"s": 0.0,
+"e": 0.42
+},
+{
+"w": "thousand",
+"s": 0.44,
+"e": 0.86
+},
+{
+"w": "fans",
+"s": 0.88,
+"e": 1.26
+},
+{
+"w": "were",
+"s": 1.28,
+"e": 1.42
+},
+{
+"w": "screaming",
+"s": 1.44,
+"e": 1.98
+},
+{
+"w": "his",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "name.",
+"s": 2.16,
+"e": 2.468
+}
+],
+"voice": "am_michael",
+"text": "Ninety thousand fans were screaming his name.",
+"engine": "kokoro",
+"timing": "parakeet 5/7"
+},
+"35f9a3c9f896ab02": {
+"file": "audio/clips/35f9a3c9f896ab02.wav",
+"dur": 4.954,
+"words": [
+{
+"w": "But",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "one",
+"s": 0.24,
+"e": 0.46
+},
+{
+"w": "year",
+"s": 0.48,
+"e": 0.62
+},
+{
+"w": "earlier,",
+"s": 0.64,
+"e": 1.34
+},
+{
+"w": "doctors",
+"s": 1.36,
+"e": 1.9
+},
+{
+"w": "told",
+"s": 1.92,
+"e": 2.14
+},
+{
+"w": "Rico",
+"s": 2.16,
+"e": 2.7
+},
+{
+"w": "Mendoza",
+"s": 2.72,
+"e": 3.58
+},
+{
+"w": "he",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "might",
+"s": 3.76,
+"e": 3.98
+},
+{
+"w": "never",
+"s": 4.0,
+"e": 4.22
+},
+{
+"w": "play",
+"s": 4.24,
+"e": 4.54
+},
+{
+"w": "again.",
+"s": 4.56,
+"e": 4.934
+}
+],
+"voice": "am_michael",
+"text": "But one year earlier, doctors told Rico Mendoza he might never play again.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"b0f4bc9deba46e01": {
+"file": "audio/clips/b0f4bc9deba46e01.wav",
+"dur": 4.532,
+"words": [
+{
+"w": "This",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "is",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "the",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "story",
+"s": 0.56,
+"e": 0.94
+},
+{
+"w": "of",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "how",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "a",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "skinny",
+"s": 1.52,
+"e": 2.06
+},
+{
+"w": "kid",
+"s": 2.08,
+"e": 2.3
+},
+{
+"w": "from",
+"s": 2.32,
+"e": 2.54
+},
+{
+"w": "a",
+"s": 2.56,
+"e": 2.62
+},
+{
+"w": "dusty",
+"s": 2.64,
+"e": 3.18
+},
+{
+"w": "town",
+"s": 3.2,
+"e": 3.5
+},
+{
+"w": "became",
+"s": 3.52,
+"e": 3.82
+},
+{
+"w": "a",
+"s": 3.84,
+"e": 3.98
+},
+{
+"w": "legend.",
+"s": 4.0,
+"e": 4.512
+}
+],
+"voice": "am_michael",
+"text": "This is the story of how a skinny kid from a dusty town became a legend.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"3a2e3bbb7eea00e2": {
+"file": "audio/clips/3a2e3bbb7eea00e2.wav",
+"dur": 5.652,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "grew",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "up",
+"s": 0.72,
+"e": 0.78
+},
+{
+"w": "in",
+"s": 0.8,
+"e": 1.06
+},
+{
+"w": "Sao",
+"s": 1.08,
+"e": 1.34
+},
+{
+"w": "Miguel,",
+"s": 1.36,
+"e": 2.22
+},
+{
+"w": "a",
+"s": 2.24,
+"e": 2.46
+},
+{
+"w": "tiny",
+"s": 2.48,
+"e": 2.94
+},
+{
+"w": "town",
+"s": 2.96,
+"e": 3.34
+},
+{
+"w": "where",
+"s": 3.36,
+"e": 3.58
+},
+{
+"w": "the",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "only",
+"s": 3.76,
+"e": 3.98
+},
+{
+"w": "pitch",
+"s": 4.0,
+"e": 4.46
+},
+{
+"w": "was",
+"s": 4.48,
+"e": 4.62
+},
+{
+"w": "a",
+"s": 4.64,
+"e": 4.78
+},
+{
+"w": "field",
+"s": 4.8,
+"e": 5.02
+},
+{
+"w": "of",
+"s": 5.04,
+"e": 5.1
+},
+{
+"w": "dirt.",
+"s": 5.12,
+"e": 5.632
+}
+],
+"voice": "am_michael",
+"text": "Rico grew up in Sao Miguel, a tiny town where the only pitch was a field of dirt.",
+"engine": "kokoro",
+"timing": "parakeet 17/18"
+},
+"78ca6eb05af062be": {
+"file": "audio/clips/78ca6eb05af062be.wav",
+"dur": 6.752,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "2009",
+"s": 0.24,
+"e": 1.42
+},
+{
+"w": "he",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "was",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "nine",
+"s": 1.92,
+"e": 2.3
+},
+{
+"w": "years",
+"s": 2.32,
+"e": 2.62
+},
+{
+"w": "old,",
+"s": 2.64,
+"e": 3.26
+},
+{
+"w": "and",
+"s": 3.28,
+"e": 3.42
+},
+{
+"w": "he",
+"s": 3.44,
+"e": 3.58
+},
+{
+"w": "played",
+"s": 3.6,
+"e": 3.9
+},
+{
+"w": "barefoot",
+"s": 3.92,
+"e": 4.46
+},
+{
+"w": "with",
+"s": 4.48,
+"e": 4.62
+},
+{
+"w": "a",
+"s": 4.64,
+"e": 4.78
+},
+{
+"w": "ball",
+"s": 4.8,
+"e": 5.1
+},
+{
+"w": "that",
+"s": 5.12,
+"e": 5.26
+},
+{
+"w": "was",
+"s": 5.28,
+"e": 5.42
+},
+{
+"w": "more",
+"s": 5.44,
+"e": 5.66
+},
+{
+"w": "tape",
+"s": 5.68,
+"e": 6.14
+},
+{
+"w": "than",
+"s": 6.16,
+"e": 6.3
+},
+{
+"w": "leather.",
+"s": 6.32,
+"e": 6.732
+}
+],
+"voice": "am_michael",
+"text": "In 2009 he was nine years old, and he played barefoot with a ball that was more tape than leather.",
+"engine": "kokoro",
+"timing": "parakeet 20/20"
+},
+"1eb7195474138561": {
+"file": "audio/clips/1eb7195474138561.wav",
+"dur": 5.781,
+"words": [
+{
+"w": "Every",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "evening",
+"s": 0.4,
+"e": 0.78
+},
+{
+"w": "his",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "father",
+"s": 1.04,
+"e": 1.42
+},
+{
+"w": "came",
+"s": 1.44,
+"e": 1.66
+},
+{
+"w": "home",
+"s": 1.68,
+"e": 2.06
+},
+{
+"w": "tired",
+"s": 2.08,
+"e": 2.54
+},
+{
+"w": "from",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "two",
+"s": 2.8,
+"e": 3.02
+},
+{
+"w": "jobs,",
+"s": 3.04,
+"e": 3.9
+},
+{
+"w": "but",
+"s": 3.92,
+"e": 4.06
+},
+{
+"w": "he",
+"s": 4.08,
+"e": 4.3
+},
+{
+"w": "always",
+"s": 4.32,
+"e": 4.54
+},
+{
+"w": "stopped",
+"s": 4.56,
+"e": 5.02
+},
+{
+"w": "to",
+"s": 5.04,
+"e": 5.26
+},
+{
+"w": "watch.",
+"s": 5.28,
+"e": 5.761
+}
+],
+"voice": "am_michael",
+"text": "Every evening his father came home tired from two jobs, but he always stopped to watch.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"7fdbe7bc939594c5": {
+"file": "audio/clips/7fdbe7bc939594c5.wav",
+"dur": 2.642,
+"words": [
+{
+"w": "One",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "day,",
+"s": 0.32,
+"e": 0.7
+},
+{
+"w": "you",
+"s": 0.72,
+"e": 0.94
+},
+{
+"w": "will",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "play",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "in",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "a",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "real",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "stadium.",
+"s": 1.92,
+"e": 2.622
+}
+],
+"voice": "am_santa",
+"text": "One day, you will play in a real stadium.",
+"engine": "kokoro",
+"timing": "parakeet 9/9"
+},
+"86013c56d324e55d": {
+"file": "audio/clips/86013c56d324e55d.wav",
+"dur": 1.072,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "laughed.",
+"s": 0.56,
+"e": 1.052
+}
+],
+"voice": "am_michael",
+"text": "Rico laughed.",
+"engine": "kokoro",
+"timing": "parakeet 2/2"
+},
+"5c6f72881b1415a1": {
+"file": "audio/clips/5c6f72881b1415a1.wav",
+"dur": 1.828,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "thought",
+"s": 0.16,
+"e": 0.38
+},
+{
+"w": "his",
+"s": 0.4,
+"e": 0.62
+},
+{
+"w": "father",
+"s": 0.64,
+"e": 0.94
+},
+{
+"w": "was",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "joking.",
+"s": 1.2,
+"e": 1.808
+}
+],
+"voice": "am_michael",
+"text": "He thought his father was joking.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"ced95c1501c26c87": {
+"file": "audio/clips/ced95c1501c26c87.wav",
+"dur": 4.678,
+"words": [
+{
+"w": "At",
+"s": 0.0,
+"e": 0.5
+},
+{
+"w": "fourteen,",
+"s": 0.52,
+"e": 1.02
+},
+{
+"w": "Rico",
+"s": 1.04,
+"e": 1.74
+},
+{
+"w": "finally",
+"s": 1.76,
+"e": 2.06
+},
+{
+"w": "got",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "a",
+"s": 2.24,
+"e": 2.38
+},
+{
+"w": "trial",
+"s": 2.4,
+"e": 2.78
+},
+{
+"w": "at",
+"s": 2.8,
+"e": 2.86
+},
+{
+"w": "the",
+"s": 2.88,
+"e": 3.02
+},
+{
+"w": "Aurora",
+"s": 3.04,
+"e": 3.66
+},
+{
+"w": "FC",
+"s": 3.68,
+"e": 4.06
+},
+{
+"w": "academy.",
+"s": 4.08,
+"e": 4.658
+}
+],
+"voice": "am_michael",
+"text": "At fourteen, Rico finally got a trial at the Aurora FC academy.",
+"engine": "kokoro",
+"timing": "parakeet 11/12"
+},
+"4ac1ba480f3c758a": {
+"file": "audio/clips/4ac1ba480f3c758a.wav",
+"dur": 3.304,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "coach",
+"s": 0.16,
+"e": 0.54
+},
+{
+"w": "watched",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "him",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "for",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "ten",
+"s": 1.28,
+"e": 1.5
+},
+{
+"w": "minutes,",
+"s": 1.52,
+"e": 2.14
+},
+{
+"w": "then",
+"s": 2.16,
+"e": 2.46
+},
+{
+"w": "shook",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "his",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "head.",
+"s": 2.88,
+"e": 3.284
+}
+],
+"voice": "am_michael",
+"text": "The coach watched him for ten minutes, then shook his head.",
+"engine": "kokoro",
+"timing": "parakeet 10/11"
+},
+"0f43d5429f38bf8d": {
+"file": "audio/clips/0f43d5429f38bf8d.wav",
+"dur": 2.547,
+"words": [
+{
+"w": "Too",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "small.",
+"s": 0.32,
+"e": 0.62
+},
+{
+"w": "Too",
+"s": 0.64,
+"e": 0.86
+},
+{
+"w": "slow.",
+"s": 0.88,
+"e": 1.5
+},
+{
+"w": "Go",
+"s": 1.52,
+"e": 1.74
+},
+{
+"w": "home,",
+"s": 1.76,
+"e": 2.06
+},
+{
+"w": "kid.",
+"s": 2.08,
+"e": 2.527
+}
+],
+"voice": "bm_lewis",
+"text": "Too small. Too slow. Go home, kid.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"147c55f7c706c9a6": {
+"file": "audio/clips/147c55f7c706c9a6.wav",
+"dur": 3.205,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "walked",
+"s": 0.56,
+"e": 0.78
+},
+{
+"w": "home",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "in",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "the",
+"s": 1.2,
+"e": 1.26
+},
+{
+"w": "rain",
+"s": 1.28,
+"e": 1.82
+},
+{
+"w": "and",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "cried",
+"s": 2.0,
+"e": 2.38
+},
+{
+"w": "the",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "whole",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "way.",
+"s": 2.8,
+"e": 3.185
+}
+],
+"voice": "am_michael",
+"text": "Rico walked home in the rain and cried the whole way.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"8e60adad4b1ae0e2": {
+"file": "audio/clips/8e60adad4b1ae0e2.wav",
+"dur": 2.517,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "mother",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "found",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "him",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "sitting",
+"s": 1.04,
+"e": 1.42
+},
+{
+"w": "alone",
+"s": 1.44,
+"e": 1.74
+},
+{
+"w": "in",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "the",
+"s": 1.92,
+"e": 1.98
+},
+{
+"w": "kitchen.",
+"s": 2.0,
+"e": 2.497
+}
+],
+"voice": "am_michael",
+"text": "His mother found him sitting alone in the kitchen.",
+"engine": "kokoro",
+"timing": "parakeet 9/9"
+},
+"b0ede97305032854": {
+"file": "audio/clips/b0ede97305032854.wav",
+"dur": 2.351,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "get",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "bigger.",
+"s": 0.4,
+"e": 0.86
+},
+{
+"w": "Get",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "faster.",
+"s": 1.12,
+"e": 1.58
+},
+{
+"w": "And",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "go",
+"s": 1.76,
+"e": 1.98
+},
+{
+"w": "back.",
+"s": 2.0,
+"e": 2.331
+}
+],
+"voice": "af_heart",
+"text": "Then get bigger. Get faster. And go back.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"d49204e82f8a6109": {
+"file": "audio/clips/d49204e82f8a6109.wav",
+"dur": 1.02,
+"words": [
+{
+"w": "So",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "he",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "trained.",
+"s": 0.4,
+"e": 1.0
+}
+],
+"voice": "am_michael",
+"text": "So he trained.",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"46d17f493f356cf3": {
+"file": "audio/clips/46d17f493f356cf3.wav",
+"dur": 4.248,
+"words": [
+{
+"w": "Before",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "school,",
+"s": 0.48,
+"e": 0.94
+},
+{
+"w": "after",
+"s": 0.96,
+"e": 1.26
+},
+{
+"w": "school,",
+"s": 1.28,
+"e": 1.98
+},
+{
+"w": "and",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "long",
+"s": 2.16,
+"e": 2.46
+},
+{
+"w": "after",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "the",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "street",
+"s": 2.88,
+"e": 3.26
+},
+{
+"w": "lights",
+"s": 3.28,
+"e": 3.66
+},
+{
+"w": "came",
+"s": 3.68,
+"e": 3.9
+},
+{
+"w": "on.",
+"s": 3.92,
+"e": 4.229
+}
+],
+"voice": "am_michael",
+"text": "Before school, after school, and long after the street lights came on.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"0097abecfc2b7a41": {
+"file": "audio/clips/0097abecfc2b7a41.wav",
+"dur": 3.993,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "ran",
+"s": 0.16,
+"e": 0.46
+},
+{
+"w": "up",
+"s": 0.48,
+"e": 0.62
+},
+{
+"w": "the",
+"s": 0.64,
+"e": 0.7
+},
+{
+"w": "hill",
+"s": 0.72,
+"e": 1.1
+},
+{
+"w": "behind",
+"s": 1.12,
+"e": 1.42
+},
+{
+"w": "his",
+"s": 1.44,
+"e": 1.66
+},
+{
+"w": "house",
+"s": 1.68,
+"e": 2.22
+},
+{
+"w": "until",
+"s": 2.24,
+"e": 2.62
+},
+{
+"w": "his",
+"s": 2.64,
+"e": 2.86
+},
+{
+"w": "legs",
+"s": 2.88,
+"e": 3.18
+},
+{
+"w": "were",
+"s": 3.2,
+"e": 3.34
+},
+{
+"w": "shaking.",
+"s": 3.36,
+"e": 3.973
+}
+],
+"voice": "am_michael",
+"text": "He ran up the hill behind his house until his legs were shaking.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"b4009fd575818ea3": {
+"file": "audio/clips/b4009fd575818ea3.wav",
+"dur": 3.527,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "juggled",
+"s": 0.16,
+"e": 0.62
+},
+{
+"w": "the",
+"s": 0.64,
+"e": 0.7
+},
+{
+"w": "ball",
+"s": 0.72,
+"e": 1.1
+},
+{
+"w": "one",
+"s": 1.12,
+"e": 1.5
+},
+{
+"w": "thousand",
+"s": 1.52,
+"e": 1.9
+},
+{
+"w": "times",
+"s": 1.92,
+"e": 2.38
+},
+{
+"w": "every",
+"s": 2.4,
+"e": 2.7
+},
+{
+"w": "single",
+"s": 2.72,
+"e": 3.1
+},
+{
+"w": "night.",
+"s": 3.12,
+"e": 3.507
+}
+],
+"voice": "am_michael",
+"text": "He juggled the ball one thousand times every single night.",
+"engine": "kokoro",
+"timing": "parakeet 8/10"
+},
+"a75096363b59c94d": {
+"file": "audio/clips/a75096363b59c94d.wav",
+"dur": 5.922,
+"words": [
+{
+"w": "Two",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "years",
+"s": 0.32,
+"e": 0.54
+},
+{
+"w": "later,",
+"s": 0.56,
+"e": 1.02
+},
+{
+"w": "he",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "walked",
+"s": 1.2,
+"e": 1.58
+},
+{
+"w": "back",
+"s": 1.6,
+"e": 1.82
+},
+{
+"w": "into",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "the",
+"s": 2.0,
+"e": 2.22
+},
+{
+"w": "academy,",
+"s": 2.24,
+"e": 3.26
+},
+{
+"w": "and",
+"s": 3.28,
+"e": 3.42
+},
+{
+"w": "this",
+"s": 3.44,
+"e": 3.66
+},
+{
+"w": "time",
+"s": 3.68,
+"e": 3.9
+},
+{
+"w": "the",
+"s": 3.92,
+"e": 4.06
+},
+{
+"w": "coach",
+"s": 4.08,
+"e": 4.54
+},
+{
+"w": "could",
+"s": 4.56,
+"e": 4.78
+},
+{
+"w": "not",
+"s": 4.8,
+"e": 4.94
+},
+{
+"w": "stop",
+"s": 4.96,
+"e": 5.26
+},
+{
+"w": "watching.",
+"s": 5.28,
+"e": 5.902
+}
+],
+"voice": "am_michael",
+"text": "Two years later, he walked back into the academy, and this time the coach could not stop watching.",
+"engine": "kokoro",
+"timing": "parakeet 18/18"
+},
+"e6c581c1d9a5345b": {
+"file": "audio/clips/e6c581c1d9a5345b.wav",
+"dur": 4.432,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "2016",
+"s": 0.24,
+"e": 1.42
+},
+{
+"w": "Rico",
+"s": 1.68,
+"e": 2.3
+},
+{
+"w": "signed",
+"s": 2.32,
+"e": 2.62
+},
+{
+"w": "his",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "first",
+"s": 2.8,
+"e": 3.02
+},
+{
+"w": "professional",
+"s": 3.04,
+"e": 3.66
+},
+{
+"w": "contract.",
+"s": 3.68,
+"e": 4.412
+}
+],
+"voice": "am_michael",
+"text": "In 2016 Rico signed his first professional contract.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"3fe762c9e2e2a1a9": {
+"file": "audio/clips/3fe762c9e2e2a1a9.wav",
+"dur": 2.99,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "father",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "framed",
+"s": 0.56,
+"e": 1.1
+},
+{
+"w": "it",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "and",
+"s": 1.28,
+"e": 1.5
+},
+{
+"w": "hung",
+"s": 1.52,
+"e": 1.82
+},
+{
+"w": "it",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "above",
+"s": 2.0,
+"e": 2.3
+},
+{
+"w": "the",
+"s": 2.32,
+"e": 2.38
+},
+{
+"w": "sofa.",
+"s": 2.4,
+"e": 2.97
+}
+],
+"voice": "am_michael",
+"text": "His father framed it and hung it above the sofa.",
+"engine": "kokoro",
+"timing": "parakeet 10/10"
+},
+"3b7ae765634be3e1": {
+"file": "audio/clips/3b7ae765634be3e1.wav",
+"dur": 4.349,
+"words": [
+{
+"w": "At",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "eighteen",
+"s": 0.36,
+"e": 0.7
+},
+{
+"w": "he",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "made",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "his",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "debut,",
+"s": 1.28,
+"e": 2.06
+},
+{
+"w": "and",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "in",
+"s": 2.24,
+"e": 2.38
+},
+{
+"w": "his",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "first",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "game",
+"s": 2.8,
+"e": 3.1
+},
+{
+"w": "he",
+"s": 3.12,
+"e": 3.26
+},
+{
+"w": "scored",
+"s": 3.28,
+"e": 3.74
+},
+{
+"w": "twice.",
+"s": 3.76,
+"e": 4.329
+}
+],
+"voice": "am_michael",
+"text": "At eighteen he made his debut, and in his first game he scored twice.",
+"engine": "kokoro",
+"timing": "parakeet 13/14"
+},
+"a3442c9478325a0d": {
+"file": "audio/clips/a3442c9478325a0d.wav",
+"dur": 2.767,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "newspapers",
+"s": 0.16,
+"e": 0.86
+},
+{
+"w": "called",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "him",
+"s": 1.12,
+"e": 1.42
+},
+{
+"w": "\"The",
+"s": 1.44,
+"e": 1.66
+},
+{
+"w": "Kid",
+"s": 1.68,
+"e": 1.98
+},
+{
+"w": "From",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "Nowhere\".",
+"s": 2.16,
+"e": 2.747
+}
+],
+"voice": "am_michael",
+"text": "The newspapers called him \"The Kid From Nowhere\".",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"cca2a07ec4530ea4": {
+"file": "audio/clips/cca2a07ec4530ea4.wav",
+"dur": 5.836,
+"words": [
+{
+"w": "By",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "his",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "third",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "season",
+"s": 0.72,
+"e": 1.26
+},
+{
+"w": "he",
+"s": 1.28,
+"e": 1.42
+},
+{
+"w": "had",
+"s": 1.44,
+"e": 1.58
+},
+{
+"w": "scored",
+"s": 1.6,
+"e": 1.98
+},
+{
+"w": "61",
+"s": 2.0,
+"e": 2.7
+},
+{
+"w": "goals,",
+"s": 2.72,
+"e": 3.5
+},
+{
+"w": "and",
+"s": 3.52,
+"e": 3.66
+},
+{
+"w": "the",
+"s": 3.68,
+"e": 3.82
+},
+{
+"w": "biggest",
+"s": 3.84,
+"e": 4.22
+},
+{
+"w": "clubs",
+"s": 4.24,
+"e": 4.62
+},
+{
+"w": "in",
+"s": 4.64,
+"e": 4.78
+},
+{
+"w": "Europe",
+"s": 4.8,
+"e": 5.1
+},
+{
+"w": "were",
+"s": 5.12,
+"e": 5.26
+},
+{
+"w": "calling.",
+"s": 5.28,
+"e": 5.816
+}
+],
+"voice": "am_michael",
+"text": "By his third season he had scored 61 goals, and the biggest clubs in Europe were calling.",
+"engine": "kokoro",
+"timing": "parakeet 17/17"
+},
+"70d3cdc5ad6e191b": {
+"file": "audio/clips/70d3cdc5ad6e191b.wav",
+"dur": 1.961,
+"words": [
+{
+"w": "But",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "success",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "brought",
+"s": 0.72,
+"e": 1.02
+},
+{
+"w": "a",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "new",
+"s": 1.28,
+"e": 1.5
+},
+{
+"w": "problem.",
+"s": 1.52,
+"e": 1.941
+}
+],
+"voice": "am_michael",
+"text": "But success brought a new problem.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"c473b7bc7a26ecb5": {
+"file": "audio/clips/c473b7bc7a26ecb5.wav",
+"dur": 1.861,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "name",
+"s": 0.32,
+"e": 0.54
+},
+{
+"w": "was",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "Marco",
+"s": 0.72,
+"e": 1.26
+},
+{
+"w": "Silva.",
+"s": 1.28,
+"e": 1.841
+}
+],
+"voice": "am_michael",
+"text": "His name was Marco Silva.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"debf8c40ceeb40d1": {
+"file": "audio/clips/debf8c40ceeb40d1.wav",
+"dur": 4.226,
+"words": [
+{
+"w": "Marco",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "was",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "the",
+"s": 0.72,
+"e": 0.78
+},
+{
+"w": "star",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "of",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "Port",
+"s": 1.2,
+"e": 1.58
+},
+{
+"w": "Royal,",
+"s": 1.6,
+"e": 2.3
+},
+{
+"w": "fast,",
+"s": 2.32,
+"e": 2.94
+},
+{
+"w": "arrogant,",
+"s": 2.96,
+"e": 3.58
+},
+{
+"w": "and",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "loud.",
+"s": 3.76,
+"e": 4.206
+}
+],
+"voice": "am_michael",
+"text": "Marco was the star of Port Royal, fast, arrogant, and loud.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"3acee2474e6a14fc": {
+"file": "audio/clips/3acee2474e6a14fc.wav",
+"dur": 3.979,
+"words": [
+{
+"w": "At",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "a",
+"s": 0.24,
+"e": 0.3
+},
+{
+"w": "press",
+"s": 0.32,
+"e": 0.54
+},
+{
+"w": "conference,",
+"s": 0.56,
+"e": 1.34
+},
+{
+"w": "a",
+"s": 1.36,
+"e": 1.58
+},
+{
+"w": "journalist",
+"s": 1.6,
+"e": 2.22
+},
+{
+"w": "asked",
+"s": 2.24,
+"e": 2.46
+},
+{
+"w": "Marco",
+"s": 2.48,
+"e": 3.1
+},
+{
+"w": "about",
+"s": 3.12,
+"e": 3.26
+},
+{
+"w": "Rico.",
+"s": 3.28,
+"e": 3.959
+}
+],
+"voice": "am_michael",
+"text": "At a press conference, a journalist asked Marco about Rico.",
+"engine": "kokoro",
+"timing": "parakeet 10/10"
+},
+"fabb101fdedc0372": {
+"file": "audio/clips/fabb101fdedc0372.wav",
+"dur": 3.522,
+"words": [
+{
+"w": "Rico?",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "He",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "is",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "a",
+"s": 0.88,
+"e": 0.94
+},
+{
+"w": "nice",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "story.",
+"s": 1.2,
+"e": 1.74
+},
+{
+"w": "But",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "stories",
+"s": 1.92,
+"e": 2.38
+},
+{
+"w": "do",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "not",
+"s": 2.56,
+"e": 2.62
+},
+{
+"w": "win",
+"s": 2.64,
+"e": 2.94
+},
+{
+"w": "finals.",
+"s": 2.96,
+"e": 3.502
+}
+],
+"voice": "am_liam",
+"text": "Rico? He is a nice story. But stories do not win finals.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"3b07c1a727b57bf9": {
+"file": "audio/clips/3b07c1a727b57bf9.wav",
+"dur": 4.739,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "read",
+"s": 0.64,
+"e": 0.86
+},
+{
+"w": "the",
+"s": 0.88,
+"e": 0.94
+},
+{
+"w": "headline",
+"s": 0.96,
+"e": 1.5
+},
+{
+"w": "the",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "next",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "morning",
+"s": 1.92,
+"e": 2.54
+},
+{
+"w": "and",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "felt",
+"s": 2.8,
+"e": 3.18
+},
+{
+"w": "something",
+"s": 3.2,
+"e": 3.42
+},
+{
+"w": "burning",
+"s": 3.44,
+"e": 3.98
+},
+{
+"w": "inside",
+"s": 4.0,
+"e": 4.38
+},
+{
+"w": "him.",
+"s": 4.4,
+"e": 4.719
+}
+],
+"voice": "am_michael",
+"text": "Rico read the headline the next morning and felt something burning inside him.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"bbaf4c9dc32589a6": {
+"file": "audio/clips/bbaf4c9dc32589a6.wav",
+"dur": 3.76,
+"words": [
+{
+"w": "Then,",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "in",
+"s": 0.32,
+"e": 0.46
+},
+{
+"w": "a",
+"s": 0.48,
+"e": 0.54
+},
+{
+"w": "cold",
+"s": 0.56,
+"e": 0.78
+},
+{
+"w": "night",
+"s": 0.8,
+"e": 1.1
+},
+{
+"w": "match",
+"s": 1.12,
+"e": 1.42
+},
+{
+"w": "in",
+"s": 1.44,
+"e": 1.58
+},
+{
+"w": "February,",
+"s": 1.6,
+"e": 2.54
+},
+{
+"w": "everything",
+"s": 2.56,
+"e": 2.94
+},
+{
+"w": "went",
+"s": 2.96,
+"e": 3.26
+},
+{
+"w": "wrong.",
+"s": 3.28,
+"e": 3.74
+}
+],
+"voice": "am_michael",
+"text": "Then, in a cold night match in February, everything went wrong.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"75ea46091844974b": {
+"file": "audio/clips/75ea46091844974b.wav",
+"dur": 5.13,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "chased",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "a",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "long",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "ball,",
+"s": 1.28,
+"e": 1.98
+},
+{
+"w": "a",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "defender",
+"s": 2.16,
+"e": 2.7
+},
+{
+"w": "slid",
+"s": 2.72,
+"e": 3.1
+},
+{
+"w": "in,",
+"s": 3.12,
+"e": 3.5
+},
+{
+"w": "and",
+"s": 3.52,
+"e": 3.66
+},
+{
+"w": "he",
+"s": 3.68,
+"e": 3.74
+},
+{
+"w": "heard",
+"s": 3.76,
+"e": 3.98
+},
+{
+"w": "a",
+"s": 4.0,
+"e": 4.14
+},
+{
+"w": "terrible",
+"s": 4.16,
+"e": 4.62
+},
+{
+"w": "crack.",
+"s": 4.64,
+"e": 5.11
+}
+],
+"voice": "am_michael",
+"text": "Rico chased a long ball, a defender slid in, and he heard a terrible crack.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"12b43f16897811e9": {
+"file": "audio/clips/12b43f16897811e9.wav",
+"dur": 3.572,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "was",
+"s": 0.16,
+"e": 0.3
+},
+{
+"w": "carried",
+"s": 0.32,
+"e": 0.62
+},
+{
+"w": "off",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "the",
+"s": 0.8,
+"e": 0.94
+},
+{
+"w": "pitch,",
+"s": 0.96,
+"e": 1.58
+},
+{
+"w": "and",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "the",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "whole",
+"s": 1.92,
+"e": 2.14
+},
+{
+"w": "stadium",
+"s": 2.16,
+"e": 2.7
+},
+{
+"w": "went",
+"s": 2.72,
+"e": 2.94
+},
+{
+"w": "silent.",
+"s": 2.96,
+"e": 3.552
+}
+],
+"voice": "am_michael",
+"text": "He was carried off the pitch, and the whole stadium went silent.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"dfaf70177600095a": {
+"file": "audio/clips/dfaf70177600095a.wav",
+"dur": 3.333,
+"words": [
+{
+"w": "At",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.24,
+"e": 0.3
+},
+{
+"w": "hospital,",
+"s": 0.32,
+"e": 1.1
+},
+{
+"w": "the",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "doctor",
+"s": 1.28,
+"e": 1.74
+},
+{
+"w": "did",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "not",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "even",
+"s": 2.08,
+"e": 2.3
+},
+{
+"w": "try",
+"s": 2.32,
+"e": 2.54
+},
+{
+"w": "to",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "smile.",
+"s": 2.8,
+"e": 3.313
+}
+],
+"voice": "am_michael",
+"text": "At the hospital, the doctor did not even try to smile.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"4111b997a7369fa6": {
+"file": "audio/clips/4111b997a7369fa6.wav",
+"dur": 1.885,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "ligament",
+"s": 0.16,
+"e": 0.54
+},
+{
+"w": "in",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "his",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "knee",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "was",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "torn.",
+"s": 1.36,
+"e": 1.865
+}
+],
+"voice": "am_michael",
+"text": "The ligament in his knee was torn.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"6061efd302f1d989": {
+"file": "audio/clips/6061efd302f1d989.wav",
+"dur": 1.791,
+"words": [
+{
+"w": "Nine",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "months",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "out,",
+"s": 0.72,
+"e": 0.98
+},
+{
+"w": "maybe",
+"s": 1.0,
+"e": 1.26
+},
+{
+"w": "longer.",
+"s": 1.28,
+"e": 1.771
+}
+],
+"voice": "am_michael",
+"text": "Nine months out, maybe longer.",
+"engine": "kokoro",
+"timing": "parakeet 4/5"
+},
+"8d8484800d360027": {
+"file": "audio/clips/8d8484800d360027.wav",
+"dur": 2.19,
+"words": [
+{
+"w": "Some",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "people",
+"s": 0.4,
+"e": 0.62
+},
+{
+"w": "said",
+"s": 0.64,
+"e": 0.86
+},
+{
+"w": "his",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "career",
+"s": 1.12,
+"e": 1.5
+},
+{
+"w": "was",
+"s": 1.52,
+"e": 1.74
+},
+{
+"w": "over.",
+"s": 1.76,
+"e": 2.17
+}
+],
+"voice": "am_michael",
+"text": "Some people said his career was over.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"fcdc35aeb40d5a59": {
+"file": "audio/clips/fcdc35aeb40d5a59.wav",
+"dur": 2.932,
+"words": [
+{
+"w": "For",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "weeks",
+"s": 0.16,
+"e": 0.54
+},
+{
+"w": "Rico",
+"s": 0.56,
+"e": 1.26
+},
+{
+"w": "barely",
+"s": 1.28,
+"e": 1.58
+},
+{
+"w": "left",
+"s": 1.6,
+"e": 1.9
+},
+{
+"w": "his",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "hotel",
+"s": 2.08,
+"e": 2.46
+},
+{
+"w": "room.",
+"s": 2.48,
+"e": 2.912
+}
+],
+"voice": "am_michael",
+"text": "For weeks Rico barely left his hotel room.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"42adabc32139ccb9": {
+"file": "audio/clips/42adabc32139ccb9.wav",
+"dur": 1.733,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "one",
+"s": 0.32,
+"e": 0.46
+},
+{
+"w": "night",
+"s": 0.48,
+"e": 0.7
+},
+{
+"w": "his",
+"s": 0.72,
+"e": 0.94
+},
+{
+"w": "phone",
+"s": 0.96,
+"e": 1.26
+},
+{
+"w": "rang.",
+"s": 1.28,
+"e": 1.713
+}
+],
+"voice": "am_michael",
+"text": "Then one night his phone rang.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"a1399fa2220dabc2": {
+"file": "audio/clips/a1399fa2220dabc2.wav",
+"dur": 1.136,
+"words": [
+{
+"w": "It",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "was",
+"s": 0.16,
+"e": 0.38
+},
+{
+"w": "his",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "father.",
+"s": 0.56,
+"e": 1.116
+}
+],
+"voice": "am_michael",
+"text": "It was his father.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"4788955176b70a9f": {
+"file": "audio/clips/4788955176b70a9f.wav",
+"dur": 5.306,
+"words": [
+{
+"w": "Do",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "you",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "remember",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "the",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "dirt",
+"s": 0.88,
+"e": 1.26
+},
+{
+"w": "field?",
+"s": 1.28,
+"e": 1.9
+},
+{
+"w": "You",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "did",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "not",
+"s": 2.24,
+"e": 2.38
+},
+{
+"w": "need",
+"s": 2.4,
+"e": 2.62
+},
+{
+"w": "a",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "stadium",
+"s": 2.8,
+"e": 3.42
+},
+{
+"w": "then.",
+"s": 3.44,
+"e": 3.98
+},
+{
+"w": "You",
+"s": 4.0,
+"e": 4.14
+},
+{
+"w": "only",
+"s": 4.16,
+"e": 4.38
+},
+{
+"w": "needed",
+"s": 4.4,
+"e": 4.62
+},
+{
+"w": "a",
+"s": 4.64,
+"e": 4.78
+},
+{
+"w": "ball.",
+"s": 4.8,
+"e": 5.286
+}
+],
+"voice": "am_santa",
+"text": "Do you remember the dirt field? You did not need a stadium then. You only needed a ball.",
+"engine": "kokoro",
+"timing": "parakeet 18/18"
+},
+"c2aeed528b72530b": {
+"file": "audio/clips/c2aeed528b72530b.wav",
+"dur": 4.411,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "next",
+"s": 0.16,
+"e": 0.38
+},
+{
+"w": "morning,",
+"s": 0.4,
+"e": 1.1
+},
+{
+"w": "Rico",
+"s": 1.12,
+"e": 1.82
+},
+{
+"w": "was",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "back",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "at",
+"s": 2.16,
+"e": 2.3
+},
+{
+"w": "the",
+"s": 2.32,
+"e": 2.46
+},
+{
+"w": "training",
+"s": 2.48,
+"e": 2.86
+},
+{
+"w": "ground",
+"s": 2.88,
+"e": 3.26
+},
+{
+"w": "before",
+"s": 3.28,
+"e": 3.58
+},
+{
+"w": "anyone",
+"s": 3.6,
+"e": 3.98
+},
+{
+"w": "else.",
+"s": 4.0,
+"e": 4.391
+}
+],
+"voice": "am_michael",
+"text": "The next morning, Rico was back at the training ground before anyone else.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"ec9d460a0ca02ab2": {
+"file": "audio/clips/ec9d460a0ca02ab2.wav",
+"dur": 1.402,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "walked",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "with",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "crutches.",
+"s": 0.72,
+"e": 1.382
+}
+],
+"voice": "am_michael",
+"text": "He walked with crutches.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"4320b9a27daf08a7": {
+"file": "audio/clips/4320b9a27daf08a7.wav",
+"dur": 1.454,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "he",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "walked",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "without",
+"s": 0.72,
+"e": 1.02
+},
+{
+"w": "them.",
+"s": 1.04,
+"e": 1.434
+}
+],
+"voice": "am_michael",
+"text": "Then he walked without them.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"6e9c0d633bbb465c": {
+"file": "audio/clips/6e9c0d633bbb465c.wav",
+"dur": 0.985,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "he",
+"s": 0.32,
+"e": 0.46
+},
+{
+"w": "ran.",
+"s": 0.48,
+"e": 0.965
+}
+],
+"voice": "am_michael",
+"text": "Then he ran.",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"35e84b7c4b0261ce": {
+"file": "audio/clips/35e84b7c4b0261ce.wav",
+"dur": 4.13,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "coach",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "watched",
+"s": 0.64,
+"e": 1.02
+},
+{
+"w": "from",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "the",
+"s": 1.28,
+"e": 1.5
+},
+{
+"w": "side",
+"s": 1.52,
+"e": 2.06
+},
+{
+"w": "and",
+"s": 2.08,
+"e": 2.3
+},
+{
+"w": "could",
+"s": 2.32,
+"e": 2.54
+},
+{
+"w": "not",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "believe",
+"s": 2.8,
+"e": 3.1
+},
+{
+"w": "what",
+"s": 3.12,
+"e": 3.34
+},
+{
+"w": "he",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "was",
+"s": 3.52,
+"e": 3.66
+},
+{
+"w": "seeing.",
+"s": 3.68,
+"e": 4.11
+}
+],
+"voice": "am_michael",
+"text": "His coach watched from the side and could not believe what he was seeing.",
+"engine": "kokoro",
+"timing": "parakeet 14/14"
+},
+"d93785e69b5fae3c": {
+"file": "audio/clips/d93785e69b5fae3c.wav",
+"dur": 5.408,
+"words": [
+{
+"w": "Seven",
+"s": 0.0,
+"e": 0.28
+},
+{
+"w": "months",
+"s": 0.3,
+"e": 0.58
+},
+{
+"w": "after",
+"s": 0.6,
+"e": 0.88
+},
+{
+"w": "the",
+"s": 0.9,
+"e": 1.18
+},
+{
+"w": "injury,",
+"s": 1.2,
+"e": 1.9
+},
+{
+"w": "Rico",
+"s": 1.92,
+"e": 2.62
+},
+{
+"w": "was",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "fit",
+"s": 2.8,
+"e": 3.18
+},
+{
+"w": "again,",
+"s": 3.2,
+"e": 3.74
+},
+{
+"w": "just",
+"s": 3.76,
+"e": 3.98
+},
+{
+"w": "in",
+"s": 4.0,
+"e": 4.22
+},
+{
+"w": "time",
+"s": 4.24,
+"e": 4.46
+},
+{
+"w": "for",
+"s": 4.48,
+"e": 4.62
+},
+{
+"w": "the",
+"s": 4.64,
+"e": 4.86
+},
+{
+"w": "final.",
+"s": 4.88,
+"e": 5.388
+}
+],
+"voice": "am_michael",
+"text": "Seven months after the injury, Rico was fit again, just in time for the final.",
+"engine": "kokoro",
+"timing": "parakeet 11/15"
+},
+"fe1435ea7b3a380c": {
+"file": "audio/clips/fe1435ea7b3a380c.wav",
+"dur": 0.841,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "final.",
+"s": 0.24,
+"e": 0.821
+}
+],
+"voice": "am_michael",
+"text": "The final.",
+"engine": "kokoro",
+"timing": "parakeet 2/2"
+},
+"5cf9386b2d365866": {
+"file": "audio/clips/5cf9386b2d365866.wav",
+"dur": 2.183,
+"words": [
+{
+"w": "Aurora",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "FC",
+"s": 0.56,
+"e": 1.02
+},
+{
+"w": "against",
+"s": 1.04,
+"e": 1.34
+},
+{
+"w": "Port",
+"s": 1.36,
+"e": 1.66
+},
+{
+"w": "Royal.",
+"s": 1.68,
+"e": 2.163
+}
+],
+"voice": "am_michael",
+"text": "Aurora FC against Port Royal.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"f1556dde55424c87": {
+"file": "audio/clips/f1556dde55424c87.wav",
+"dur": 1.551,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "against",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "Marco.",
+"s": 0.88,
+"e": 1.531
+}
+],
+"voice": "am_michael",
+"text": "Rico against Marco.",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"5ca1b1c845f0ff40": {
+"file": "audio/clips/5ca1b1c845f0ff40.wav",
+"dur": 5.949,
+"words": [
+{
+"w": "Marco",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "scored",
+"s": 0.64,
+"e": 1.02
+},
+{
+"w": "after",
+"s": 1.04,
+"e": 1.38
+},
+{
+"w": "twenty",
+"s": 1.4,
+"e": 1.74
+},
+{
+"w": "minutes",
+"s": 1.76,
+"e": 2.22
+},
+{
+"w": "and",
+"s": 2.24,
+"e": 2.46
+},
+{
+"w": "ran",
+"s": 2.48,
+"e": 2.78
+},
+{
+"w": "to",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "the",
+"s": 2.96,
+"e": 3.02
+},
+{
+"w": "Aurora",
+"s": 3.04,
+"e": 3.74
+},
+{
+"w": "fans",
+"s": 3.76,
+"e": 4.22
+},
+{
+"w": "with",
+"s": 4.24,
+"e": 4.46
+},
+{
+"w": "his",
+"s": 4.48,
+"e": 4.7
+},
+{
+"w": "finger",
+"s": 4.72,
+"e": 5.1
+},
+{
+"w": "on",
+"s": 5.12,
+"e": 5.26
+},
+{
+"w": "his",
+"s": 5.28,
+"e": 5.42
+},
+{
+"w": "lips.",
+"s": 5.44,
+"e": 5.929
+}
+],
+"voice": "am_michael",
+"text": "Marco scored after twenty minutes and ran to the Aurora fans with his finger on his lips.",
+"engine": "kokoro",
+"timing": "parakeet 16/17"
+},
+"961db6894bceb95e": {
+"file": "audio/clips/961db6894bceb95e.wav",
+"dur": 2.429,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "score",
+"s": 0.16,
+"e": 0.54
+},
+{
+"w": "stayed",
+"s": 0.56,
+"e": 0.887
+},
+{
+"w": "one",
+"s": 0.907,
+"e": 1.233
+},
+{
+"w": "nil",
+"s": 1.253,
+"e": 1.58
+},
+{
+"w": "for",
+"s": 1.6,
+"e": 1.66
+},
+{
+"w": "over",
+"s": 1.68,
+"e": 1.82
+},
+{
+"w": "an",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "hour.",
+"s": 2.0,
+"e": 2.409
+}
+],
+"voice": "am_michael",
+"text": "The score stayed one nil for over an hour.",
+"engine": "kokoro",
+"timing": "parakeet 7/9"
+},
+"24e2c73c4e1d9f3e": {
+"file": "audio/clips/24e2c73c4e1d9f3e.wav",
+"dur": 1.267,
+"words": [
+{
+"w": "Time",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "was",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "running",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "out.",
+"s": 0.88,
+"e": 1.247
+}
+],
+"voice": "am_michael",
+"text": "Time was running out.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"968c9e702addcee6": {
+"file": "audio/clips/968c9e702addcee6.wav",
+"dur": 4.124,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "the",
+"s": 0.16,
+"e": 0.22
+},
+{
+"w": "88th",
+"s": 0.24,
+"e": 0.94
+},
+{
+"w": "minute,",
+"s": 0.96,
+"e": 1.5
+},
+{
+"w": "Rico",
+"s": 1.52,
+"e": 2.14
+},
+{
+"w": "picked",
+"s": 2.16,
+"e": 2.38
+},
+{
+"w": "up",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "the",
+"s": 2.56,
+"e": 2.62
+},
+{
+"w": "ball",
+"s": 2.64,
+"e": 2.94
+},
+{
+"w": "on",
+"s": 2.96,
+"e": 3.1
+},
+{
+"w": "the",
+"s": 3.12,
+"e": 3.18
+},
+{
+"w": "halfway",
+"s": 3.2,
+"e": 3.74
+},
+{
+"w": "line.",
+"s": 3.76,
+"e": 4.104
+}
+],
+"voice": "am_michael",
+"text": "In the 88th minute, Rico picked up the ball on the halfway line.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"0621d08d210e9fc7": {
+"file": "audio/clips/0621d08d210e9fc7.wav",
+"dur": 1.724,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "ran",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "past",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "one",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "defender.",
+"s": 1.04,
+"e": 1.704
+}
+],
+"voice": "am_michael",
+"text": "He ran past one defender.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"5492600b2cf83c00": {
+"file": "audio/clips/5492600b2cf83c00.wav",
+"dur": 0.878,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.23
+},
+{
+"w": "two.",
+"s": 0.25,
+"e": 0.858
+}
+],
+"voice": "am_michael",
+"text": "Then two.",
+"engine": "kokoro",
+"timing": "parakeet 1/2"
+},
+"9ba609b0b8ba2fc8": {
+"file": "audio/clips/9ba609b0b8ba2fc8.wav",
+"dur": 0.929,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "three.",
+"s": 0.4,
+"e": 0.909
+}
+],
+"voice": "am_michael",
+"text": "Then three.",
+"engine": "kokoro",
+"timing": "parakeet 2/2"
+},
+"9c522e4a1300f927": {
+"file": "audio/clips/9c522e4a1300f927.wav",
+"dur": 4.541,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "looked",
+"s": 0.24,
+"e": 0.46
+},
+{
+"w": "up,",
+"s": 0.48,
+"e": 0.86
+},
+{
+"w": "saw",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "the",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "keeper",
+"s": 1.28,
+"e": 1.66
+},
+{
+"w": "off",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "his",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "line,",
+"s": 2.08,
+"e": 2.54
+},
+{
+"w": "and",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "struck",
+"s": 2.8,
+"e": 3.1
+},
+{
+"w": "it",
+"s": 3.12,
+"e": 3.26
+},
+{
+"w": "with",
+"s": 3.28,
+"e": 3.58
+},
+{
+"w": "everything",
+"s": 3.6,
+"e": 3.9
+},
+{
+"w": "he",
+"s": 3.92,
+"e": 4.06
+},
+{
+"w": "had.",
+"s": 4.08,
+"e": 4.521
+}
+],
+"voice": "am_michael",
+"text": "He looked up, saw the keeper off his line, and struck it with everything he had.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"bff44bd59096b10c": {
+"file": "audio/clips/bff44bd59096b10c.wav",
+"dur": 0.647,
+"words": [
+{
+"w": "Goal!",
+"s": 0.16,
+"e": 0.627
+}
+],
+"voice": "am_michael",
+"text": "Goal!",
+"engine": "kokoro",
+"timing": "parakeet 1/1"
+},
+"bf92e9112a50bcff": {
+"file": "audio/clips/bf92e9112a50bcff.wav",
+"dur": 2.143,
+"words": [
+{
+"w": "One",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "all,",
+"s": 0.32,
+"e": 0.62
+},
+{
+"w": "and",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "the",
+"s": 0.8,
+"e": 0.94
+},
+{
+"w": "stadium",
+"s": 0.96,
+"e": 1.34
+},
+{
+"w": "exploded.",
+"s": 1.36,
+"e": 2.123
+}
+],
+"voice": "am_michael",
+"text": "One all, and the stadium exploded.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"9dbf5d5e7a0be5fb": {
+"file": "audio/clips/9dbf5d5e7a0be5fb.wav",
+"dur": 4.224,
+"words": [
+{
+"w": "Two",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "minutes",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "later,",
+"s": 0.56,
+"e": 1.1
+},
+{
+"w": "the",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "ball",
+"s": 1.28,
+"e": 1.58
+},
+{
+"w": "fell",
+"s": 1.6,
+"e": 1.82
+},
+{
+"w": "to",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "Rico",
+"s": 2.0,
+"e": 2.62
+},
+{
+"w": "again",
+"s": 2.64,
+"e": 2.86
+},
+{
+"w": "on",
+"s": 2.88,
+"e": 3.02
+},
+{
+"w": "the",
+"s": 3.04,
+"e": 3.1
+},
+{
+"w": "edge",
+"s": 3.12,
+"e": 3.42
+},
+{
+"w": "of",
+"s": 3.44,
+"e": 3.5
+},
+{
+"w": "the",
+"s": 3.52,
+"e": 3.66
+},
+{
+"w": "box.",
+"s": 3.68,
+"e": 4.204
+}
+],
+"voice": "am_michael",
+"text": "Two minutes later, the ball fell to Rico again on the edge of the box.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"16e06a3230169dd5": {
+"file": "audio/clips/16e06a3230169dd5.wav",
+"dur": 1.156,
+"words": [
+{
+"w": "Nobody",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "breathed.",
+"s": 0.48,
+"e": 1.136
+}
+],
+"voice": "am_michael",
+"text": "Nobody breathed.",
+"engine": "kokoro",
+"timing": "parakeet 2/2"
+},
+"2af636aa687ec362": {
+"file": "audio/clips/2af636aa687ec362.wav",
+"dur": 1.916,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "curled",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "it",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "into",
+"s": 0.8,
+"e": 0.94
+},
+{
+"w": "the",
+"s": 0.96,
+"e": 1.02
+},
+{
+"w": "top",
+"s": 1.04,
+"e": 1.34
+},
+{
+"w": "corner.",
+"s": 1.36,
+"e": 1.896
+}
+],
+"voice": "am_michael",
+"text": "He curled it into the top corner.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"6162218e92bbc898": {
+"file": "audio/clips/6162218e92bbc898.wav",
+"dur": 0.766,
+"words": [
+{
+"w": "Two",
+"s": 0.0,
+"e": 0.196
+},
+{
+"w": "one!",
+"s": 0.213,
+"e": 0.722
+}
+],
+"voice": "am_michael",
+"text": "Two one!",
+"engine": "kokoro",
+"timing": "estimated"
+},
+"27661dfa39d5c8fb": {
+"file": "audio/clips/27661dfa39d5c8fb.wav",
+"dur": 4.742,
+"words": [
+{
+"w": "Aurora",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "FC",
+"s": 0.56,
+"e": 0.94
+},
+{
+"w": "were",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "champions,",
+"s": 1.2,
+"e": 1.98
+},
+{
+"w": "and",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "Rico",
+"s": 2.16,
+"e": 2.78
+},
+{
+"w": "slid",
+"s": 2.8,
+"e": 3.02
+},
+{
+"w": "across",
+"s": 3.04,
+"e": 3.34
+},
+{
+"w": "the",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "grass",
+"s": 3.52,
+"e": 3.82
+},
+{
+"w": "on",
+"s": 3.84,
+"e": 3.98
+},
+{
+"w": "his",
+"s": 4.0,
+"e": 4.14
+},
+{
+"w": "knees.",
+"s": 4.16,
+"e": 4.722
+}
+],
+"voice": "am_michael",
+"text": "Aurora FC were champions, and Rico slid across the grass on his knees.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"51e2a6b5915f5bcd": {
+"file": "audio/clips/51e2a6b5915f5bcd.wav",
+"dur": 4.759,
+"words": [
+{
+"w": "That",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "night,",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "Rico",
+"s": 0.64,
+"e": 1.18
+},
+{
+"w": "lifted",
+"s": 1.2,
+"e": 1.5
+},
+{
+"w": "the",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "trophy",
+"s": 1.68,
+"e": 2.14
+},
+{
+"w": "above",
+"s": 2.16,
+"e": 2.46
+},
+{
+"w": "his",
+"s": 2.48,
+"e": 2.62
+},
+{
+"w": "head",
+"s": 2.64,
+"e": 3.1
+},
+{
+"w": "under",
+"s": 3.12,
+"e": 3.34
+},
+{
+"w": "a",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "storm",
+"s": 3.52,
+"e": 3.82
+},
+{
+"w": "of",
+"s": 3.84,
+"e": 4.07
+},
+{
+"w": "confetti.",
+"s": 4.09,
+"e": 4.739
+}
+],
+"voice": "am_michael",
+"text": "That night, Rico lifted the trophy above his head under a storm of confetti.",
+"engine": "kokoro",
+"timing": "parakeet 13/14"
+},
+"5b5b07d7c66aa7e2": {
+"file": "audio/clips/5b5b07d7c66aa7e2.wav",
+"dur": 2.193,
+"words": [
+{
+"w": "Marco",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "walked",
+"s": 0.64,
+"e": 0.94
+},
+{
+"w": "over",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "and",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "shook",
+"s": 1.28,
+"e": 1.58
+},
+{
+"w": "his",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "hand.",
+"s": 1.76,
+"e": 2.173
+}
+],
+"voice": "am_michael",
+"text": "Marco walked over and shook his hand.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"6e8093ed7f24e26c": {
+"file": "audio/clips/6e8093ed7f24e26c.wav",
+"dur": 1.853,
+"words": [
+{
+"w": "For",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "once,",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "he",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "had",
+"s": 0.8,
+"e": 0.94
+},
+{
+"w": "nothing",
+"s": 0.96,
+"e": 1.26
+},
+{
+"w": "to",
+"s": 1.28,
+"e": 1.42
+},
+{
+"w": "say.",
+"s": 1.44,
+"e": 1.833
+}
+],
+"voice": "am_michael",
+"text": "For once, he had nothing to say.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"89c6a46cb24413d4": {
+"file": "audio/clips/89c6a46cb24413d4.wav",
+"dur": 5.452,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.24,
+"e": 0.58
+},
+{
+"w": "stands,",
+"s": 0.6,
+"e": 0.94
+},
+{
+"w": "a",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "tired",
+"s": 1.12,
+"e": 1.66
+},
+{
+"w": "man",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "in",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "a",
+"s": 2.08,
+"e": 2.14
+},
+{
+"w": "green",
+"s": 2.16,
+"e": 2.54
+},
+{
+"w": "shirt",
+"s": 2.56,
+"e": 2.94
+},
+{
+"w": "was",
+"s": 2.96,
+"e": 3.18
+},
+{
+"w": "crying",
+"s": 3.2,
+"e": 3.66
+},
+{
+"w": "the",
+"s": 3.68,
+"e": 3.82
+},
+{
+"w": "happiest",
+"s": 3.84,
+"e": 4.3
+},
+{
+"w": "tears",
+"s": 4.32,
+"e": 4.7
+},
+{
+"w": "of",
+"s": 4.72,
+"e": 4.86
+},
+{
+"w": "his",
+"s": 4.88,
+"e": 5.02
+},
+{
+"w": "life.",
+"s": 5.04,
+"e": 5.432
+}
+],
+"voice": "am_michael",
+"text": "In the stands, a tired man in a green shirt was crying the happiest tears of his life.",
+"engine": "kokoro",
+"timing": "parakeet 17/18"
+},
+"d7eb536ae0fa7806": {
+"file": "audio/clips/d7eb536ae0fa7806.wav",
+"dur": 4.626,
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "few",
+"s": 0.16,
+"e": 0.38
+},
+{
+"w": "months",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "later,",
+"s": 0.72,
+"e": 1.18
+},
+{
+"w": "Rico",
+"s": 1.2,
+"e": 1.82
+},
+{
+"w": "won",
+"s": 1.84,
+"e": 2.06
+},
+{
+"w": "the",
+"s": 2.08,
+"e": 2.14
+},
+{
+"w": "award",
+"s": 2.16,
+"e": 2.54
+},
+{
+"w": "for",
+"s": 2.56,
+"e": 2.7
+},
+{
+"w": "the",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "best",
+"s": 2.88,
+"e": 3.18
+},
+{
+"w": "young",
+"s": 3.2,
+"e": 3.5
+},
+{
+"w": "player",
+"s": 3.52,
+"e": 3.82
+},
+{
+"w": "in",
+"s": 3.84,
+"e": 3.98
+},
+{
+"w": "the",
+"s": 4.0,
+"e": 4.14
+},
+{
+"w": "world.",
+"s": 4.16,
+"e": 4.606
+}
+],
+"voice": "am_michael",
+"text": "A few months later, Rico won the award for the best young player in the world.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"571703f9bb536c34": {
+"file": "audio/clips/571703f9bb536c34.wav",
+"dur": 3.402,
+"words": [
+{
+"w": "On",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "stage,",
+"s": 0.32,
+"e": 0.94
+},
+{
+"w": "he",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "looked",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "at",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "the",
+"s": 1.52,
+"e": 1.58
+},
+{
+"w": "crowd",
+"s": 1.6,
+"e": 1.98
+},
+{
+"w": "and",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "said",
+"s": 2.16,
+"e": 2.38
+},
+{
+"w": "just",
+"s": 2.4,
+"e": 2.62
+},
+{
+"w": "one",
+"s": 2.64,
+"e": 2.94
+},
+{
+"w": "thing.",
+"s": 2.96,
+"e": 3.382
+}
+],
+"voice": "am_michael",
+"text": "On stage, he looked at the crowd and said just one thing.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"26ed4aa46054a677": {
+"file": "audio/clips/26ed4aa46054a677.wav",
+"dur": 4.812,
+"words": [
+{
+"w": "This",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "is",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "for",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "the",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "kid",
+"s": 0.72,
+"e": 1.02
+},
+{
+"w": "on",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "the",
+"s": 1.2,
+"e": 1.26
+},
+{
+"w": "dirt",
+"s": 1.28,
+"e": 1.66
+},
+{
+"w": "field.",
+"s": 1.68,
+"e": 2.3
+},
+{
+"w": "Never",
+"s": 2.32,
+"e": 2.54
+},
+{
+"w": "let",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "anyone",
+"s": 2.8,
+"e": 3.26
+},
+{
+"w": "tell",
+"s": 3.28,
+"e": 3.42
+},
+{
+"w": "you",
+"s": 3.44,
+"e": 3.58
+},
+{
+"w": "that",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "you",
+"s": 3.76,
+"e": 3.9
+},
+{
+"w": "are",
+"s": 3.92,
+"e": 4.06
+},
+{
+"w": "too",
+"s": 4.08,
+"e": 4.3
+},
+{
+"w": "small.",
+"s": 4.32,
+"e": 4.792
+}
+],
+"voice": "am_echo",
+"text": "This is for the kid on the dirt field. Never let anyone tell you that you are too small.",
+"engine": "kokoro",
+"timing": "parakeet 19/19"
+},
+"b0baffe88198b5f7": {
+"file": "audio/clips/b0baffe88198b5f7.wav",
+"dur": 6.227,
+"words": [
+{
+"w": "And",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "somewhere",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "in",
+"s": 0.64,
+"e": 0.9
+},
+{
+"w": "Sao",
+"s": 0.92,
+"e": 1.18
+},
+{
+"w": "Miguel,",
+"s": 1.2,
+"e": 1.9
+},
+{
+"w": "on",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "a",
+"s": 2.08,
+"e": 2.14
+},
+{
+"w": "field",
+"s": 2.16,
+"e": 2.46
+},
+{
+"w": "of",
+"s": 2.48,
+"e": 2.54
+},
+{
+"w": "dirt,",
+"s": 2.56,
+"e": 3.26
+},
+{
+"w": "a",
+"s": 3.28,
+"e": 3.5
+},
+{
+"w": "little",
+"s": 3.52,
+"e": 3.74
+},
+{
+"w": "kid",
+"s": 3.76,
+"e": 4.06
+},
+{
+"w": "picked",
+"s": 4.08,
+"e": 4.38
+},
+{
+"w": "up",
+"s": 4.4,
+"e": 4.54
+},
+{
+"w": "a",
+"s": 4.56,
+"e": 4.62
+},
+{
+"w": "ball",
+"s": 4.64,
+"e": 5.02
+},
+{
+"w": "and",
+"s": 5.04,
+"e": 5.18
+},
+{
+"w": "started",
+"s": 5.2,
+"e": 5.5
+},
+{
+"w": "to",
+"s": 5.52,
+"e": 5.66
+},
+{
+"w": "dream.",
+"s": 5.68,
+"e": 6.207
+}
+],
+"voice": "am_michael",
+"text": "And somewhere in Sao Miguel, on a field of dirt, a little kid picked up a ball and started to dream.",
+"engine": "kokoro",
+"timing": "parakeet 20/21"
+},
+"8446c38433006aa0": {
+"file": "audio/clips/8446c38433006aa0.wav",
+"dur": 1.504,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "stadium",
+"s": 0.24,
+"e": 0.7
+},
+{
+"w": "was",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "shaking.",
+"s": 0.88,
+"e": 1.484
+}
+],
+"voice": "am_michael",
+"text": "The stadium was shaking.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"1ea3b4c6bf18db5c": {
+"file": "audio/clips/1ea3b4c6bf18db5c.wav",
+"dur": 2.681,
+"words": [
+{
+"w": "Ninety",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "thousand",
+"s": 0.48,
+"e": 0.94
+},
+{
+"w": "fans",
+"s": 0.96,
+"e": 1.34
+},
+{
+"w": "were",
+"s": 1.36,
+"e": 1.58
+},
+{
+"w": "screaming",
+"s": 1.6,
+"e": 2.14
+},
+{
+"w": "his",
+"s": 2.16,
+"e": 2.3
+},
+{
+"w": "name.",
+"s": 2.32,
+"e": 2.661
+}
+],
+"voice": "am_michael",
+"text": "Ninety thousand fans were screaming his name.",
+"engine": "kokoro",
+"timing": "parakeet 5/7"
+},
+"4eb61325e41a771b": {
+"file": "audio/clips/4eb61325e41a771b.wav",
+"dur": 5.208,
+"words": [
+{
+"w": "But",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "one",
+"s": 0.24,
+"e": 0.46
+},
+{
+"w": "year",
+"s": 0.48,
+"e": 0.7
+},
+{
+"w": "earlier,",
+"s": 0.72,
+"e": 1.42
+},
+{
+"w": "doctors",
+"s": 1.44,
+"e": 1.98
+},
+{
+"w": "told",
+"s": 2.0,
+"e": 2.3
+},
+{
+"w": "Rico",
+"s": 2.32,
+"e": 2.78
+},
+{
+"w": "Mendoza",
+"s": 2.8,
+"e": 3.74
+},
+{
+"w": "he",
+"s": 3.76,
+"e": 3.98
+},
+{
+"w": "might",
+"s": 4.0,
+"e": 4.22
+},
+{
+"w": "never",
+"s": 4.24,
+"e": 4.46
+},
+{
+"w": "play",
+"s": 4.48,
+"e": 4.78
+},
+{
+"w": "again.",
+"s": 4.8,
+"e": 5.188
+}
+],
+"voice": "am_michael",
+"text": "But one year earlier, doctors told Rico Mendoza he might never play again.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"67068cf208e1c2ff": {
+"file": "audio/clips/67068cf208e1c2ff.wav",
+"dur": 4.767,
+"words": [
+{
+"w": "This",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "is",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "the",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "story",
+"s": 0.56,
+"e": 0.94
+},
+{
+"w": "of",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "how",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "a",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "skinny",
+"s": 1.52,
+"e": 2.06
+},
+{
+"w": "kid",
+"s": 2.08,
+"e": 2.38
+},
+{
+"w": "from",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "a",
+"s": 2.56,
+"e": 2.7
+},
+{
+"w": "dusty",
+"s": 2.72,
+"e": 3.26
+},
+{
+"w": "town",
+"s": 3.28,
+"e": 3.66
+},
+{
+"w": "became",
+"s": 3.68,
+"e": 3.98
+},
+{
+"w": "a",
+"s": 4.0,
+"e": 4.14
+},
+{
+"w": "legend.",
+"s": 4.16,
+"e": 4.747
+}
+],
+"voice": "am_michael",
+"text": "This is the story of how a skinny kid from a dusty town became a legend.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"00421e25763df2c9": {
+"file": "audio/clips/00421e25763df2c9.wav",
+"dur": 5.797,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "grew",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "up",
+"s": 0.72,
+"e": 0.78
+},
+{
+"w": "in",
+"s": 0.8,
+"e": 1.06
+},
+{
+"w": "Sao",
+"s": 1.08,
+"e": 1.34
+},
+{
+"w": "Miguel,",
+"s": 1.36,
+"e": 2.3
+},
+{
+"w": "a",
+"s": 2.32,
+"e": 2.46
+},
+{
+"w": "tiny",
+"s": 2.48,
+"e": 2.94
+},
+{
+"w": "town",
+"s": 2.96,
+"e": 3.34
+},
+{
+"w": "where",
+"s": 3.36,
+"e": 3.66
+},
+{
+"w": "the",
+"s": 3.68,
+"e": 3.82
+},
+{
+"w": "only",
+"s": 3.84,
+"e": 4.06
+},
+{
+"w": "pitch",
+"s": 4.08,
+"e": 4.54
+},
+{
+"w": "was",
+"s": 4.56,
+"e": 4.7
+},
+{
+"w": "a",
+"s": 4.72,
+"e": 4.86
+},
+{
+"w": "field",
+"s": 4.88,
+"e": 5.1
+},
+{
+"w": "of",
+"s": 5.12,
+"e": 5.26
+},
+{
+"w": "dirt.",
+"s": 5.28,
+"e": 5.777
+}
+],
+"voice": "am_michael",
+"text": "Rico grew up in Sao Miguel, a tiny town where the only pitch was a field of dirt.",
+"engine": "kokoro",
+"timing": "parakeet 17/18"
+},
+"f2fd05a8c4d96672": {
+"file": "audio/clips/f2fd05a8c4d96672.wav",
+"dur": 6.937,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "2009",
+"s": 0.24,
+"e": 1.42
+},
+{
+"w": "he",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "was",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "nine",
+"s": 1.92,
+"e": 2.38
+},
+{
+"w": "years",
+"s": 2.4,
+"e": 2.62
+},
+{
+"w": "old,",
+"s": 2.64,
+"e": 3.34
+},
+{
+"w": "and",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "he",
+"s": 3.52,
+"e": 3.66
+},
+{
+"w": "played",
+"s": 3.68,
+"e": 3.98
+},
+{
+"w": "barefoot",
+"s": 4.0,
+"e": 4.62
+},
+{
+"w": "with",
+"s": 4.64,
+"e": 4.78
+},
+{
+"w": "a",
+"s": 4.8,
+"e": 4.86
+},
+{
+"w": "ball",
+"s": 4.88,
+"e": 5.26
+},
+{
+"w": "that",
+"s": 5.28,
+"e": 5.42
+},
+{
+"w": "was",
+"s": 5.44,
+"e": 5.58
+},
+{
+"w": "more",
+"s": 5.6,
+"e": 5.82
+},
+{
+"w": "tape",
+"s": 5.84,
+"e": 6.3
+},
+{
+"w": "than",
+"s": 6.32,
+"e": 6.46
+},
+{
+"w": "leather.",
+"s": 6.48,
+"e": 6.917
+}
+],
+"voice": "am_michael",
+"text": "In 2009 he was nine years old, and he played barefoot with a ball that was more tape than leather.",
+"engine": "kokoro",
+"timing": "parakeet 20/20"
+},
+"aba98254fc4504f2": {
+"file": "audio/clips/aba98254fc4504f2.wav",
+"dur": 6.651,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "mother",
+"s": 0.24,
+"e": 0.46
+},
+{
+"w": "sewed",
+"s": 0.48,
+"e": 0.94
+},
+{
+"w": "his",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "first",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "football",
+"s": 1.36,
+"e": 1.9
+},
+{
+"w": "shirt",
+"s": 1.92,
+"e": 2.3
+},
+{
+"w": "from",
+"s": 2.32,
+"e": 2.46
+},
+{
+"w": "an",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "old",
+"s": 2.72,
+"e": 3.02
+},
+{
+"w": "yellow",
+"s": 3.04,
+"e": 3.5
+},
+{
+"w": "curtain,",
+"s": 3.52,
+"e": 4.38
+},
+{
+"w": "and",
+"s": 4.4,
+"e": 4.54
+},
+{
+"w": "he",
+"s": 4.56,
+"e": 4.7
+},
+{
+"w": "wore",
+"s": 4.72,
+"e": 5.02
+},
+{
+"w": "it",
+"s": 5.04,
+"e": 5.26
+},
+{
+"w": "until",
+"s": 5.28,
+"e": 5.58
+},
+{
+"w": "it",
+"s": 5.6,
+"e": 5.74
+},
+{
+"w": "fell",
+"s": 5.76,
+"e": 6.06
+},
+{
+"w": "apart.",
+"s": 6.08,
+"e": 6.631
+}
+],
+"voice": "am_michael",
+"text": "His mother sewed his first football shirt from an old yellow curtain, and he wore it until it fell apart.",
+"engine": "kokoro",
+"timing": "parakeet 20/20"
+},
+"7821487f7c7e5646": {
+"file": "audio/clips/7821487f7c7e5646.wav",
+"dur": 5.933,
+"words": [
+{
+"w": "Every",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "evening",
+"s": 0.4,
+"e": 0.78
+},
+{
+"w": "his",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "father",
+"s": 1.04,
+"e": 1.42
+},
+{
+"w": "came",
+"s": 1.44,
+"e": 1.74
+},
+{
+"w": "home",
+"s": 1.76,
+"e": 2.06
+},
+{
+"w": "tired",
+"s": 2.08,
+"e": 2.62
+},
+{
+"w": "from",
+"s": 2.64,
+"e": 2.86
+},
+{
+"w": "two",
+"s": 2.88,
+"e": 3.1
+},
+{
+"w": "jobs,",
+"s": 3.12,
+"e": 4.06
+},
+{
+"w": "but",
+"s": 4.08,
+"e": 4.22
+},
+{
+"w": "he",
+"s": 4.24,
+"e": 4.46
+},
+{
+"w": "always",
+"s": 4.48,
+"e": 4.7
+},
+{
+"w": "stopped",
+"s": 4.72,
+"e": 5.18
+},
+{
+"w": "to",
+"s": 5.2,
+"e": 5.42
+},
+{
+"w": "watch.",
+"s": 5.44,
+"e": 5.913
+}
+],
+"voice": "am_michael",
+"text": "Every evening his father came home tired from two jobs, but he always stopped to watch.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"219b73b6898d5619": {
+"file": "audio/clips/219b73b6898d5619.wav",
+"dur": 2.792,
+"words": [
+{
+"w": "One",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "day,",
+"s": 0.32,
+"e": 0.78
+},
+{
+"w": "you",
+"s": 0.8,
+"e": 0.94
+},
+{
+"w": "will",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "play",
+"s": 1.2,
+"e": 1.42
+},
+{
+"w": "in",
+"s": 1.44,
+"e": 1.58
+},
+{
+"w": "a",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "real",
+"s": 1.76,
+"e": 2.06
+},
+{
+"w": "stadium.",
+"s": 2.08,
+"e": 2.772
+}
+],
+"voice": "am_santa",
+"text": "One day, you will play in a real stadium.",
+"engine": "kokoro",
+"timing": "parakeet 9/9"
+},
+"e70f92b96840fdfa": {
+"file": "audio/clips/e70f92b96840fdfa.wav",
+"dur": 1.088,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "laughed.",
+"s": 0.56,
+"e": 1.068
+}
+],
+"voice": "am_michael",
+"text": "Rico laughed.",
+"engine": "kokoro",
+"timing": "parakeet 2/2"
+},
+"39f662ecc461e367": {
+"file": "audio/clips/39f662ecc461e367.wav",
+"dur": 1.923,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "thought",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "his",
+"s": 0.4,
+"e": 0.62
+},
+{
+"w": "father",
+"s": 0.64,
+"e": 1.02
+},
+{
+"w": "was",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "joking.",
+"s": 1.2,
+"e": 1.903
+}
+],
+"voice": "am_michael",
+"text": "He thought his father was joking.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"2c7dcae3f6e09c1d": {
+"file": "audio/clips/2c7dcae3f6e09c1d.wav",
+"dur": 4.861,
+"words": [
+{
+"w": "At",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "fourteen,",
+"s": 0.56,
+"e": 1.1
+},
+{
+"w": "Rico",
+"s": 1.12,
+"e": 1.82
+},
+{
+"w": "finally",
+"s": 1.84,
+"e": 2.14
+},
+{
+"w": "got",
+"s": 2.16,
+"e": 2.3
+},
+{
+"w": "a",
+"s": 2.32,
+"e": 2.46
+},
+{
+"w": "trial",
+"s": 2.48,
+"e": 2.86
+},
+{
+"w": "at",
+"s": 2.88,
+"e": 3.02
+},
+{
+"w": "the",
+"s": 3.04,
+"e": 3.18
+},
+{
+"w": "Aurora",
+"s": 3.2,
+"e": 3.82
+},
+{
+"w": "FC",
+"s": 3.84,
+"e": 4.22
+},
+{
+"w": "academy.",
+"s": 4.24,
+"e": 4.841
+}
+],
+"voice": "am_michael",
+"text": "At fourteen, Rico finally got a trial at the Aurora FC academy.",
+"engine": "kokoro",
+"timing": "parakeet 11/12"
+},
+"668db88426fe0f65": {
+"file": "audio/clips/668db88426fe0f65.wav",
+"dur": 3.455,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "coach",
+"s": 0.16,
+"e": 0.54
+},
+{
+"w": "watched",
+"s": 0.56,
+"e": 0.94
+},
+{
+"w": "him",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "for",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "ten",
+"s": 1.36,
+"e": 1.58
+},
+{
+"w": "minutes,",
+"s": 1.6,
+"e": 2.22
+},
+{
+"w": "then",
+"s": 2.24,
+"e": 2.54
+},
+{
+"w": "shook",
+"s": 2.56,
+"e": 2.86
+},
+{
+"w": "his",
+"s": 2.88,
+"e": 3.02
+},
+{
+"w": "head.",
+"s": 3.04,
+"e": 3.435
+}
+],
+"voice": "am_michael",
+"text": "The coach watched him for ten minutes, then shook his head.",
+"engine": "kokoro",
+"timing": "parakeet 10/11"
+},
+"d4b71060857b6146": {
+"file": "audio/clips/d4b71060857b6146.wav",
+"dur": 2.731,
+"words": [
+{
+"w": "Too",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "small.",
+"s": 0.32,
+"e": 0.7
+},
+{
+"w": "Too",
+"s": 0.72,
+"e": 0.94
+},
+{
+"w": "slow.",
+"s": 0.96,
+"e": 1.66
+},
+{
+"w": "Go",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "home,",
+"s": 1.92,
+"e": 2.3
+},
+{
+"w": "kid.",
+"s": 2.32,
+"e": 2.711
+}
+],
+"voice": "bm_lewis",
+"text": "Too small. Too slow. Go home, kid.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"67df549607c3d0ce": {
+"file": "audio/clips/67df549607c3d0ce.wav",
+"dur": 3.393,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "walked",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "home",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "in",
+"s": 1.12,
+"e": 1.18
+},
+{
+"w": "the",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "rain",
+"s": 1.36,
+"e": 1.9
+},
+{
+"w": "and",
+"s": 1.92,
+"e": 2.14
+},
+{
+"w": "cried",
+"s": 2.16,
+"e": 2.54
+},
+{
+"w": "the",
+"s": 2.56,
+"e": 2.7
+},
+{
+"w": "whole",
+"s": 2.72,
+"e": 3.02
+},
+{
+"w": "way.",
+"s": 3.04,
+"e": 3.373
+}
+],
+"voice": "am_michael",
+"text": "Rico walked home in the rain and cried the whole way.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"77b2cb335440d3ac": {
+"file": "audio/clips/77b2cb335440d3ac.wav",
+"dur": 2.586,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "mother",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "found",
+"s": 0.64,
+"e": 0.86
+},
+{
+"w": "him",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "sitting",
+"s": 1.12,
+"e": 1.5
+},
+{
+"w": "alone",
+"s": 1.52,
+"e": 1.82
+},
+{
+"w": "in",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "the",
+"s": 2.0,
+"e": 2.06
+},
+{
+"w": "kitchen.",
+"s": 2.08,
+"e": 2.566
+}
+],
+"voice": "am_michael",
+"text": "His mother found him sitting alone in the kitchen.",
+"engine": "kokoro",
+"timing": "parakeet 9/9"
+},
+"70bc50cf887393ab": {
+"file": "audio/clips/70bc50cf887393ab.wav",
+"dur": 2.548,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "get",
+"s": 0.32,
+"e": 0.46
+},
+{
+"w": "bigger.",
+"s": 0.48,
+"e": 0.94
+},
+{
+"w": "Get",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "faster.",
+"s": 1.2,
+"e": 1.74
+},
+{
+"w": "And",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "go",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "back.",
+"s": 2.08,
+"e": 2.528
+}
+],
+"voice": "af_heart",
+"text": "Then get bigger. Get faster. And go back.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"6578db6cd47fafc7": {
+"file": "audio/clips/6578db6cd47fafc7.wav",
+"dur": 1.065,
+"words": [
+{
+"w": "So",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "he",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "trained.",
+"s": 0.4,
+"e": 1.045
+}
+],
+"voice": "am_michael",
+"text": "So he trained.",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"6d31faa062904b9d": {
+"file": "audio/clips/6d31faa062904b9d.wav",
+"dur": 4.361,
+"words": [
+{
+"w": "Before",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "school,",
+"s": 0.48,
+"e": 0.94
+},
+{
+"w": "after",
+"s": 0.96,
+"e": 1.26
+},
+{
+"w": "school,",
+"s": 1.28,
+"e": 2.06
+},
+{
+"w": "and",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "long",
+"s": 2.24,
+"e": 2.54
+},
+{
+"w": "after",
+"s": 2.56,
+"e": 2.86
+},
+{
+"w": "the",
+"s": 2.88,
+"e": 2.94
+},
+{
+"w": "street",
+"s": 2.96,
+"e": 3.34
+},
+{
+"w": "lights",
+"s": 3.36,
+"e": 3.74
+},
+{
+"w": "came",
+"s": 3.76,
+"e": 3.98
+},
+{
+"w": "on.",
+"s": 4.0,
+"e": 4.341
+}
+],
+"voice": "am_michael",
+"text": "Before school, after school, and long after the street lights came on.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"968b4270297d99b1": {
+"file": "audio/clips/968b4270297d99b1.wav",
+"dur": 4.077,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "ran",
+"s": 0.16,
+"e": 0.46
+},
+{
+"w": "up",
+"s": 0.48,
+"e": 0.62
+},
+{
+"w": "the",
+"s": 0.64,
+"e": 0.7
+},
+{
+"w": "hill",
+"s": 0.72,
+"e": 1.1
+},
+{
+"w": "behind",
+"s": 1.12,
+"e": 1.42
+},
+{
+"w": "his",
+"s": 1.44,
+"e": 1.66
+},
+{
+"w": "house",
+"s": 1.68,
+"e": 2.22
+},
+{
+"w": "until",
+"s": 2.24,
+"e": 2.7
+},
+{
+"w": "his",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "legs",
+"s": 2.88,
+"e": 3.26
+},
+{
+"w": "were",
+"s": 3.28,
+"e": 3.42
+},
+{
+"w": "shaking.",
+"s": 3.44,
+"e": 4.057
+}
+],
+"voice": "am_michael",
+"text": "He ran up the hill behind his house until his legs were shaking.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"c7b85a395710e2a9": {
+"file": "audio/clips/c7b85a395710e2a9.wav",
+"dur": 3.777,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "juggled",
+"s": 0.16,
+"e": 0.62
+},
+{
+"w": "the",
+"s": 0.64,
+"e": 0.7
+},
+{
+"w": "ball",
+"s": 0.72,
+"e": 1.153
+},
+{
+"w": "one",
+"s": 1.173,
+"e": 1.607
+},
+{
+"w": "thousand",
+"s": 1.627,
+"e": 2.06
+},
+{
+"w": "times",
+"s": 2.08,
+"e": 2.62
+},
+{
+"w": "every",
+"s": 2.64,
+"e": 2.94
+},
+{
+"w": "single",
+"s": 2.96,
+"e": 3.34
+},
+{
+"w": "night.",
+"s": 3.36,
+"e": 3.757
+}
+],
+"voice": "am_michael",
+"text": "He juggled the ball one thousand times every single night.",
+"engine": "kokoro",
+"timing": "parakeet 8/10"
+},
+"2ac419a8c0787047": {
+"file": "audio/clips/2ac419a8c0787047.wav",
+"dur": 6.127,
+"words": [
+{
+"w": "Two",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "years",
+"s": 0.32,
+"e": 0.54
+},
+{
+"w": "later,",
+"s": 0.56,
+"e": 1.02
+},
+{
+"w": "he",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "walked",
+"s": 1.28,
+"e": 1.66
+},
+{
+"w": "back",
+"s": 1.68,
+"e": 1.82
+},
+{
+"w": "into",
+"s": 1.84,
+"e": 2.06
+},
+{
+"w": "the",
+"s": 2.08,
+"e": 2.3
+},
+{
+"w": "academy,",
+"s": 2.32,
+"e": 3.34
+},
+{
+"w": "and",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "this",
+"s": 3.52,
+"e": 3.74
+},
+{
+"w": "time",
+"s": 3.76,
+"e": 4.06
+},
+{
+"w": "the",
+"s": 4.08,
+"e": 4.22
+},
+{
+"w": "coach",
+"s": 4.24,
+"e": 4.7
+},
+{
+"w": "could",
+"s": 4.72,
+"e": 4.86
+},
+{
+"w": "not",
+"s": 4.88,
+"e": 5.1
+},
+{
+"w": "stop",
+"s": 5.12,
+"e": 5.42
+},
+{
+"w": "watching.",
+"s": 5.44,
+"e": 6.107
+}
+],
+"voice": "am_michael",
+"text": "Two years later, he walked back into the academy, and this time the coach could not stop watching.",
+"engine": "kokoro",
+"timing": "parakeet 18/18"
+},
+"0485b1a841fa15b9": {
+"file": "audio/clips/0485b1a841fa15b9.wav",
+"dur": 4.577,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "2016",
+"s": 0.24,
+"e": 1.42
+},
+{
+"w": "Rico",
+"s": 1.76,
+"e": 2.38
+},
+{
+"w": "signed",
+"s": 2.4,
+"e": 2.7
+},
+{
+"w": "his",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "first",
+"s": 2.88,
+"e": 3.1
+},
+{
+"w": "professional",
+"s": 3.12,
+"e": 3.74
+},
+{
+"w": "contract.",
+"s": 3.76,
+"e": 4.557
+}
+],
+"voice": "am_michael",
+"text": "In 2016 Rico signed his first professional contract.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"6c8eccb5bd139723": {
+"file": "audio/clips/6c8eccb5bd139723.wav",
+"dur": 3.062,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "father",
+"s": 0.32,
+"e": 0.62
+},
+{
+"w": "framed",
+"s": 0.64,
+"e": 1.1
+},
+{
+"w": "it",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "and",
+"s": 1.36,
+"e": 1.58
+},
+{
+"w": "hung",
+"s": 1.6,
+"e": 1.9
+},
+{
+"w": "it",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "above",
+"s": 2.08,
+"e": 2.3
+},
+{
+"w": "the",
+"s": 2.32,
+"e": 2.46
+},
+{
+"w": "sofa.",
+"s": 2.48,
+"e": 3.042
+}
+],
+"voice": "am_michael",
+"text": "His father framed it and hung it above the sofa.",
+"engine": "kokoro",
+"timing": "parakeet 10/10"
+},
+"bac66f1d675d0a87": {
+"file": "audio/clips/bac66f1d675d0a87.wav",
+"dur": 4.073,
+"words": [
+{
+"w": "On",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.24,
+"e": 0.3
+},
+{
+"w": "day",
+"s": 0.32,
+"e": 0.46
+},
+{
+"w": "of",
+"s": 0.48,
+"e": 0.54
+},
+{
+"w": "his",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "debut,",
+"s": 0.72,
+"e": 1.5
+},
+{
+"w": "the",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "old",
+"s": 1.68,
+"e": 1.98
+},
+{
+"w": "coach",
+"s": 2.0,
+"e": 2.38
+},
+{
+"w": "put",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "an",
+"s": 2.56,
+"e": 2.7
+},
+{
+"w": "arm",
+"s": 2.72,
+"e": 3.1
+},
+{
+"w": "around",
+"s": 3.12,
+"e": 3.34
+},
+{
+"w": "his",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "shoulder.",
+"s": 3.52,
+"e": 4.053
+}
+],
+"voice": "am_michael",
+"text": "On the day of his debut, the old coach put an arm around his shoulder.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"a9adc29f1f519207": {
+"file": "audio/clips/a9adc29f1f519207.wav",
+"dur": 2.61,
+"words": [
+{
+"w": "Remember",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "me,",
+"s": 0.48,
+"e": 0.78
+},
+{
+"w": "kid?",
+"s": 0.8,
+"e": 1.34
+},
+{
+"w": "I",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "was",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "wrong",
+"s": 1.68,
+"e": 1.98
+},
+{
+"w": "about",
+"s": 2.0,
+"e": 2.22
+},
+{
+"w": "you.",
+"s": 2.24,
+"e": 2.59
+}
+],
+"voice": "bm_lewis",
+"text": "Remember me, kid? I was wrong about you.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"95155e9fb114862a": {
+"file": "audio/clips/95155e9fb114862a.wav",
+"dur": 4.543,
+"words": [
+{
+"w": "At",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "eighteen",
+"s": 0.36,
+"e": 0.7
+},
+{
+"w": "he",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "made",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "his",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "debut,",
+"s": 1.28,
+"e": 2.14
+},
+{
+"w": "and",
+"s": 2.16,
+"e": 2.3
+},
+{
+"w": "in",
+"s": 2.32,
+"e": 2.46
+},
+{
+"w": "his",
+"s": 2.48,
+"e": 2.62
+},
+{
+"w": "first",
+"s": 2.64,
+"e": 2.86
+},
+{
+"w": "game",
+"s": 2.88,
+"e": 3.26
+},
+{
+"w": "he",
+"s": 3.28,
+"e": 3.42
+},
+{
+"w": "scored",
+"s": 3.44,
+"e": 3.9
+},
+{
+"w": "twice.",
+"s": 3.92,
+"e": 4.523
+}
+],
+"voice": "am_michael",
+"text": "At eighteen he made his debut, and in his first game he scored twice.",
+"engine": "kokoro",
+"timing": "parakeet 13/14"
+},
+"14ec4d84ed59eff9": {
+"file": "audio/clips/14ec4d84ed59eff9.wav",
+"dur": 2.877,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "newspapers",
+"s": 0.24,
+"e": 0.94
+},
+{
+"w": "called",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "him",
+"s": 1.2,
+"e": 1.5
+},
+{
+"w": "\"The",
+"s": 1.52,
+"e": 1.74
+},
+{
+"w": "Kid",
+"s": 1.76,
+"e": 2.06
+},
+{
+"w": "From",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "Nowhere\".",
+"s": 2.24,
+"e": 2.857
+}
+],
+"voice": "am_michael",
+"text": "The newspapers called him \"The Kid From Nowhere\".",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"e839888d7143fa94": {
+"file": "audio/clips/e839888d7143fa94.wav",
+"dur": 6.159,
+"words": [
+{
+"w": "By",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "his",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "third",
+"s": 0.4,
+"e": 0.78
+},
+{
+"w": "season",
+"s": 0.8,
+"e": 1.26
+},
+{
+"w": "he",
+"s": 1.28,
+"e": 1.5
+},
+{
+"w": "had",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "scored",
+"s": 1.68,
+"e": 2.06
+},
+{
+"w": "61",
+"s": 2.08,
+"e": 2.78
+},
+{
+"w": "goals,",
+"s": 2.8,
+"e": 3.66
+},
+{
+"w": "and",
+"s": 3.68,
+"e": 3.82
+},
+{
+"w": "the",
+"s": 3.84,
+"e": 3.98
+},
+{
+"w": "biggest",
+"s": 4.0,
+"e": 4.46
+},
+{
+"w": "clubs",
+"s": 4.48,
+"e": 4.86
+},
+{
+"w": "in",
+"s": 4.88,
+"e": 5.02
+},
+{
+"w": "Europe",
+"s": 5.04,
+"e": 5.42
+},
+{
+"w": "were",
+"s": 5.44,
+"e": 5.58
+},
+{
+"w": "calling.",
+"s": 5.6,
+"e": 6.139
+}
+],
+"voice": "am_michael",
+"text": "By his third season he had scored 61 goals, and the biggest clubs in Europe were calling.",
+"engine": "kokoro",
+"timing": "parakeet 17/17"
+},
+"c714b8f5aa573095": {
+"file": "audio/clips/c714b8f5aa573095.wav",
+"dur": 2.015,
+"words": [
+{
+"w": "But",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "success",
+"s": 0.24,
+"e": 0.78
+},
+{
+"w": "brought",
+"s": 0.8,
+"e": 1.1
+},
+{
+"w": "a",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "new",
+"s": 1.36,
+"e": 1.58
+},
+{
+"w": "problem.",
+"s": 1.6,
+"e": 1.995
+}
+],
+"voice": "am_michael",
+"text": "But success brought a new problem.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"ea95193ebee7f89f": {
+"file": "audio/clips/ea95193ebee7f89f.wav",
+"dur": 1.875,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "name",
+"s": 0.32,
+"e": 0.54
+},
+{
+"w": "was",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "Marco",
+"s": 0.72,
+"e": 1.26
+},
+{
+"w": "Silva.",
+"s": 1.28,
+"e": 1.855
+}
+],
+"voice": "am_michael",
+"text": "His name was Marco Silva.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"d4688b22a49ad69f": {
+"file": "audio/clips/d4688b22a49ad69f.wav",
+"dur": 4.444,
+"words": [
+{
+"w": "Marco",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "was",
+"s": 0.64,
+"e": 0.7
+},
+{
+"w": "the",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "star",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "of",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "Port",
+"s": 1.28,
+"e": 1.58
+},
+{
+"w": "Royal,",
+"s": 1.6,
+"e": 2.38
+},
+{
+"w": "fast,",
+"s": 2.4,
+"e": 3.18
+},
+{
+"w": "arrogant,",
+"s": 3.2,
+"e": 3.74
+},
+{
+"w": "and",
+"s": 3.76,
+"e": 3.9
+},
+{
+"w": "loud.",
+"s": 3.92,
+"e": 4.424
+}
+],
+"voice": "am_michael",
+"text": "Marco was the star of Port Royal, fast, arrogant, and loud.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"508c18e43fce3285": {
+"file": "audio/clips/508c18e43fce3285.wav",
+"dur": 4.183,
+"words": [
+{
+"w": "At",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "a",
+"s": 0.24,
+"e": 0.3
+},
+{
+"w": "press",
+"s": 0.32,
+"e": 0.62
+},
+{
+"w": "conference,",
+"s": 0.64,
+"e": 1.5
+},
+{
+"w": "a",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "journalist",
+"s": 1.68,
+"e": 2.3
+},
+{
+"w": "asked",
+"s": 2.32,
+"e": 2.62
+},
+{
+"w": "Marco",
+"s": 2.64,
+"e": 3.34
+},
+{
+"w": "about",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "Rico.",
+"s": 3.52,
+"e": 4.163
+}
+],
+"voice": "am_michael",
+"text": "At a press conference, a journalist asked Marco about Rico.",
+"engine": "kokoro",
+"timing": "parakeet 10/10"
+},
+"4ddeb3c9fa163384": {
+"file": "audio/clips/4ddeb3c9fa163384.wav",
+"dur": 3.605,
+"words": [
+{
+"w": "Rico?",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "He",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "is",
+"s": 0.72,
+"e": 0.78
+},
+{
+"w": "a",
+"s": 0.8,
+"e": 0.86
+},
+{
+"w": "nice",
+"s": 0.88,
+"e": 1.18
+},
+{
+"w": "story.",
+"s": 1.2,
+"e": 1.74
+},
+{
+"w": "But",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "stories",
+"s": 1.92,
+"e": 2.38
+},
+{
+"w": "do",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "not",
+"s": 2.56,
+"e": 2.7
+},
+{
+"w": "win",
+"s": 2.72,
+"e": 3.02
+},
+{
+"w": "finals.",
+"s": 3.04,
+"e": 3.585
+}
+],
+"voice": "am_liam",
+"text": "Rico? He is a nice story. But stories do not win finals.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"c2f835b89b333f2e": {
+"file": "audio/clips/c2f835b89b333f2e.wav",
+"dur": 4.94,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "read",
+"s": 0.64,
+"e": 0.94
+},
+{
+"w": "the",
+"s": 0.96,
+"e": 1.02
+},
+{
+"w": "headline",
+"s": 1.04,
+"e": 1.58
+},
+{
+"w": "the",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "next",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "morning",
+"s": 1.92,
+"e": 2.62
+},
+{
+"w": "and",
+"s": 2.64,
+"e": 2.86
+},
+{
+"w": "felt",
+"s": 2.88,
+"e": 3.34
+},
+{
+"w": "something",
+"s": 3.36,
+"e": 3.58
+},
+{
+"w": "burning",
+"s": 3.6,
+"e": 4.14
+},
+{
+"w": "inside",
+"s": 4.16,
+"e": 4.54
+},
+{
+"w": "him.",
+"s": 4.56,
+"e": 4.92
+}
+],
+"voice": "am_michael",
+"text": "Rico read the headline the next morning and felt something burning inside him.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"87b6c857b9d519b3": {
+"file": "audio/clips/87b6c857b9d519b3.wav",
+"dur": 3.97,
+"words": [
+{
+"w": "Then,",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "in",
+"s": 0.32,
+"e": 0.46
+},
+{
+"w": "a",
+"s": 0.48,
+"e": 0.54
+},
+{
+"w": "cold",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "night",
+"s": 0.88,
+"e": 1.18
+},
+{
+"w": "match",
+"s": 1.2,
+"e": 1.5
+},
+{
+"w": "in",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "February,",
+"s": 1.68,
+"e": 2.78
+},
+{
+"w": "everything",
+"s": 2.8,
+"e": 3.1
+},
+{
+"w": "went",
+"s": 3.12,
+"e": 3.5
+},
+{
+"w": "wrong.",
+"s": 3.52,
+"e": 3.95
+}
+],
+"voice": "am_michael",
+"text": "Then, in a cold night match in February, everything went wrong.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"cc60094420dec263": {
+"file": "audio/clips/cc60094420dec263.wav",
+"dur": 5.295,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "chased",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "a",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "long",
+"s": 1.12,
+"e": 1.34
+},
+{
+"w": "ball,",
+"s": 1.36,
+"e": 1.98
+},
+{
+"w": "a",
+"s": 2.0,
+"e": 2.22
+},
+{
+"w": "defender",
+"s": 2.24,
+"e": 2.78
+},
+{
+"w": "slid",
+"s": 2.8,
+"e": 3.1
+},
+{
+"w": "in,",
+"s": 3.12,
+"e": 3.58
+},
+{
+"w": "and",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "he",
+"s": 3.76,
+"e": 3.9
+},
+{
+"w": "heard",
+"s": 3.92,
+"e": 4.14
+},
+{
+"w": "a",
+"s": 4.16,
+"e": 4.22
+},
+{
+"w": "terrible",
+"s": 4.24,
+"e": 4.7
+},
+{
+"w": "crack.",
+"s": 4.72,
+"e": 5.275
+}
+],
+"voice": "am_michael",
+"text": "Rico chased a long ball, a defender slid in, and he heard a terrible crack.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"8cbbd198fe9ccc3e": {
+"file": "audio/clips/8cbbd198fe9ccc3e.wav",
+"dur": 3.834,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "was",
+"s": 0.16,
+"e": 0.3
+},
+{
+"w": "carried",
+"s": 0.32,
+"e": 0.7
+},
+{
+"w": "off",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "the",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "pitch,",
+"s": 1.04,
+"e": 1.66
+},
+{
+"w": "and",
+"s": 1.68,
+"e": 1.82
+},
+{
+"w": "the",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "whole",
+"s": 2.0,
+"e": 2.22
+},
+{
+"w": "stadium",
+"s": 2.24,
+"e": 2.86
+},
+{
+"w": "went",
+"s": 2.88,
+"e": 3.18
+},
+{
+"w": "silent.",
+"s": 3.2,
+"e": 3.814
+}
+],
+"voice": "am_michael",
+"text": "He was carried off the pitch, and the whole stadium went silent.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"fccfa9110816b493": {
+"file": "audio/clips/fccfa9110816b493.wav",
+"dur": 3.563,
+"words": [
+{
+"w": "At",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "hospital,",
+"s": 0.4,
+"e": 1.1
+},
+{
+"w": "the",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "doctor",
+"s": 1.28,
+"e": 1.82
+},
+{
+"w": "did",
+"s": 1.84,
+"e": 2.06
+},
+{
+"w": "not",
+"s": 2.08,
+"e": 2.3
+},
+{
+"w": "even",
+"s": 2.32,
+"e": 2.54
+},
+{
+"w": "try",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "to",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "smile.",
+"s": 2.96,
+"e": 3.543
+}
+],
+"voice": "am_michael",
+"text": "At the hospital, the doctor did not even try to smile.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"a12b73f7e2f0d9a4": {
+"file": "audio/clips/a12b73f7e2f0d9a4.wav",
+"dur": 1.942,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "ligament",
+"s": 0.16,
+"e": 0.54
+},
+{
+"w": "in",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "his",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "knee",
+"s": 0.88,
+"e": 1.18
+},
+{
+"w": "was",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "torn.",
+"s": 1.36,
+"e": 1.922
+}
+],
+"voice": "am_michael",
+"text": "The ligament in his knee was torn.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"7378f2392824a1fa": {
+"file": "audio/clips/7378f2392824a1fa.wav",
+"dur": 1.874,
+"words": [
+{
+"w": "Nine",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "months",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "out,",
+"s": 0.72,
+"e": 1.02
+},
+{
+"w": "maybe",
+"s": 1.04,
+"e": 1.34
+},
+{
+"w": "longer.",
+"s": 1.36,
+"e": 1.854
+}
+],
+"voice": "am_michael",
+"text": "Nine months out, maybe longer.",
+"engine": "kokoro",
+"timing": "parakeet 4/5"
+},
+"2cd41548781b720e": {
+"file": "audio/clips/2cd41548781b720e.wav",
+"dur": 2.228,
+"words": [
+{
+"w": "Some",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "people",
+"s": 0.4,
+"e": 0.62
+},
+{
+"w": "said",
+"s": 0.64,
+"e": 0.86
+},
+{
+"w": "his",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "career",
+"s": 1.12,
+"e": 1.5
+},
+{
+"w": "was",
+"s": 1.52,
+"e": 1.74
+},
+{
+"w": "over.",
+"s": 1.76,
+"e": 2.208
+}
+],
+"voice": "am_michael",
+"text": "Some people said his career was over.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"b072c9d680bba5b1": {
+"file": "audio/clips/b072c9d680bba5b1.wav",
+"dur": 3.071,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "agent",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "tried",
+"s": 0.64,
+"e": 0.86
+},
+{
+"w": "to",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "cheer",
+"s": 1.04,
+"e": 1.34
+},
+{
+"w": "him",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "up",
+"s": 1.52,
+"e": 1.74
+},
+{
+"w": "in",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "the",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "hospital",
+"s": 2.08,
+"e": 2.62
+},
+{
+"w": "room.",
+"s": 2.64,
+"e": 3.051
+}
+],
+"voice": "am_michael",
+"text": "His agent tried to cheer him up in the hospital room.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"5554d0b4892a3d1b": {
+"file": "audio/clips/5554d0b4892a3d1b.wav",
+"dur": 2.94,
+"words": [
+{
+"w": "Nine",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "months",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "is",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "nothing.",
+"s": 0.88,
+"e": 1.34
+},
+{
+"w": "Legends",
+"s": 1.36,
+"e": 1.98
+},
+{
+"w": "always",
+"s": 2.0,
+"e": 2.3
+},
+{
+"w": "come",
+"s": 2.32,
+"e": 2.46
+},
+{
+"w": "back.",
+"s": 2.48,
+"e": 2.92
+}
+],
+"voice": "am_eric",
+"text": "Nine months is nothing. Legends always come back.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"1dcbbb974034a8cb": {
+"file": "audio/clips/1dcbbb974034a8cb.wav",
+"dur": 2.797,
+"words": [
+{
+"w": "But",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "Rico",
+"s": 0.16,
+"e": 0.7
+},
+{
+"w": "just",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "stared",
+"s": 0.88,
+"e": 1.18
+},
+{
+"w": "at",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "the",
+"s": 1.36,
+"e": 1.42
+},
+{
+"w": "ceiling",
+"s": 1.44,
+"e": 1.9
+},
+{
+"w": "and",
+"s": 1.92,
+"e": 2.14
+},
+{
+"w": "said",
+"s": 2.16,
+"e": 2.3
+},
+{
+"w": "nothing.",
+"s": 2.32,
+"e": 2.777
+}
+],
+"voice": "am_michael",
+"text": "But Rico just stared at the ceiling and said nothing.",
+"engine": "kokoro",
+"timing": "parakeet 10/10"
+},
+"ccdaafcf1c870aa0": {
+"file": "audio/clips/ccdaafcf1c870aa0.wav",
+"dur": 3.011,
+"words": [
+{
+"w": "For",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "weeks",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "Rico",
+"s": 0.64,
+"e": 1.34
+},
+{
+"w": "barely",
+"s": 1.36,
+"e": 1.66
+},
+{
+"w": "left",
+"s": 1.68,
+"e": 1.98
+},
+{
+"w": "his",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "hotel",
+"s": 2.16,
+"e": 2.54
+},
+{
+"w": "room.",
+"s": 2.56,
+"e": 2.991
+}
+],
+"voice": "am_michael",
+"text": "For weeks Rico barely left his hotel room.",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"8655f417802c28b4": {
+"file": "audio/clips/8655f417802c28b4.wav",
+"dur": 1.801,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "one",
+"s": 0.32,
+"e": 0.46
+},
+{
+"w": "night",
+"s": 0.48,
+"e": 0.78
+},
+{
+"w": "his",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "phone",
+"s": 1.04,
+"e": 1.34
+},
+{
+"w": "rang.",
+"s": 1.36,
+"e": 1.781
+}
+],
+"voice": "am_michael",
+"text": "Then one night his phone rang.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"097ed766a92d6cf0": {
+"file": "audio/clips/097ed766a92d6cf0.wav",
+"dur": 1.177,
+"words": [
+{
+"w": "It",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "was",
+"s": 0.16,
+"e": 0.38
+},
+{
+"w": "his",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "father.",
+"s": 0.56,
+"e": 1.157
+}
+],
+"voice": "am_michael",
+"text": "It was his father.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"adde04cf9fb7c58c": {
+"file": "audio/clips/adde04cf9fb7c58c.wav",
+"dur": 5.522,
+"words": [
+{
+"w": "Do",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "you",
+"s": 0.24,
+"e": 0.3
+},
+{
+"w": "remember",
+"s": 0.32,
+"e": 0.7
+},
+{
+"w": "the",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "dirt",
+"s": 0.88,
+"e": 1.34
+},
+{
+"w": "field?",
+"s": 1.36,
+"e": 1.98
+},
+{
+"w": "You",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "did",
+"s": 2.16,
+"e": 2.38
+},
+{
+"w": "not",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "need",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "a",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "stadium",
+"s": 2.96,
+"e": 3.58
+},
+{
+"w": "then.",
+"s": 3.6,
+"e": 4.14
+},
+{
+"w": "You",
+"s": 4.16,
+"e": 4.3
+},
+{
+"w": "only",
+"s": 4.32,
+"e": 4.54
+},
+{
+"w": "needed",
+"s": 4.56,
+"e": 4.86
+},
+{
+"w": "a",
+"s": 4.88,
+"e": 5.02
+},
+{
+"w": "ball.",
+"s": 5.04,
+"e": 5.502
+}
+],
+"voice": "am_santa",
+"text": "Do you remember the dirt field? You did not need a stadium then. You only needed a ball.",
+"engine": "kokoro",
+"timing": "parakeet 18/18"
+},
+"89d7ea9269823cd3": {
+"file": "audio/clips/89d7ea9269823cd3.wav",
+"dur": 4.586,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "next",
+"s": 0.16,
+"e": 0.46
+},
+{
+"w": "morning,",
+"s": 0.48,
+"e": 1.18
+},
+{
+"w": "Rico",
+"s": 1.2,
+"e": 1.9
+},
+{
+"w": "was",
+"s": 1.92,
+"e": 2.06
+},
+{
+"w": "back",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "at",
+"s": 2.24,
+"e": 2.38
+},
+{
+"w": "the",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "training",
+"s": 2.56,
+"e": 3.02
+},
+{
+"w": "ground",
+"s": 3.04,
+"e": 3.42
+},
+{
+"w": "before",
+"s": 3.44,
+"e": 3.66
+},
+{
+"w": "anyone",
+"s": 3.68,
+"e": 4.14
+},
+{
+"w": "else.",
+"s": 4.16,
+"e": 4.566
+}
+],
+"voice": "am_michael",
+"text": "The next morning, Rico was back at the training ground before anyone else.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"93688705365b5b79": {
+"file": "audio/clips/93688705365b5b79.wav",
+"dur": 1.475,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "walked",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "with",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "crutches.",
+"s": 0.72,
+"e": 1.455
+}
+],
+"voice": "am_michael",
+"text": "He walked with crutches.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"2b07169fb131747e": {
+"file": "audio/clips/2b07169fb131747e.wav",
+"dur": 1.482,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "he",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "walked",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "without",
+"s": 0.72,
+"e": 1.02
+},
+{
+"w": "them.",
+"s": 1.04,
+"e": 1.462
+}
+],
+"voice": "am_michael",
+"text": "Then he walked without them.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"d2fd9a8e4903f8cf": {
+"file": "audio/clips/d2fd9a8e4903f8cf.wav",
+"dur": 0.994,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "he",
+"s": 0.32,
+"e": 0.46
+},
+{
+"w": "ran.",
+"s": 0.48,
+"e": 0.974
+}
+],
+"voice": "am_michael",
+"text": "Then he ran.",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"d2578fcb6dc41897": {
+"file": "audio/clips/d2578fcb6dc41897.wav",
+"dur": 4.291,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "coach",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "watched",
+"s": 0.64,
+"e": 1.1
+},
+{
+"w": "from",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "the",
+"s": 1.28,
+"e": 1.5
+},
+{
+"w": "side",
+"s": 1.52,
+"e": 2.06
+},
+{
+"w": "and",
+"s": 2.08,
+"e": 2.38
+},
+{
+"w": "could",
+"s": 2.4,
+"e": 2.62
+},
+{
+"w": "not",
+"s": 2.64,
+"e": 2.86
+},
+{
+"w": "believe",
+"s": 2.88,
+"e": 3.26
+},
+{
+"w": "what",
+"s": 3.28,
+"e": 3.42
+},
+{
+"w": "he",
+"s": 3.44,
+"e": 3.58
+},
+{
+"w": "was",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "seeing.",
+"s": 3.76,
+"e": 4.271
+}
+],
+"voice": "am_michael",
+"text": "His coach watched from the side and could not believe what he was seeing.",
+"engine": "kokoro",
+"timing": "parakeet 14/14"
+},
+"dbe560d0a77aeecc": {
+"file": "audio/clips/dbe560d0a77aeecc.wav",
+"dur": 5.558,
+"words": [
+{
+"w": "Seven",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "months",
+"s": 0.48,
+"e": 0.78
+},
+{
+"w": "after",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "the",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "injury,",
+"s": 1.2,
+"e": 1.98
+},
+{
+"w": "Rico",
+"s": 2.0,
+"e": 2.7
+},
+{
+"w": "was",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "fit",
+"s": 2.88,
+"e": 3.26
+},
+{
+"w": "again,",
+"s": 3.28,
+"e": 3.82
+},
+{
+"w": "just",
+"s": 3.84,
+"e": 4.06
+},
+{
+"w": "in",
+"s": 4.08,
+"e": 4.3
+},
+{
+"w": "time",
+"s": 4.32,
+"e": 4.62
+},
+{
+"w": "for",
+"s": 4.64,
+"e": 4.78
+},
+{
+"w": "the",
+"s": 4.8,
+"e": 4.94
+},
+{
+"w": "final.",
+"s": 4.96,
+"e": 5.538
+}
+],
+"voice": "am_michael",
+"text": "Seven months after the injury, Rico was fit again, just in time for the final.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"4ebee56a50599272": {
+"file": "audio/clips/4ebee56a50599272.wav",
+"dur": 0.911,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "final.",
+"s": 0.24,
+"e": 0.891
+}
+],
+"voice": "am_michael",
+"text": "The final.",
+"engine": "kokoro",
+"timing": "parakeet 2/2"
+},
+"1478d9f3a91f036d": {
+"file": "audio/clips/1478d9f3a91f036d.wav",
+"dur": 2.24,
+"words": [
+{
+"w": "Aurora",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "FC",
+"s": 0.56,
+"e": 1.02
+},
+{
+"w": "against",
+"s": 1.04,
+"e": 1.34
+},
+{
+"w": "Port",
+"s": 1.36,
+"e": 1.66
+},
+{
+"w": "Royal.",
+"s": 1.68,
+"e": 2.22
+}
+],
+"voice": "am_michael",
+"text": "Aurora FC against Port Royal.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"43044956e7487222": {
+"file": "audio/clips/43044956e7487222.wav",
+"dur": 1.689,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "against",
+"s": 0.64,
+"e": 0.94
+},
+{
+"w": "Marco.",
+"s": 0.96,
+"e": 1.669
+}
+],
+"voice": "am_michael",
+"text": "Rico against Marco.",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"057b311456cae5f7": {
+"file": "audio/clips/057b311456cae5f7.wav",
+"dur": 6.236,
+"words": [
+{
+"w": "Marco",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "scored",
+"s": 0.64,
+"e": 1.1
+},
+{
+"w": "after",
+"s": 1.12,
+"e": 1.42
+},
+{
+"w": "twenty",
+"s": 1.44,
+"e": 1.74
+},
+{
+"w": "minutes",
+"s": 1.76,
+"e": 2.3
+},
+{
+"w": "and",
+"s": 2.32,
+"e": 2.54
+},
+{
+"w": "ran",
+"s": 2.56,
+"e": 2.86
+},
+{
+"w": "to",
+"s": 2.88,
+"e": 3.02
+},
+{
+"w": "the",
+"s": 3.04,
+"e": 3.18
+},
+{
+"w": "Aurora",
+"s": 3.2,
+"e": 3.9
+},
+{
+"w": "fans",
+"s": 3.92,
+"e": 4.46
+},
+{
+"w": "with",
+"s": 4.48,
+"e": 4.7
+},
+{
+"w": "his",
+"s": 4.72,
+"e": 4.94
+},
+{
+"w": "finger",
+"s": 4.96,
+"e": 5.34
+},
+{
+"w": "on",
+"s": 5.36,
+"e": 5.5
+},
+{
+"w": "his",
+"s": 5.52,
+"e": 5.74
+},
+{
+"w": "lips.",
+"s": 5.76,
+"e": 6.216
+}
+],
+"voice": "am_michael",
+"text": "Marco scored after twenty minutes and ran to the Aurora fans with his finger on his lips.",
+"engine": "kokoro",
+"timing": "parakeet 16/17"
+},
+"30fe6f4b13a02a9d": {
+"file": "audio/clips/30fe6f4b13a02a9d.wav",
+"dur": 2.566,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "score",
+"s": 0.16,
+"e": 0.54
+},
+{
+"w": "stayed",
+"s": 0.56,
+"e": 0.887
+},
+{
+"w": "one",
+"s": 0.907,
+"e": 1.233
+},
+{
+"w": "nil",
+"s": 1.253,
+"e": 1.58
+},
+{
+"w": "for",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "over",
+"s": 1.76,
+"e": 1.98
+},
+{
+"w": "an",
+"s": 2.0,
+"e": 2.06
+},
+{
+"w": "hour.",
+"s": 2.08,
+"e": 2.546
+}
+],
+"voice": "am_michael",
+"text": "The score stayed one nil for over an hour.",
+"engine": "kokoro",
+"timing": "parakeet 7/9"
+},
+"feb4d542c881d5cf": {
+"file": "audio/clips/feb4d542c881d5cf.wav",
+"dur": 1.373,
+"words": [
+{
+"w": "Time",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "was",
+"s": 0.48,
+"e": 0.62
+},
+{
+"w": "running",
+"s": 0.64,
+"e": 0.94
+},
+{
+"w": "out.",
+"s": 0.96,
+"e": 1.353
+}
+],
+"voice": "am_michael",
+"text": "Time was running out.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"f984ea2b3de35f68": {
+"file": "audio/clips/f984ea2b3de35f68.wav",
+"dur": 5.988,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "the",
+"s": 0.16,
+"e": 0.3
+},
+{
+"w": "dugout,",
+"s": 0.32,
+"e": 0.94
+},
+{
+"w": "coach",
+"s": 0.96,
+"e": 1.34
+},
+{
+"w": "Romano",
+"s": 1.36,
+"e": 2.06
+},
+{
+"w": "was",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "pacing",
+"s": 2.24,
+"e": 2.78
+},
+{
+"w": "up",
+"s": 2.8,
+"e": 3.1
+},
+{
+"w": "and",
+"s": 3.12,
+"e": 3.26
+},
+{
+"w": "down,",
+"s": 3.28,
+"e": 3.9
+},
+{
+"w": "shouting",
+"s": 3.92,
+"e": 4.46
+},
+{
+"w": "until",
+"s": 4.48,
+"e": 4.78
+},
+{
+"w": "he",
+"s": 4.8,
+"e": 4.94
+},
+{
+"w": "lost",
+"s": 4.96,
+"e": 5.18
+},
+{
+"w": "his",
+"s": 5.2,
+"e": 5.42
+},
+{
+"w": "voice.",
+"s": 5.44,
+"e": 5.968
+}
+],
+"voice": "am_michael",
+"text": "In the dugout, coach Romano was pacing up and down, shouting until he lost his voice.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"3f2486edf0f1a2e2": {
+"file": "audio/clips/3f2486edf0f1a2e2.wav",
+"dur": 4.294,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "stands,",
+"s": 0.4,
+"e": 0.94
+},
+{
+"w": "his",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "father",
+"s": 1.2,
+"e": 1.5
+},
+{
+"w": "held",
+"s": 1.52,
+"e": 1.74
+},
+{
+"w": "his",
+"s": 1.76,
+"e": 1.9
+},
+{
+"w": "mother's",
+"s": 1.92,
+"e": 2.46
+},
+{
+"w": "hand",
+"s": 2.48,
+"e": 2.78
+},
+{
+"w": "so",
+"s": 2.8,
+"e": 3.02
+},
+{
+"w": "tight",
+"s": 3.04,
+"e": 3.42
+},
+{
+"w": "that",
+"s": 3.44,
+"e": 3.58
+},
+{
+"w": "it",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "hurt.",
+"s": 3.76,
+"e": 4.274
+}
+],
+"voice": "am_michael",
+"text": "In the stands, his father held his mother's hand so tight that it hurt.",
+"engine": "kokoro",
+"timing": "parakeet 14/14"
+},
+"f4e37c2eefd981f8": {
+"file": "audio/clips/f4e37c2eefd981f8.wav",
+"dur": 4.237,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "the",
+"s": 0.16,
+"e": 0.3
+},
+{
+"w": "88th",
+"s": 0.32,
+"e": 0.94
+},
+{
+"w": "minute,",
+"s": 0.96,
+"e": 1.5
+},
+{
+"w": "Rico",
+"s": 1.52,
+"e": 2.22
+},
+{
+"w": "picked",
+"s": 2.24,
+"e": 2.46
+},
+{
+"w": "up",
+"s": 2.48,
+"e": 2.62
+},
+{
+"w": "the",
+"s": 2.64,
+"e": 2.7
+},
+{
+"w": "ball",
+"s": 2.72,
+"e": 3.02
+},
+{
+"w": "on",
+"s": 3.04,
+"e": 3.18
+},
+{
+"w": "the",
+"s": 3.2,
+"e": 3.26
+},
+{
+"w": "halfway",
+"s": 3.28,
+"e": 3.82
+},
+{
+"w": "line.",
+"s": 3.84,
+"e": 4.217
+}
+],
+"voice": "am_michael",
+"text": "In the 88th minute, Rico picked up the ball on the halfway line.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"0e56cfe1e9cc2c09": {
+"file": "audio/clips/0e56cfe1e9cc2c09.wav",
+"dur": 1.802,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "ran",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "past",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "one",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "defender.",
+"s": 1.12,
+"e": 1.782
+}
+],
+"voice": "am_michael",
+"text": "He ran past one defender.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"1f571a97c7bc0dab": {
+"file": "audio/clips/1f571a97c7bc0dab.wav",
+"dur": 0.934,
+"words": [
+{
+"w": "Then",
+"s": 0.08,
+"e": 0.31
+},
+{
+"w": "two.",
+"s": 0.33,
+"e": 0.914
+}
+],
+"voice": "am_michael",
+"text": "Then two.",
+"engine": "kokoro",
+"timing": "parakeet 1/2"
+},
+"4f005bb02022eeaa": {
+"file": "audio/clips/4f005bb02022eeaa.wav",
+"dur": 0.938,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "three.",
+"s": 0.4,
+"e": 0.918
+}
+],
+"voice": "am_michael",
+"text": "Then three.",
+"engine": "kokoro",
+"timing": "parakeet 2/2"
+},
+"35b17765a594a002": {
+"file": "audio/clips/35b17765a594a002.wav",
+"dur": 4.744,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "looked",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "up,",
+"s": 0.56,
+"e": 0.94
+},
+{
+"w": "saw",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "the",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "keeper",
+"s": 1.36,
+"e": 1.74
+},
+{
+"w": "off",
+"s": 1.76,
+"e": 1.98
+},
+{
+"w": "his",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "line,",
+"s": 2.16,
+"e": 2.78
+},
+{
+"w": "and",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "struck",
+"s": 2.96,
+"e": 3.34
+},
+{
+"w": "it",
+"s": 3.36,
+"e": 3.5
+},
+{
+"w": "with",
+"s": 3.52,
+"e": 3.82
+},
+{
+"w": "everything",
+"s": 3.84,
+"e": 4.14
+},
+{
+"w": "he",
+"s": 4.16,
+"e": 4.3
+},
+{
+"w": "had.",
+"s": 4.32,
+"e": 4.724
+}
+],
+"voice": "am_michael",
+"text": "He looked up, saw the keeper off his line, and struck it with everything he had.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"45b870f3b6cea14a": {
+"file": "audio/clips/45b870f3b6cea14a.wav",
+"dur": 0.69,
+"words": [
+{
+"w": "Goal!",
+"s": 0.16,
+"e": 0.67
+}
+],
+"voice": "am_michael",
+"text": "Goal!",
+"engine": "kokoro",
+"timing": "parakeet 1/1"
+},
+"b0eb6e4f79d6494b": {
+"file": "audio/clips/b0eb6e4f79d6494b.wav",
+"dur": 2.231,
+"words": [
+{
+"w": "One",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "all,",
+"s": 0.32,
+"e": 0.7
+},
+{
+"w": "and",
+"s": 0.72,
+"e": 0.86
+},
+{
+"w": "the",
+"s": 0.88,
+"e": 0.94
+},
+{
+"w": "stadium",
+"s": 0.96,
+"e": 1.42
+},
+{
+"w": "exploded.",
+"s": 1.44,
+"e": 2.211
+}
+],
+"voice": "am_michael",
+"text": "One all, and the stadium exploded.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"1d576a838d5d3cc2": {
+"file": "audio/clips/1d576a838d5d3cc2.wav",
+"dur": 4.373,
+"words": [
+{
+"w": "Two",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "minutes",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "later,",
+"s": 0.64,
+"e": 1.1
+},
+{
+"w": "the",
+"s": 1.12,
+"e": 1.26
+},
+{
+"w": "ball",
+"s": 1.28,
+"e": 1.58
+},
+{
+"w": "fell",
+"s": 1.6,
+"e": 1.82
+},
+{
+"w": "to",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "Rico",
+"s": 2.0,
+"e": 2.62
+},
+{
+"w": "again",
+"s": 2.64,
+"e": 2.94
+},
+{
+"w": "on",
+"s": 2.96,
+"e": 3.1
+},
+{
+"w": "the",
+"s": 3.12,
+"e": 3.18
+},
+{
+"w": "edge",
+"s": 3.2,
+"e": 3.5
+},
+{
+"w": "of",
+"s": 3.52,
+"e": 3.58
+},
+{
+"w": "the",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "box.",
+"s": 3.76,
+"e": 4.353
+}
+],
+"voice": "am_michael",
+"text": "Two minutes later, the ball fell to Rico again on the edge of the box.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"ef135354a4bca8ae": {
+"file": "audio/clips/ef135354a4bca8ae.wav",
+"dur": 1.239,
+"words": [
+{
+"w": "Nobody",
+"s": 0.0,
+"e": 0.54
+},
+{
+"w": "breathed.",
+"s": 0.56,
+"e": 1.219
+}
+],
+"voice": "am_michael",
+"text": "Nobody breathed.",
+"engine": "kokoro",
+"timing": "parakeet 2/2"
+},
+"a1ee81794fac72c1": {
+"file": "audio/clips/a1ee81794fac72c1.wav",
+"dur": 2.091,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "curled",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "it",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "into",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "the",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "top",
+"s": 1.2,
+"e": 1.5
+},
+{
+"w": "corner.",
+"s": 1.52,
+"e": 2.071
+}
+],
+"voice": "am_michael",
+"text": "He curled it into the top corner.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"9420966f201a68bb": {
+"file": "audio/clips/9420966f201a68bb.wav",
+"dur": 0.783,
+"words": [
+{
+"w": "Two",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "one!",
+"s": 0.218,
+"e": 0.738
+}
+],
+"voice": "am_michael",
+"text": "Two one!",
+"engine": "kokoro",
+"timing": "estimated"
+},
+"e3b7adeeb9a03b26": {
+"file": "audio/clips/e3b7adeeb9a03b26.wav",
+"dur": 4.964,
+"words": [
+{
+"w": "Aurora",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "FC",
+"s": 0.64,
+"e": 1.02
+},
+{
+"w": "were",
+"s": 1.04,
+"e": 1.26
+},
+{
+"w": "champions,",
+"s": 1.28,
+"e": 2.14
+},
+{
+"w": "and",
+"s": 2.16,
+"e": 2.38
+},
+{
+"w": "Rico",
+"s": 2.4,
+"e": 2.94
+},
+{
+"w": "slid",
+"s": 2.96,
+"e": 3.26
+},
+{
+"w": "across",
+"s": 3.28,
+"e": 3.5
+},
+{
+"w": "the",
+"s": 3.52,
+"e": 3.66
+},
+{
+"w": "grass",
+"s": 3.68,
+"e": 3.98
+},
+{
+"w": "on",
+"s": 4.0,
+"e": 4.22
+},
+{
+"w": "his",
+"s": 4.24,
+"e": 4.38
+},
+{
+"w": "knees.",
+"s": 4.4,
+"e": 4.944
+}
+],
+"voice": "am_michael",
+"text": "Aurora FC were champions, and Rico slid across the grass on his knees.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"b0eff872e2e13808": {
+"file": "audio/clips/b0eff872e2e13808.wav",
+"dur": 5.071,
+"words": [
+{
+"w": "That",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "night,",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "Rico",
+"s": 0.64,
+"e": 1.26
+},
+{
+"w": "lifted",
+"s": 1.28,
+"e": 1.66
+},
+{
+"w": "the",
+"s": 1.68,
+"e": 1.74
+},
+{
+"w": "trophy",
+"s": 1.76,
+"e": 2.3
+},
+{
+"w": "above",
+"s": 2.32,
+"e": 2.7
+},
+{
+"w": "his",
+"s": 2.72,
+"e": 2.86
+},
+{
+"w": "head",
+"s": 2.88,
+"e": 3.26
+},
+{
+"w": "under",
+"s": 3.28,
+"e": 3.58
+},
+{
+"w": "a",
+"s": 3.6,
+"e": 3.74
+},
+{
+"w": "storm",
+"s": 3.76,
+"e": 4.06
+},
+{
+"w": "of",
+"s": 4.08,
+"e": 4.31
+},
+{
+"w": "confetti.",
+"s": 4.33,
+"e": 5.051
+}
+],
+"voice": "am_michael",
+"text": "That night, Rico lifted the trophy above his head under a storm of confetti.",
+"engine": "kokoro",
+"timing": "parakeet 13/14"
+},
+"a82fe7ab11613cac": {
+"file": "audio/clips/a82fe7ab11613cac.wav",
+"dur": 2.237,
+"words": [
+{
+"w": "Marco",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "walked",
+"s": 0.64,
+"e": 0.94
+},
+{
+"w": "over",
+"s": 0.96,
+"e": 1.18
+},
+{
+"w": "and",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "shook",
+"s": 1.36,
+"e": 1.58
+},
+{
+"w": "his",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "hand.",
+"s": 1.76,
+"e": 2.217
+}
+],
+"voice": "am_michael",
+"text": "Marco walked over and shook his hand.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"e59c455e31d8e6dd": {
+"file": "audio/clips/e59c455e31d8e6dd.wav",
+"dur": 1.957,
+"words": [
+{
+"w": "For",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "once,",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "he",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "had",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "nothing",
+"s": 1.04,
+"e": 1.34
+},
+{
+"w": "to",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "say.",
+"s": 1.52,
+"e": 1.937
+}
+],
+"voice": "am_michael",
+"text": "For once, he had nothing to say.",
+"engine": "kokoro",
+"timing": "parakeet 7/7"
+},
+"ee87bbedc2a9d81e": {
+"file": "audio/clips/ee87bbedc2a9d81e.wav",
+"dur": 5.735,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "stands,",
+"s": 0.64,
+"e": 1.02
+},
+{
+"w": "a",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "tired",
+"s": 1.2,
+"e": 1.74
+},
+{
+"w": "man",
+"s": 1.76,
+"e": 1.98
+},
+{
+"w": "in",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "a",
+"s": 2.16,
+"e": 2.3
+},
+{
+"w": "green",
+"s": 2.32,
+"e": 2.7
+},
+{
+"w": "shirt",
+"s": 2.72,
+"e": 3.1
+},
+{
+"w": "was",
+"s": 3.12,
+"e": 3.34
+},
+{
+"w": "crying",
+"s": 3.36,
+"e": 3.82
+},
+{
+"w": "the",
+"s": 3.84,
+"e": 4.06
+},
+{
+"w": "happiest",
+"s": 4.08,
+"e": 4.62
+},
+{
+"w": "tears",
+"s": 4.64,
+"e": 4.94
+},
+{
+"w": "of",
+"s": 4.96,
+"e": 5.1
+},
+{
+"w": "his",
+"s": 5.12,
+"e": 5.26
+},
+{
+"w": "life.",
+"s": 5.28,
+"e": 5.715
+}
+],
+"voice": "am_michael",
+"text": "In the stands, a tired man in a green shirt was crying the happiest tears of his life.",
+"engine": "kokoro",
+"timing": "parakeet 17/18"
+},
+"3dc0552d1f11739f": {
+"file": "audio/clips/3dc0552d1f11739f.wav",
+"dur": 4.784,
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "few",
+"s": 0.16,
+"e": 0.38
+},
+{
+"w": "months",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "later,",
+"s": 0.72,
+"e": 1.26
+},
+{
+"w": "Rico",
+"s": 1.28,
+"e": 1.98
+},
+{
+"w": "won",
+"s": 2.0,
+"e": 2.22
+},
+{
+"w": "the",
+"s": 2.24,
+"e": 2.3
+},
+{
+"w": "award",
+"s": 2.32,
+"e": 2.62
+},
+{
+"w": "for",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "the",
+"s": 2.8,
+"e": 3.02
+},
+{
+"w": "best",
+"s": 3.04,
+"e": 3.26
+},
+{
+"w": "young",
+"s": 3.28,
+"e": 3.58
+},
+{
+"w": "player",
+"s": 3.6,
+"e": 3.98
+},
+{
+"w": "in",
+"s": 4.0,
+"e": 4.14
+},
+{
+"w": "the",
+"s": 4.16,
+"e": 4.3
+},
+{
+"w": "world.",
+"s": 4.32,
+"e": 4.764
+}
+],
+"voice": "am_michael",
+"text": "A few months later, Rico won the award for the best young player in the world.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+},
+"8725db1a9ece11b9": {
+"file": "audio/clips/8725db1a9ece11b9.wav",
+"dur": 3.533,
+"words": [
+{
+"w": "On",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "stage,",
+"s": 0.32,
+"e": 0.94
+},
+{
+"w": "he",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "looked",
+"s": 1.12,
+"e": 1.42
+},
+{
+"w": "at",
+"s": 1.44,
+"e": 1.5
+},
+{
+"w": "the",
+"s": 1.52,
+"e": 1.66
+},
+{
+"w": "crowd",
+"s": 1.68,
+"e": 2.06
+},
+{
+"w": "and",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "said",
+"s": 2.24,
+"e": 2.54
+},
+{
+"w": "just",
+"s": 2.56,
+"e": 2.78
+},
+{
+"w": "one",
+"s": 2.8,
+"e": 3.02
+},
+{
+"w": "thing.",
+"s": 3.04,
+"e": 3.513
+}
+],
+"voice": "am_michael",
+"text": "On stage, he looked at the crowd and said just one thing.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"3719533e77c4ff1f": {
+"file": "audio/clips/3719533e77c4ff1f.wav",
+"dur": 5.034,
+"words": [
+{
+"w": "This",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "is",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "for",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "the",
+"s": 0.56,
+"e": 0.7
+},
+{
+"w": "kid",
+"s": 0.72,
+"e": 1.02
+},
+{
+"w": "on",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "the",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "dirt",
+"s": 1.36,
+"e": 1.74
+},
+{
+"w": "field.",
+"s": 1.76,
+"e": 2.38
+},
+{
+"w": "Never",
+"s": 2.4,
+"e": 2.7
+},
+{
+"w": "let",
+"s": 2.72,
+"e": 2.94
+},
+{
+"w": "anyone",
+"s": 2.96,
+"e": 3.42
+},
+{
+"w": "tell",
+"s": 3.44,
+"e": 3.66
+},
+{
+"w": "you",
+"s": 3.68,
+"e": 3.82
+},
+{
+"w": "that",
+"s": 3.84,
+"e": 3.98
+},
+{
+"w": "you",
+"s": 4.0,
+"e": 4.14
+},
+{
+"w": "are",
+"s": 4.16,
+"e": 4.3
+},
+{
+"w": "too",
+"s": 4.32,
+"e": 4.54
+},
+{
+"w": "small.",
+"s": 4.56,
+"e": 5.014
+}
+],
+"voice": "am_echo",
+"text": "This is for the kid on the dirt field. Never let anyone tell you that you are too small.",
+"engine": "kokoro",
+"timing": "parakeet 19/19"
+},
+"be8ab59736048659": {
+"file": "audio/clips/be8ab59736048659.wav",
+"dur": 6.415,
+"words": [
+{
+"w": "And",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "somewhere",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "in",
+"s": 0.64,
+"e": 0.9
+},
+{
+"w": "Sao",
+"s": 0.92,
+"e": 1.18
+},
+{
+"w": "Miguel,",
+"s": 1.2,
+"e": 1.98
+},
+{
+"w": "on",
+"s": 2.0,
+"e": 2.14
+},
+{
+"w": "a",
+"s": 2.16,
+"e": 2.22
+},
+{
+"w": "field",
+"s": 2.24,
+"e": 2.46
+},
+{
+"w": "of",
+"s": 2.48,
+"e": 2.62
+},
+{
+"w": "dirt,",
+"s": 2.64,
+"e": 3.42
+},
+{
+"w": "a",
+"s": 3.44,
+"e": 3.58
+},
+{
+"w": "little",
+"s": 3.6,
+"e": 3.82
+},
+{
+"w": "kid",
+"s": 3.84,
+"e": 4.14
+},
+{
+"w": "picked",
+"s": 4.16,
+"e": 4.54
+},
+{
+"w": "up",
+"s": 4.56,
+"e": 4.62
+},
+{
+"w": "a",
+"s": 4.64,
+"e": 4.78
+},
+{
+"w": "ball",
+"s": 4.8,
+"e": 5.18
+},
+{
+"w": "and",
+"s": 5.2,
+"e": 5.34
+},
+{
+"w": "started",
+"s": 5.36,
+"e": 5.66
+},
+{
+"w": "to",
+"s": 5.68,
+"e": 5.82
+},
+{
+"w": "dream.",
+"s": 5.84,
+"e": 6.395
+}
+],
+"voice": "am_michael",
+"text": "And somewhere in Sao Miguel, on a field of dirt, a little kid picked up a ball and started to dream.",
+"engine": "kokoro",
+"timing": "parakeet 20/21"
+}
+}

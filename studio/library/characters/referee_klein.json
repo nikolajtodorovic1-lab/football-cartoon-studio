@@ -1,0 +1,20 @@
+{
+ "name": "Referee Klein",
+ "role": "referee",
+ "voice": "bm_lewis",
+ "skin": "pale",
+ "hair": {
+  "style": "bald",
+  "color": "grey",
+  "sides": true
+ },
+ "head": {
+  "jaw": 0.9
+ },
+ "outfit": {
+  "type": "kit",
+  "team": "referee",
+  "number": null
+ },
+ "id": "referee_klein"
+}

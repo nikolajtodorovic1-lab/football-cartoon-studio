@@ -1,0 +1,2574 @@
+{
+ "title": "The Wall of Grunwald",
+ "voice": {
+  "narrator": "bm_george",
+  "speed": 0.95
+ },
+ "music": {
+  "mood": "tense"
+ },
+ "cast": [
+  "agent_mendes",
+  "ivan_keeper",
+  "jack_hartley",
+  "kwame_osei",
+  "mum_elena",
+  "president_ford",
+  "reporter_tom",
+  "sam_okafor"
+ ],
+ "scenes": [
+  {
+   "id": "s001",
+   "act": "hook",
+   "lines": [
+    {
+     "narration": "One kick left."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium_close",
+    "move": "push_in",
+    "focus": "ivan_keeper"
+   },
+   "hold": 0.7
+  },
+  {
+   "id": "s002",
+   "act": "hook",
+   "lines": [
+    {
+     "narration": "If Sam Okafor scores, Grunwald lose the final, and the club might disappear forever."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night"
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:scores",
+       "expr": "determined"
+      },
+      {
+       "at": "w:scores+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:scores",
+       "do": "save",
+       "dur": 1.3,
+       "hold": false
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:scores-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:scores",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:scores",
+     "type": "punch"
+    },
+    {
+     "at": "w:scores+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s003",
+   "act": "hook",
+   "lines": [
+    {
+     "narration": "Standing in goal is Ivan Petrov, a man who had never saved a penalty in his entire career."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:goal",
+       "expr": "determined"
+      },
+      {
+       "at": "w:goal+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:goal",
+       "do": "save",
+       "dur": 1.3,
+       "hold": false
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:goal-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:goal",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:goal",
+     "type": "punch"
+    },
+    {
+     "at": "w:goal+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s004",
+   "act": "hook",
+   "lines": [
+    {
+     "narration": "How did a fish market worker end up here, with a whole city on his shoulders?"
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "view": "crowd"
+   },
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "closeup",
+    "move": "slow_push",
+    "focus": "ivan_keeper"
+   },
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "question",
+     "target": "ivan_keeper"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s005",
+   "act": "intro",
+   "lines": [
+    {
+     "narration": "Ivan grew up in a cold harbour town, where the wind never stopped blowing."
+    }
+   ],
+   "location": "street",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "orbit",
+    "focus": "ivan_keeper"
+   },
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 1",
+     "text": "Introduction"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s006",
+   "act": "intro",
+   "lines": [
+    {
+     "narration": "In 2012 he was the tallest kid in his school, so everybody pushed him into goal."
+    }
+   ],
+   "location": "park",
+   "env": {},
+   "lighting": "warm",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "variant": "kid",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:goal",
+       "expr": "determined"
+      },
+      {
+       "at": "w:goal+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:goal",
+       "do": "save",
+       "dur": 1.3,
+       "hold": false
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:goal-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:goal",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:goal",
+     "type": "punch"
+    },
+    {
+     "at": "w:goal+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "overlays": [
+    {
+     "type": "date",
+     "at": 0.25,
+     "until": "end-0.3",
+     "text": "2012"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s007",
+   "act": "intro",
+   "lines": [
+    {
+     "narration": "He hated it at first."
+    },
+    {
+     "narration": "Then he dived for his first save, landed in the mud, and laughed for an hour."
+    }
+   ],
+   "location": "airport",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "expr": "laughing",
+     "action": "laugh"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "pan_right"
+   },
+   "hold": 0.7
+  },
+  {
+   "id": "s008",
+   "act": "intro",
+   "lines": [
+    {
+     "narration": "His mother washed his muddy kit every single night without one complaint."
+    },
+    {
+     "speaker": "mum_elena",
+     "text": "If you are going to fall down, at least fall down for something you love."
+    }
+   ],
+   "location": "airport",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "look": "mum_elena",
+     "expr": "happy"
+    },
+    {
+     "id": "mum_elena",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:1",
+      "shot": "closeup",
+      "focus": "mum_elena",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "hold": 0.7
+  },
+  {
+   "id": "s009",
+   "act": "background",
+   "lines": [
+    {
+     "narration": "But talent alone does not pay the bills."
+    },
+    {
+     "narration": "At nineteen, Ivan worked nights at the fish market and trained in the mornings with tiny Grunwald."
+    }
+   ],
+   "location": "training",
+   "env": {},
+   "lighting": "dramatic",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": -0.1,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "sad",
+     "actions": [
+      {
+       "at": 0.2,
+       "do": "run",
+       "to": {
+        "x": 0.78
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "closeup",
+    "move": "slow_push",
+    "focus": "ivan_keeper"
+   },
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 2",
+     "text": "Background"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s010",
+   "act": "background",
+   "lines": [
+    {
+     "narration": "Grunwald was a club with no money, an old stadium, and fans who never stopped believing."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:stopped",
+       "expr": "determined"
+      },
+      {
+       "at": "w:stopped+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:stopped",
+       "do": "save",
+       "dur": 1.3,
+       "hold": false
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:stopped-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:stopped",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:stopped",
+     "type": "punch"
+    },
+    {
+     "at": "w:stopped+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "dissolve",
+   "hold": 0.7
+  },
+  {
+   "id": "s011",
+   "act": "background",
+   "lines": [
+    {
+     "narration": "Then one evening, the club president called the whole team into the dressing room."
+    }
+   ],
+   "location": "locker_room",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "president_ford",
+     "expr": "neutral",
+     "action": "phone",
+     "hold": {
+      "N": "phone"
+     }
+    },
+    {
+     "id": "president_ford",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "move": "drift"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "phone_ring"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s012",
+   "act": "background",
+   "lines": [
+    {
+     "speaker": "president_ford",
+     "text": "I am sorry. If we do not win something this season, the club will close."
+    }
+   ],
+   "location": "locker_room",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "president_ford",
+     "expr": "neutral"
+    },
+    {
+     "id": "president_ford",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:0",
+      "shot": "closeup",
+      "focus": "president_ford",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s013",
+   "act": "background",
+   "lines": [
+    {
+     "narration": "The players looked at each other in shock."
+    },
+    {
+     "narration": "Ivan just stared at his gloves."
+    }
+   ],
+   "location": "locker_room",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "happy",
+     "exprs": [
+      {
+       "at": "w:shock",
+       "expr": "shocked"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "pull_out",
+    "focus": "ivan_keeper"
+   },
+   "fx": [
+    {
+     "at": "w:shock",
+     "type": "exclaim",
+     "target": "ivan_keeper"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s014",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "So Ivan made a promise."
+    },
+    {
+     "narration": "He started sleeping at the training ground."
+    },
+    {
+     "narration": "He trained before sunrise, diving left and right until his shoulders were purple."
+    }
+   ],
+   "location": "training",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": 1.2,
+       "expr": "determined"
+      },
+      {
+       "at": 2.4,
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": 1.2,
+       "do": "save",
+       "dur": 1.3,
+       "hold": false
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": 0.7,
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": 1.2,
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.2,
+     "type": "punch"
+    },
+    {
+     "at": 1.7999999999999998,
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 3",
+     "text": "Development"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s015",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "Week after week, the clean sheets piled up."
+    },
+    {
+     "narration": "Eleven games in a row without conceding a goal."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:goal",
+       "expr": "determined"
+      },
+      {
+       "at": "w:goal+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:goal",
+       "do": "save",
+       "dur": 1.3,
+       "hold": false
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:goal-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:goal",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:goal",
+     "type": "punch"
+    },
+    {
+     "at": "w:goal+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s016",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "The fans gave him a nickname."
+    },
+    {
+     "narration": "They called him \"The Wall\"."
+    },
+    {
+     "narration": "In the dressing room, the big defender joked that Ivan must have glue on his gloves."
+    }
+   ],
+   "location": "locker_room",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "sam_okafor",
+     "expr": "laughing",
+     "action": "laugh"
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "closeup",
+    "move": "slow_push",
+    "focus": "ivan_keeper"
+   },
+   "overlays": [
+    {
+     "type": "newspaper",
+     "at": 0.4,
+     "until": "end",
+     "text": "THE WALL"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s017",
+   "act": "development",
+   "lines": [
+    {
+     "speaker": "kwame_osei",
+     "text": "Nobody gets past you. Not even the ball wants to try anymore."
+    }
+   ],
+   "location": "locker_room",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "kwame_osei",
+     "expr": "neutral"
+    },
+    {
+     "id": "kwame_osei",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:0",
+      "shot": "closeup",
+      "focus": "kwame_osei",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "hold": 0.7
+  },
+  {
+   "id": "s018",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "Grunwald won in the rain, they won in the snow, and somehow they reached the cup semi final."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night",
+    "view": "crowd"
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": -0.1,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral",
+     "actions": [
+      {
+       "at": 0.2,
+       "do": "run",
+       "to": {
+        "x": 0.78
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "move": "drift"
+   },
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s019",
+   "act": "development",
+   "lines": [
+    {
+     "narration": "The whole town was painted red and white."
+    },
+    {
+     "narration": "Even the bus driver wore a Grunwald scarf."
+    }
+   ],
+   "location": "street",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "expr": "scared",
+     "action": "sad"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "orbit",
+    "focus": "ivan_keeper"
+   },
+   "hold": 0.7
+  },
+  {
+   "id": "s020",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "Then came the semi final against the champions."
+    },
+    {
+     "narration": "In the last minute, a simple cross floated towards Ivan, and the ball slipped straight through his hands."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night"
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:slipped",
+       "expr": "scared"
+      },
+      {
+       "at": "w:slipped+1.2",
+       "expr": "shocked"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:slipped",
+       "do": "save",
+       "dur": 1.3,
+       "hold": false
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:slipped-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:slipped",
+      "dur": 0.5,
+      "to": {
+       "x": 0.9,
+       "z": 0.6
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:slipped",
+     "type": "punch"
+    },
+    {
+     "at": "w:slipped+0.8",
+     "type": "sweat_drops",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 4",
+     "text": "Conflict"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s021",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "Goal."
+    },
+    {
+     "narration": "The stadium went silent, and Grunwald needed extra time to survive."
+    },
+    {
+     "narration": "They won on penalties, but nobody talked about the win."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:Goal",
+       "expr": "determined"
+      },
+      {
+       "at": "w:Goal+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:Goal",
+       "do": "save",
+       "dur": 1.3,
+       "hold": false
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:Goal-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:Goal",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:Goal",
+     "type": "punch"
+    },
+    {
+     "at": "w:Goal+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s022",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "The next morning the newspapers had only one word for him, \"Butterfingers\"."
+    },
+    {
+     "narration": "On television, the pundits laughed at the replay again and again."
+    }
+   ],
+   "location": "tv_studio",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "variant": "casual",
+     "expr": "laughing",
+     "action": "laugh"
+    }
+   ],
+   "camera": {
+    "shot": "low_angle",
+    "move": "crane_up",
+    "focus": "ivan_keeper"
+   },
+   "overlays": [
+    {
+     "type": "newspaper",
+     "at": 0.4,
+     "until": "end",
+     "text": "BUTTERFINGERS"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s023",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "That night, a famous agent called with an offer from a giant club."
+    }
+   ],
+   "location": "office",
+   "env": {},
+   "lighting": "indoor",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "look": "agent_mendes",
+     "expr": "neutral",
+     "action": "phone",
+     "hold": {
+      "N": "phone"
+     }
+    },
+    {
+     "id": "agent_mendes",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "closeup",
+    "move": "slow_push",
+    "focus": "ivan_keeper"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "phone_ring"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s024",
+   "act": "conflict",
+   "lines": [
+    {
+     "speaker": "agent_mendes",
+     "text": "Forty million. Leave this little club behind. They will forget you in a week."
+    }
+   ],
+   "location": "office",
+   "env": {},
+   "lighting": "indoor",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "look": "agent_mendes",
+     "expr": "neutral"
+    },
+    {
+     "id": "agent_mendes",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:0",
+      "shot": "closeup",
+      "focus": "agent_mendes",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s025",
+   "act": "conflict",
+   "lines": [
+    {
+     "narration": "Ivan put down the phone and walked out into the cold night alone."
+    }
+   ],
+   "location": "office",
+   "env": {},
+   "lighting": "dramatic",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "expr": "sad",
+     "action": "phone",
+     "hold": {
+      "N": "phone"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "move": "drift"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "phone_ring"
+    }
+   ],
+   "transition": "dissolve",
+   "hold": 0.7
+  },
+  {
+   "id": "s026",
+   "act": "turning_point",
+   "lines": [
+    {
+     "narration": "In his hotel room, he could not sleep, so he opened his laptop."
+    }
+   ],
+   "location": "hotel",
+   "env": {},
+   "lighting": "indoor",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "variant": "casual",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "pan_right"
+   },
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 5",
+     "text": "Turning point"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s027",
+   "act": "turning_point",
+   "lines": [
+    {
+     "narration": "He watched every penalty Sam Okafor had ever taken."
+    },
+    {
+     "narration": "Hundreds of them."
+    },
+    {
+     "narration": "And at three in the morning, he finally saw it."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night"
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:penalty",
+       "expr": "determined"
+      },
+      {
+       "at": "w:penalty+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:penalty",
+       "do": "save",
+       "dur": 1.3,
+       "hold": false
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:penalty-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:penalty",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:penalty",
+     "type": "punch"
+    },
+    {
+     "at": "w:penalty+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s028",
+   "act": "turning_point",
+   "lines": [
+    {
+     "narration": "When Okafor was nervous, he always looked right, and then shot left."
+    },
+    {
+     "narration": "The next day, the captain found Ivan in the dressing room."
+    }
+   ],
+   "location": "locker_room",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "jack_hartley",
+     "expr": "neutral"
+    },
+    {
+     "id": "jack_hartley",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "push_in",
+    "focus": "ivan_keeper"
+   },
+   "hold": 0.7
+  },
+  {
+   "id": "s029",
+   "act": "turning_point",
+   "lines": [
+    {
+     "speaker": "jack_hartley",
+     "text": "The whole town still believes in you. Do you?"
+    }
+   ],
+   "location": "locker_room",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "look": "jack_hartley",
+     "expr": "neutral"
+    },
+    {
+     "id": "jack_hartley",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "idle",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:0",
+      "shot": "closeup",
+      "focus": "jack_hartley",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "question",
+     "target": "ivan_keeper"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s030",
+   "act": "turning_point",
+   "lines": [
+    {
+     "narration": "Ivan smiled for the first time in a week."
+    },
+    {
+     "speaker": "ivan_keeper",
+     "text": "Tell the boys I am not going anywhere."
+    }
+   ],
+   "location": "locker_room",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "expr": "happy"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "medium",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:1",
+      "shot": "closeup",
+      "focus": "ivan_keeper",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s031",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "The final."
+    },
+    {
+     "narration": "Grunwald against Port Royal, and their superstar striker, Sam Okafor."
+    },
+    {
+     "narration": "For one hundred and twenty minutes, nobody scored."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night"
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:scored",
+       "expr": "determined"
+      },
+      {
+       "at": "w:scored+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:scored",
+       "do": "save",
+       "dur": 1.3,
+       "hold": true
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:scored-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:scored",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:scored",
+     "type": "punch"
+    },
+    {
+     "at": "w:scored+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 6",
+     "text": "Climax"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s032",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "Ivan saved everything."
+    },
+    {
+     "narration": "Then came the penalty shootout."
+    },
+    {
+     "narration": "He saved the first penalty."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:saved",
+       "expr": "determined"
+      },
+      {
+       "at": "w:saved+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:saved",
+       "do": "save",
+       "dur": 1.3,
+       "hold": true
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:saved-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:saved",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:saved",
+     "type": "punch"
+    },
+    {
+     "at": "w:saved+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s033",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "The second one hit the post, and the whole crowd gasped."
+    },
+    {
+     "narration": "He saved the third."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "view": "crowd"
+   },
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "angry",
+     "action": "angry"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "pan_right"
+   },
+   "fx": [
+    {
+     "at": 1.0,
+     "type": "anger",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s034",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "Grunwald were one kick away."
+    },
+    {
+     "narration": "And then, of course, it was Sam Okafor who walked up to the spot."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "view": "crowd"
+   },
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": -0.1,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral",
+     "actions": [
+      {
+       "at": 0.2,
+       "do": "run",
+       "to": {
+        "x": 0.78
+       }
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium_close",
+    "move": "push_in",
+    "focus": "ivan_keeper"
+   },
+   "hold": 0.7
+  },
+  {
+   "id": "s035",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "Okafor looked right."
+    },
+    {
+     "narration": "Ivan's heart was pounding."
+    },
+    {
+     "narration": "Okafor shot left, and Ivan was already flying."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:shot",
+       "expr": "determined"
+      },
+      {
+       "at": "w:shot+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:shot",
+       "do": "save",
+       "dur": 1.3,
+       "hold": true
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:shot-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:shot",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:shot",
+     "type": "punch"
+    },
+    {
+     "at": "w:shot+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "dissolve",
+   "hold": 0.7
+  },
+  {
+   "id": "s036",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "He saved it!"
+    },
+    {
+     "narration": "The man who had never stopped a penalty had saved three in one night."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "time": "night"
+   },
+   "lighting": "night",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.68,
+     "z": 0.2,
+     "dir": "left",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:saved",
+       "expr": "determined"
+      },
+      {
+       "at": "w:saved+1.2",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:saved",
+       "do": "save",
+       "dur": 1.3,
+       "hold": true
+      }
+     ]
+    },
+    {
+     "id": "sam_okafor",
+     "x": 0.22,
+     "z": 0.05,
+     "dir": "right",
+     "expr": "determined",
+     "actions": [
+      {
+       "at": "w:saved-0.5",
+       "do": "kick",
+       "dur": 1.2
+      }
+     ],
+     "action": "idle"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "push_in"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.27,
+     "z": 0.04,
+     "anim": {
+      "type": "shot",
+      "at": "w:saved",
+      "dur": 0.5,
+      "to": {
+       "x": 0.62,
+       "z": 0.22
+      },
+      "height": 220
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:saved",
+     "type": "punch"
+    },
+    {
+     "at": "w:saved+0.6",
+     "type": "stars",
+     "target": "ivan_keeper"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s037",
+   "act": "climax",
+   "lines": [
+    {
+     "narration": "The whole team piled on top of him, and the fans poured onto the pitch."
+    }
+   ],
+   "location": "stadium",
+   "env": {
+    "view": "tunnel"
+   },
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "camera",
+     "expr": "excited",
+     "action": "lift_trophy",
+     "hold": {
+      "N": "trophy"
+     }
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "move": "push_in"
+   },
+   "fx": [
+    {
+     "at": 0.3,
+     "type": "confetti",
+     "dur": 6
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s038",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "The next day, an open top bus carried the team through the town."
+    }
+   ],
+   "location": "street",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "variant": "casual",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "orbit",
+    "focus": "ivan_keeper"
+   },
+   "transition": "fade",
+   "overlays": [
+    {
+     "type": "chapter",
+     "at": 0,
+     "until": 1.7,
+     "kicker": "chapter 7",
+     "text": "Conclusion"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "s039",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "Thousands of people were singing his name, and the president was crying in the front seat."
+    }
+   ],
+   "location": "street",
+   "env": {},
+   "lighting": "dramatic",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "look": "president_ford",
+     "expr": "sad",
+     "action": "sad"
+    },
+    {
+     "id": "president_ford",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "idle",
+     "expr": "worried"
+    }
+   ],
+   "camera": {
+    "shot": "two_shot",
+    "move": "pull_out"
+   },
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s040",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "The prize money saved the club, just in time."
+    }
+   ],
+   "location": "street",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "variant": "casual",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "move": "pan_right"
+   },
+   "transition": "dissolve",
+   "hold": 0.7
+  },
+  {
+   "id": "s041",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "Outside the old stadium, the fans tied hundreds of red and white scarves to the fence, a wall of colour for The Wall."
+    }
+   ],
+   "location": "stadium",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "right",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "shot": "medium_close",
+    "move": "push_in",
+    "focus": "ivan_keeper"
+   },
+   "hold": 0.7
+  },
+  {
+   "id": "s042",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "Ivan said no to the forty million."
+    },
+    {
+     "narration": "He signed a new contract with little Grunwald instead."
+    }
+   ],
+   "location": "office",
+   "env": {},
+   "lighting": "indoor",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.5,
+     "z": 0.08,
+     "dir": "left",
+     "variant": "casual",
+     "expr": "neutral",
+     "hold": {
+      "N": "pen",
+      "F": "contract"
+     },
+     "actions": [
+      {
+       "at": "w:signed",
+       "do": "write",
+       "dur": 2.2
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "move": "push_in",
+    "focus": "ivan_keeper"
+   },
+   "sfx": [
+    {
+     "at": "w:signed",
+     "name": "scribble"
+    }
+   ],
+   "transition": "whip",
+   "hold": 0.7
+  },
+  {
+   "id": "s043",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "When a reporter asked him why, he just shrugged."
+    },
+    {
+     "speaker": "ivan_keeper",
+     "text": "Big clubs have plenty of walls. This town only has one."
+    }
+   ],
+   "location": "office",
+   "env": {},
+   "lighting": "indoor",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.3,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "look": "reporter_tom",
+     "expr": "neutral"
+    },
+    {
+     "id": "reporter_tom",
+     "x": 0.7,
+     "z": 0.14,
+     "dir": "left",
+     "look": "ivan_keeper",
+     "action": "talk",
+     "expr": "neutral"
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "shot": "two_shot",
+      "move": "push_in"
+     },
+     {
+      "at": "seg:1",
+      "shot": "closeup",
+      "focus": "ivan_keeper",
+      "move": "slow_push"
+     }
+    ]
+   },
+   "hold": 0.7
+  },
+  {
+   "id": "s044",
+   "act": "conclusion",
+   "lines": [
+    {
+     "narration": "And that is how a fish market worker became the most famous goalkeeper the harbour town had ever known."
+    }
+   ],
+   "location": "street",
+   "env": {},
+   "lighting": "day",
+   "actors": [
+    {
+     "id": "ivan_keeper",
+     "x": 0.32,
+     "z": 0.08,
+     "dir": "right",
+     "variant": "casual",
+     "expr": "neutral",
+     "exprs": [
+      {
+       "at": "w:goalkeeper+0.6",
+       "expr": "excited"
+      }
+     ],
+     "actions": [
+      {
+       "at": "w:goalkeeper-0.45",
+       "do": "kick",
+       "dur": 1.1
+      },
+      {
+       "at": "w:goalkeeper+1.2",
+       "do": "celebrate",
+       "style": "fist_pump",
+       "dur": 3
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "shot": "full",
+    "move": "slow_push"
+   },
+   "props": [
+    {
+     "type": "ball",
+     "x": 0.39,
+     "z": 0.07,
+     "anim": {
+      "type": "kick",
+      "at": "w:goalkeeper",
+      "dur": 0.7,
+      "to": {
+       "x": 1.35,
+       "z": 0.55
+      },
+      "height": 260
+     }
+    }
+   ],
+   "fx": [
+    {
+     "at": "w:goalkeeper",
+     "type": "punch"
+    },
+    {
+     "at": "w:goalkeeper+0.9",
+     "type": "confetti"
+    }
+   ],
+   "hold": 0.7
+  }
+ ],
+ "_autoboard": "generated by tools/autoboard.py from script.txt - refine freely"
+}

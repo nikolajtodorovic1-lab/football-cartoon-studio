@@ -1,0 +1,682 @@
+{
+"fc9bb7c2120d470f": {
+"file": "audio/clips/fc9bb7c2120d470f.wav",
+"dur": 4.549,
+"words": [
+{
+"w": "Ninety",
+"s": 0.0,
+"e": 0.42
+},
+{
+"w": "thousand",
+"s": 0.44,
+"e": 0.86
+},
+{
+"w": "fans",
+"s": 0.88,
+"e": 1.26
+},
+{
+"w": "held",
+"s": 1.28,
+"e": 1.58
+},
+{
+"w": "their",
+"s": 1.6,
+"e": 1.74
+},
+{
+"w": "breath.",
+"s": 1.76,
+"e": 2.46
+},
+{
+"w": "One",
+"s": 2.48,
+"e": 2.78
+},
+{
+"w": "kick",
+"s": 2.8,
+"e": 3.18
+},
+{
+"w": "would",
+"s": 3.2,
+"e": 3.42
+},
+{
+"w": "decide",
+"s": 3.44,
+"e": 3.98
+},
+{
+"w": "everything.",
+"s": 4.0,
+"e": 4.529
+}
+],
+"voice": "am_michael",
+"text": "Ninety thousand fans held their breath. One kick would decide everything.",
+"engine": "kokoro",
+"timing": "parakeet 9/11"
+},
+"9628f2c2786c57ed": {
+"file": "audio/clips/9628f2c2786c57ed.wav",
+"dur": 5.017,
+"words": [
+{
+"w": "But",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "this",
+"s": 0.16,
+"e": 0.38
+},
+{
+"w": "story",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "starts",
+"s": 0.72,
+"e": 1.02
+},
+{
+"w": "on",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "a",
+"s": 1.2,
+"e": 1.26
+},
+{
+"w": "dusty",
+"s": 1.28,
+"e": 1.82
+},
+{
+"w": "field,",
+"s": 1.84,
+"e": 2.38
+},
+{
+"w": "with",
+"s": 2.4,
+"e": 2.62
+},
+{
+"w": "a",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "skinny",
+"s": 2.8,
+"e": 3.26
+},
+{
+"w": "kid",
+"s": 3.28,
+"e": 3.66
+},
+{
+"w": "nobody",
+"s": 3.68,
+"e": 4.14
+},
+{
+"w": "believed",
+"s": 4.16,
+"e": 4.62
+},
+{
+"w": "in.",
+"s": 4.64,
+"e": 4.997
+}
+],
+"voice": "am_michael",
+"text": "But this story starts on a dusty field, with a skinny kid nobody believed in.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"9a31252ca6219df4": {
+"file": "audio/clips/9a31252ca6219df4.wav",
+"dur": 4.41,
+"words": [
+{
+"w": "His",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "father",
+"s": 0.24,
+"e": 0.54
+},
+{
+"w": "worked",
+"s": 0.56,
+"e": 0.86
+},
+{
+"w": "two",
+"s": 0.88,
+"e": 1.18
+},
+{
+"w": "jobs,",
+"s": 1.2,
+"e": 2.06
+},
+{
+"w": "and",
+"s": 2.08,
+"e": 2.22
+},
+{
+"w": "every",
+"s": 2.24,
+"e": 2.46
+},
+{
+"w": "night",
+"s": 2.48,
+"e": 2.78
+},
+{
+"w": "he",
+"s": 2.8,
+"e": 3.02
+},
+{
+"w": "asked",
+"s": 3.04,
+"e": 3.42
+},
+{
+"w": "the",
+"s": 3.44,
+"e": 3.66
+},
+{
+"w": "same",
+"s": 3.68,
+"e": 3.9
+},
+{
+"w": "question.",
+"s": 3.92,
+"e": 4.39
+}
+],
+"voice": "am_michael",
+"text": "His father worked two jobs, and every night he asked the same question.",
+"engine": "kokoro",
+"timing": "parakeet 13/13"
+},
+"67c3a40b9c357bc4": {
+"file": "audio/clips/67c3a40b9c357bc4.wav",
+"dur": 1.484,
+"words": [
+{
+"w": "Did",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "you",
+"s": 0.24,
+"e": 0.58
+},
+{
+"w": "practise",
+"s": 0.6,
+"e": 0.94
+},
+{
+"w": "today?",
+"s": 0.96,
+"e": 1.464
+}
+],
+"voice": "am_santa",
+"text": "Did you practise today?",
+"engine": "kokoro",
+"timing": "parakeet 3/4"
+},
+"bb8dda0d974421ff": {
+"file": "audio/clips/bb8dda0d974421ff.wav",
+"dur": 1.434,
+"words": [
+{
+"w": "Every",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "single",
+"s": 0.4,
+"e": 0.86
+},
+{
+"w": "minute!",
+"s": 0.88,
+"e": 1.414
+}
+],
+"voice": "am_echo",
+"text": "Every single minute!",
+"engine": "kokoro",
+"timing": "parakeet 3/3"
+},
+"b8ebec9e0e419760": {
+"file": "audio/clips/b8ebec9e0e419760.wav",
+"dur": 3.564,
+"words": [
+{
+"w": "Years",
+"s": 0.0,
+"e": 0.38
+},
+{
+"w": "of",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "extra",
+"s": 0.56,
+"e": 0.94
+},
+{
+"w": "hours",
+"s": 0.96,
+"e": 1.42
+},
+{
+"w": "turned",
+"s": 1.44,
+"e": 1.82
+},
+{
+"w": "the",
+"s": 1.84,
+"e": 1.9
+},
+{
+"w": "skinny",
+"s": 1.92,
+"e": 2.3
+},
+{
+"w": "kid",
+"s": 2.32,
+"e": 2.62
+},
+{
+"w": "into",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "a",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "striker.",
+"s": 2.96,
+"e": 3.544
+}
+],
+"voice": "am_michael",
+"text": "Years of extra hours turned the skinny kid into a striker.",
+"engine": "kokoro",
+"timing": "parakeet 11/11"
+},
+"26a5416a18d669c1": {
+"file": "audio/clips/26a5416a18d669c1.wav",
+"dur": 1.444,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "the",
+"s": 0.32,
+"e": 0.38
+},
+{
+"w": "critics",
+"s": 0.4,
+"e": 0.78
+},
+{
+"w": "arrived.",
+"s": 0.8,
+"e": 1.424
+}
+],
+"voice": "am_michael",
+"text": "Then the critics arrived.",
+"engine": "kokoro",
+"timing": "parakeet 4/4"
+},
+"7f2fee8383e96505": {
+"file": "audio/clips/7f2fee8383e96505.wav",
+"dur": 1.832,
+"words": [
+{
+"w": "Is",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "he",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "really",
+"s": 0.4,
+"e": 0.62
+},
+{
+"w": "good",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "enough",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "for",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "a",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "final?",
+"s": 1.36,
+"e": 1.812
+}
+],
+"voice": "bf_emma",
+"text": "Is he really good enough for a final?",
+"engine": "kokoro",
+"timing": "parakeet 8/8"
+},
+"5283821233f8e4f6": {
+"file": "audio/clips/5283821233f8e4f6.wav",
+"dur": 3.366,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "the",
+"s": 0.24,
+"e": 0.38
+},
+{
+"w": "last",
+"s": 0.4,
+"e": 0.54
+},
+{
+"w": "minute",
+"s": 0.56,
+"e": 0.94
+},
+{
+"w": "of",
+"s": 0.96,
+"e": 1.02
+},
+{
+"w": "the",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "final,",
+"s": 1.2,
+"e": 1.82
+},
+{
+"w": "the",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "ball",
+"s": 2.0,
+"e": 2.3
+},
+{
+"w": "fell",
+"s": 2.32,
+"e": 2.54
+},
+{
+"w": "to",
+"s": 2.56,
+"e": 2.7
+},
+{
+"w": "Rico.",
+"s": 2.72,
+"e": 3.346
+}
+],
+"voice": "am_michael",
+"text": "In the last minute of the final, the ball fell to Rico.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+},
+"11bc49e68bbeae2a": {
+"file": "audio/clips/11bc49e68bbeae2a.wav",
+"dur": 1.529,
+"words": [
+{
+"w": "He",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "struck",
+"s": 0.24,
+"e": 0.62
+},
+{
+"w": "it",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "first",
+"s": 0.8,
+"e": 1.02
+},
+{
+"w": "time.",
+"s": 1.04,
+"e": 1.509
+}
+],
+"voice": "am_michael",
+"text": "He struck it first time.",
+"engine": "kokoro",
+"timing": "parakeet 5/5"
+},
+"8e5b9b0e42421291": {
+"file": "audio/clips/8e5b9b0e42421291.wav",
+"dur": 3.256,
+"words": [
+{
+"w": "Goal!",
+"s": 0.08,
+"e": 0.62
+},
+{
+"w": "The",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "kid",
+"s": 0.8,
+"e": 1.26
+},
+{
+"w": "nobody",
+"s": 1.28,
+"e": 1.74
+},
+{
+"w": "believed",
+"s": 1.76,
+"e": 2.22
+},
+{
+"w": "in",
+"s": 2.24,
+"e": 2.46
+},
+{
+"w": "had",
+"s": 2.48,
+"e": 2.62
+},
+{
+"w": "won",
+"s": 2.64,
+"e": 2.78
+},
+{
+"w": "it",
+"s": 2.8,
+"e": 2.94
+},
+{
+"w": "all.",
+"s": 2.96,
+"e": 3.236
+}
+],
+"voice": "am_michael",
+"text": "Goal! The kid nobody believed in had won it all.",
+"engine": "kokoro",
+"timing": "parakeet 8/10"
+},
+"17f8428a8fd290de": {
+"file": "audio/clips/17f8428a8fd290de.wav",
+"dur": 4.964,
+"words": [
+{
+"w": "And",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "in",
+"s": 0.24,
+"e": 0.3
+},
+{
+"w": "the",
+"s": 0.32,
+"e": 0.38
+},
+{
+"w": "front",
+"s": 0.4,
+"e": 0.7
+},
+{
+"w": "row,",
+"s": 0.72,
+"e": 1.34
+},
+{
+"w": "a",
+"s": 1.36,
+"e": 1.5
+},
+{
+"w": "tired",
+"s": 1.52,
+"e": 2.06
+},
+{
+"w": "father",
+"s": 2.08,
+"e": 2.46
+},
+{
+"w": "was",
+"s": 2.48,
+"e": 2.7
+},
+{
+"w": "crying",
+"s": 2.72,
+"e": 3.18
+},
+{
+"w": "the",
+"s": 3.2,
+"e": 3.34
+},
+{
+"w": "happiest",
+"s": 3.36,
+"e": 3.82
+},
+{
+"w": "tears",
+"s": 3.84,
+"e": 4.14
+},
+{
+"w": "of",
+"s": 4.16,
+"e": 4.3
+},
+{
+"w": "his",
+"s": 4.32,
+"e": 4.46
+},
+{
+"w": "life.",
+"s": 4.48,
+"e": 4.944
+}
+],
+"voice": "am_michael",
+"text": "And in the front row, a tired father was crying the happiest tears of his life.",
+"engine": "kokoro",
+"timing": "parakeet 16/16"
+}
+}

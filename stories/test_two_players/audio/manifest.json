@@ -1,0 +1,242 @@
+{
+"22bfbf4caacfef5f": {
+"file": "audio/clips/22bfbf4caacfef5f.wav",
+"dur": 5.386,
+"words": [
+{
+"w": "Rico",
+"s": 0.0,
+"e": 0.62
+},
+{
+"w": "walked",
+"s": 0.64,
+"e": 0.86
+},
+{
+"w": "onto",
+"s": 0.88,
+"e": 1.1
+},
+{
+"w": "the",
+"s": 1.12,
+"e": 1.18
+},
+{
+"w": "pitch",
+"s": 1.2,
+"e": 1.66
+},
+{
+"w": "and",
+"s": 1.68,
+"e": 1.9
+},
+{
+"w": "spotted",
+"s": 1.92,
+"e": 2.38
+},
+{
+"w": "his",
+"s": 2.4,
+"e": 2.54
+},
+{
+"w": "old",
+"s": 2.56,
+"e": 2.86
+},
+{
+"w": "rival",
+"s": 2.88,
+"e": 3.58
+},
+{
+"w": "waiting",
+"s": 3.6,
+"e": 4.06
+},
+{
+"w": "near",
+"s": 4.08,
+"e": 4.3
+},
+{
+"w": "the",
+"s": 4.32,
+"e": 4.46
+},
+{
+"w": "halfway",
+"s": 4.48,
+"e": 4.94
+},
+{
+"w": "line.",
+"s": 4.96,
+"e": 5.366
+}
+],
+"voice": "am_michael",
+"text": "Rico walked onto the pitch and spotted his old rival waiting near the halfway line.",
+"engine": "kokoro",
+"timing": "parakeet 15/15"
+},
+"d60d71359744f404": {
+"file": "audio/clips/d60d71359744f404.wav",
+"dur": 1.98,
+"words": [
+{
+"w": "You",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "came",
+"s": 0.24,
+"e": 0.46
+},
+{
+"w": "back?",
+"s": 0.48,
+"e": 0.78
+},
+{
+"w": "I",
+"s": 0.8,
+"e": 0.94
+},
+{
+"w": "thought",
+"s": 0.96,
+"e": 1.1
+},
+{
+"w": "you",
+"s": 1.12,
+"e": 1.35
+},
+{
+"w": "retired!",
+"s": 1.37,
+"e": 1.96
+}
+],
+"voice": "am_liam",
+"text": "You came back? I thought you retired!",
+"engine": "kokoro",
+"timing": "parakeet 6/7"
+},
+"9f9f1d0b6abdf69d": {
+"file": "audio/clips/9f9f1d0b6abdf69d.wav",
+"dur": 2.286,
+"words": [
+{
+"w": "Retired?",
+"s": 0.0,
+"e": 0.86
+},
+{
+"w": "I",
+"s": 0.88,
+"e": 1.02
+},
+{
+"w": "am",
+"s": 1.04,
+"e": 1.18
+},
+{
+"w": "just",
+"s": 1.2,
+"e": 1.34
+},
+{
+"w": "getting",
+"s": 1.36,
+"e": 1.66
+},
+{
+"w": "started.",
+"s": 1.68,
+"e": 2.266
+}
+],
+"voice": "am_michael",
+"text": "Retired? I am just getting started.",
+"engine": "kokoro",
+"timing": "parakeet 6/6"
+},
+"98e1c961a0892712": {
+"file": "audio/clips/98e1c961a0892712.wav",
+"dur": 3.762,
+"words": [
+{
+"w": "Then",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "he",
+"s": 0.24,
+"e": 0.3
+},
+{
+"w": "struck",
+"s": 0.32,
+"e": 0.62
+},
+{
+"w": "the",
+"s": 0.64,
+"e": 0.78
+},
+{
+"w": "ball",
+"s": 0.8,
+"e": 1.18
+},
+{
+"w": "so",
+"s": 1.2,
+"e": 1.42
+},
+{
+"w": "hard",
+"s": 1.44,
+"e": 1.82
+},
+{
+"w": "the",
+"s": 1.84,
+"e": 1.98
+},
+{
+"w": "whole",
+"s": 2.0,
+"e": 2.3
+},
+{
+"w": "stadium",
+"s": 2.32,
+"e": 2.78
+},
+{
+"w": "went",
+"s": 2.8,
+"e": 3.1
+},
+{
+"w": "silent.",
+"s": 3.12,
+"e": 3.742
+}
+],
+"voice": "am_michael",
+"text": "Then he struck the ball so hard the whole stadium went silent.",
+"engine": "kokoro",
+"timing": "parakeet 12/12"
+}
+}

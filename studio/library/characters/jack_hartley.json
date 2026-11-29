@@ -1,0 +1,24 @@
+{
+ "name": "Jack Hartley",
+ "role": "captain",
+ "voice": "bm_george",
+ "skin": "pale",
+ "hair": {
+  "style": "fade",
+  "color": "lightbrown"
+ },
+ "beard": {
+  "style": "full",
+  "color": "lightbrown"
+ },
+ "accessories": [
+  "armband"
+ ],
+ "outfit": {
+  "type": "kit",
+  "team": "three_lions",
+  "number": 4,
+  "shirtName": "HARTLEY"
+ },
+ "id": "jack_hartley"
+}

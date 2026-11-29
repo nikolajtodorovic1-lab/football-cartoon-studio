@@ -1,0 +1,24 @@
+{
+ "name": "President Ford",
+ "role": "club president",
+ "voice": "bm_daniel",
+ "skin": "pale",
+ "hair": {
+  "style": "slick",
+  "color": "grey"
+ },
+ "features": {
+  "wrinkles": true
+ },
+ "head": {
+  "w": 1.06,
+  "jaw": 0.9
+ },
+ "outfit": {
+  "type": "suit",
+  "jacket": "#1b1d26",
+  "tie": "#2a4fa8",
+  "trousers": "#1b1d26"
+ },
+ "id": "president_ford"
+}

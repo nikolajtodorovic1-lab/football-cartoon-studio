@@ -1,0 +1,82 @@
+{
+ "title": "Pilot: The Kid Nobody Believed In",
+ "voice": { "narrator": "am_michael", "speed": 1.0 },
+ "music": { "sections": [ { "scene": "s001", "mood": "tense" }, { "scene": "s002", "mood": "calm" }, { "scene": "s004", "mood": "upbeat" }, { "scene": "s005", "mood": "tense" }, { "scene": "s008", "mood": "triumph" } ] },
+ "scenes": [
+  { "id": "s001", "act": "hook", "location": "stadium", "env": { "time": "night", "view": "crowd", "crowd": ["#d8262c", "#f2c230", "#ffffff"] }, "lighting": "night",
+    "narration": "Ninety thousand fans held their breath. One kick would decide everything.",
+    "actors": [ { "id": "rico_mendoza", "x": 0.5, "z": 0.05, "dir": "right", "expr": "focused", "exprs": [ { "at": "w:kick", "expr": "determined" } ], "action": "idle" } ],
+    "camera": { "keys": [ { "at": 0, "shot": "medium", "focus": "rico_mendoza", "move": "slow_push" }, { "at": "w:One", "shot": "ecu", "focus": "rico_mendoza", "move": "push_in", "cut": true } ] },
+    "sfx": [ { "at": 0.2, "name": "heartbeat" }, { "at": 1.1, "name": "heartbeat" }, { "at": 2.0, "name": "heartbeat" } ] },
+
+  { "id": "s002", "act": "background", "location": "park", "env": { "time": "sunset" }, "lighting": "warm", "transition": "dissolve",
+    "narration": "But this story starts on a dusty field, with a skinny kid nobody believed in.",
+    "actors": [
+      { "id": "rico_mendoza", "variant": "kid", "x": 0.42, "z": 0.12, "dir": "right", "expr": "happy", "action": "juggle" },
+      { "id": "dad_carlos", "x": 0.78, "z": 0.3, "dir": "left", "expr": "smile", "action": "arms_crossed", "look": "rico_mendoza" } ],
+    "props": [ { "type": "ball", "anim": { "type": "juggle", "actor": "rico_mendoza", "at": 0 } } ],
+    "overlays": [ { "type": "date", "at": 0.4, "until": "end-0.3", "text": "Sao Miguel, 2009" } ],
+    "camera": { "shot": "wide", "move": "pan_right" } },
+
+  { "id": "s003", "act": "background", "location": "home", "env": { "time": "night" }, "lighting": "indoor", "transition": "whip",
+    "lines": [ { "narration": "His father worked two jobs, and every night he asked the same question." }, { "speaker": "dad_carlos", "text": "Did you practise today?" }, { "speaker": "rico_mendoza", "text": "Every single minute!" } ],
+    "actors": [
+      { "id": "dad_carlos", "x": 0.36, "z": 0.12, "dir": "right", "expr": "worried", "look": "rico_mendoza", "exprs": [ { "at": "seg:2", "expr": "laughing" } ], "actions": [ { "at": "seg:2", "do": "laugh", "dur": 1.6 } ] },
+      { "id": "rico_mendoza", "variant": "kid", "x": 0.62, "z": 0.12, "dir": "left", "expr": "excited", "look": "dad_carlos", "actions": [ { "at": "seg:2", "do": "jump", "dur": 1.2 } ] } ],
+    "camera": { "keys": [ { "at": 0, "shot": "two_shot", "move": "push_in" }, { "at": "seg:1", "shot": "closeup", "focus": "dad_carlos", "move": "slow_push" }, { "at": "seg:2", "shot": "medium", "focus": "rico_mendoza", "move": "push_in" } ] } },
+
+  { "id": "s004", "act": "development", "location": "training", "lighting": "day", "transition": "wipe",
+    "narration": "Years of extra hours turned the skinny kid into a striker.",
+    "actors": [
+      { "id": "rico_mendoza", "x": -0.1, "z": 0.12, "dir": "right", "expr": "determined", "actions": [ { "at": 0.1, "do": "dribble", "to": { "x": 0.6 } }, { "at": "w:striker", "do": "kick", "dur": 1.1 } ] },
+      { "id": "coach_romano", "variant": "tracksuit", "x": 0.82, "z": 0.35, "dir": "left", "expr": "neutral", "exprs": [ { "at": "w:striker", "expr": "surprised" } ], "actions": [ { "at": "w:striker+0.5", "do": "clap", "dur": 2 } ] } ],
+    "props": [ { "type": "ball", "until": "w:striker+0.4", "anim": { "type": "dribble", "actor": "rico_mendoza", "at": 0 } } ],
+    "camera": { "shot": "full", "focus": "rico_mendoza", "move": "track" },
+    "fx": [ { "at": "w:striker+0.45", "type": "punch" } ] },
+
+  { "id": "s005", "act": "conflict", "location": "press_room", "lighting": "indoor", "transition": "cut",
+    "lines": [ { "narration": "Then the critics arrived." }, { "speaker": "journalist_amy", "text": "Is he really good enough for a final?" } ],
+    "actors": [
+      { "id": "journalist_amy", "x": 0.25, "z": 0.06, "dir": "right", "expr": "smug", "action": "hold_up", "hold": { "N": "microphone" } },
+      { "id": "rico_mendoza", "variant": "suit", "x": 0.66, "z": 0.25, "dir": "left", "expr": "neutral", "exprs": [ { "at": "w:good", "expr": "shocked" } ], "actions": [ { "at": "w:good", "do": "react", "dur": 1.2 } ] } ],
+    "camera": { "keys": [ { "at": 0, "shot": "wide", "move": "push_in" }, { "at": "seg:1", "shot": "closeup", "focus": "journalist_amy", "move": "slow_push" }, { "at": "w:final", "shot": "closeup", "focus": "rico_mendoza", "move": "push_in" } ] },
+    "fx": [ { "at": "w:final+0.2", "type": "exclaim", "target": "rico_mendoza" } ] },
+
+  { "id": "s006", "act": "climax", "location": "stadium", "env": { "time": "night", "crowd": ["#d8262c", "#f2c230", "#ffffff"] }, "lighting": "night", "transition": "fade",
+    "narration": "In the last minute of the final, the ball fell to Rico.",
+    "actors": [ { "id": "rico_mendoza", "x": 0.3, "z": 0.15, "dir": "right", "expr": "focused", "actions": [ { "at": 0.2, "do": "run", "to": { "x": 0.5 } } ] } ],
+    "props": [ { "type": "ball", "x": 0.62, "z": 0.12, "anim": { "type": "drop", "at": "w:ball" } } ],
+    "overlays": [ { "type": "scoreboard", "at": 0.3, "until": "end", "teams": [ { "name": "AUR", "color": "#d8262c" }, { "name": "POR", "color": "#1d2a6b" } ], "score": [0, 0], "clock": "90:00" } ],
+    "camera": { "shot": "wide", "move": "push_in" } },
+
+  { "id": "s007", "act": "climax", "location": "stadium", "env": { "time": "night", "view": "goal" }, "lighting": "night", "transition": "cut",
+    "narration": "He struck it first time.",
+    "actors": [
+      { "id": "rico_mendoza", "x": 0.2, "z": 0.02, "dir": "right", "expr": "determined", "actions": [ { "at": "w:struck-0.45", "do": "kick", "dur": 1.2 } ] },
+      { "id": "ivan_keeper", "x": 0.55, "z": 0.62, "dir": "left", "expr": "scared", "actions": [ { "at": "w:first", "do": "save", "dur": 1.2, "hold": true } ] } ],
+    "props": [ { "type": "ball", "x": 0.27, "z": 0.0, "anim": { "type": "shot", "at": "w:struck", "dur": 0.55, "to": { "x": 0.66, "z": 0.72 }, "height": 300 } } ],
+    "camera": { "shot": "wide", "move": "push_in", "amount": 0.25 },
+    "fx": [ { "at": "w:struck", "type": "punch" }, { "at": "w:struck+0.5", "type": "speedlines" } ],
+    "sfx": [ { "at": "w:struck+0.55", "name": "net" } ] },
+
+  { "id": "s008", "act": "climax", "location": "stadium", "env": { "time": "night", "crowd": ["#d8262c", "#f2c230", "#ffffff"] }, "lighting": "night", "transition": "flash",
+    "narration": "Goal! The kid nobody believed in had won it all.",
+    "actors": [
+      { "id": "rico_mendoza", "x": -0.05, "z": 0.08, "dir": "right", "expr": "excited", "actions": [ { "at": 0, "do": "celebrate", "style": "knee_slide", "to": { "x": 0.42 }, "dur": 1.0, "hold": true } ] },
+      { "id": "dani_ruiz", "x": 0.75, "z": 0.25, "dir": "left", "expr": "excited", "action": { "do": "celebrate", "style": "arms_up" } } ],
+    "overlays": [ { "type": "scoreboard", "at": 0, "until": "end", "teams": [ { "name": "AUR", "color": "#d8262c" }, { "name": "POR", "color": "#1d2a6b" } ], "score": [1, 0], "clock": "90:00", "goalAt": 0.1 } ],
+    "camera": { "shot": "full", "focus": "rico_mendoza", "move": "push_in" },
+    "fx": [ { "at": 0.1, "type": "flash" }, { "at": 0.3, "type": "confetti", "dur": 6 } ],
+    "sfx": [ { "at": 0.1, "name": "crowd_roar", "dur": 4 } ] },
+
+  { "id": "s009", "act": "conclusion", "location": "stage", "env": { "colors": ["#d8262c", "#f2c230", "#ffffff"] }, "lighting": "day", "transition": "dissolve", "hold": 1.4,
+    "narration": "And in the front row, a tired father was crying the happiest tears of his life.",
+    "actors": [
+      { "id": "rico_mendoza", "x": 0.4, "z": 0.2, "dir": "camera", "expr": "excited", "action": "lift_trophy", "hold": { "N": { "type": "trophy", "ribbons": ["#d8262c", "#f2c230"] } } },
+      { "id": "dad_carlos", "x": 0.75, "z": 0.05, "dir": "left", "expr": "crying", "action": "clap" } ],
+    "overlays": [ { "type": "title", "at": 0.5, "text": "Aurora FC · Champions", "flags": [["#d8262c", "#f2c230", "#d8262c"], ["#d8262c", "#f2c230", "#d8262c"]] } ],
+    "camera": { "keys": [ { "at": 0, "shot": "full", "focus": "rico_mendoza", "move": "push_in" }, { "at": "w:father", "shot": "closeup", "focus": "dad_carlos", "move": "slow_push" } ] },
+    "fx": [ { "at": 0, "type": "confetti", "dur": 8 } ],
+    "sfx": [ { "at": 0.2, "name": "fanfare" }, { "at": 0.3, "name": "applause", "dur": 5 } ] }
+ ]
+}

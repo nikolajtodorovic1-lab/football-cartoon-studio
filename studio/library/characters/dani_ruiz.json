@@ -1,0 +1,21 @@
+{
+ "name": "Dani Ruiz",
+ "role": "midfielder",
+ "voice": "am_liam",
+ "skin": "olive",
+ "hair": {
+  "style": "quiff",
+  "color": "darkbrown"
+ },
+ "beard": {
+  "style": "stubble",
+  "color": "darkbrown"
+ },
+ "outfit": {
+  "type": "kit",
+  "team": "aurora_fc",
+  "number": 8,
+  "shirtName": "RUIZ"
+ },
+ "id": "dani_ruiz"
+}

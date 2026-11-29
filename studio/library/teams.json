@@ -1,0 +1,280 @@
+{
+ "aurora_fc": {
+  "name": "Aurora FC",
+  "short": "AUR",
+  "colors": [
+   "#d8262c",
+   "#f2c230"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#d8262c",
+    "shirt2": "#f2c230",
+    "pattern": "shoulders",
+    "trim": "#f2c230",
+    "shorts": "#1d2a6b",
+    "socks": "#d8262c",
+    "sockTrim": "#f2c230",
+    "numberColor": "#f2c230"
+   },
+   "away": {
+    "shirt": "#f4f4f4",
+    "trim": "#d8262c",
+    "shorts": "#f4f4f4",
+    "socks": "#f4f4f4",
+    "sockTrim": "#d8262c",
+    "numberColor": "#d8262c"
+   }
+  }
+ },
+ "garnet_city": {
+  "name": "Garnet City",
+  "short": "GAR",
+  "colors": [
+   "#2a4fa8",
+   "#a3192d"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#2a4fa8",
+    "shirt2": "#a3192d",
+    "pattern": "stripes",
+    "trim": "#f2c230",
+    "shorts": "#1d2a6b",
+    "socks": "#1d2a6b",
+    "sockTrim": "#a3192d",
+    "numberColor": "#f2c230"
+   },
+   "away": {
+    "shirt": "#f2c230",
+    "trim": "#a3192d",
+    "shorts": "#f2c230",
+    "socks": "#f2c230",
+    "numberColor": "#a3192d"
+   }
+  }
+ },
+ "port_royal": {
+  "name": "Port Royal",
+  "short": "POR",
+  "colors": [
+   "#ffffff",
+   "#1d2a6b"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#f6f6f6",
+    "trim": "#1d2a6b",
+    "shorts": "#f6f6f6",
+    "socks": "#f6f6f6",
+    "sockTrim": "#1d2a6b",
+    "numberColor": "#1d2a6b"
+   },
+   "away": {
+    "shirt": "#1d2a6b",
+    "trim": "#ffffff",
+    "shorts": "#1d2a6b",
+    "socks": "#1d2a6b",
+    "numberColor": "#ffffff"
+   }
+  }
+ },
+ "celeste": {
+  "name": "Celeste",
+  "short": "CEL",
+  "colors": [
+   "#7cc0ea",
+   "#ffffff"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#ffffff",
+    "shirt2": "#7cc0ea",
+    "pattern": "stripes",
+    "trim": "#1d2a6b",
+    "shorts": "#1d2a6b",
+    "socks": "#ffffff",
+    "sockTrim": "#7cc0ea",
+    "numberColor": "#1d2a6b"
+   },
+   "away": {
+    "shirt": "#2a2f5e",
+    "trim": "#7cc0ea",
+    "shorts": "#2a2f5e",
+    "socks": "#2a2f5e",
+    "numberColor": "#7cc0ea"
+   }
+  }
+ },
+ "la_roja": {
+  "name": "La Roja",
+  "short": "ROJ",
+  "colors": [
+   "#d2262c",
+   "#f2c230",
+   "#1d2a6b"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#d2262c",
+    "trim": "#f2c230",
+    "shorts": "#1d2a6b",
+    "socks": "#d2262c",
+    "sockTrim": "#f2c230",
+    "numberColor": "#f2c230"
+   },
+   "away": {
+    "shirt": "#f4f4f4",
+    "trim": "#d2262c",
+    "shorts": "#f4f4f4",
+    "socks": "#f4f4f4",
+    "numberColor": "#d2262c"
+   }
+  }
+ },
+ "les_bleus": {
+  "name": "Les Bleus",
+  "short": "BLE",
+  "colors": [
+   "#1d2a6b",
+   "#ffffff",
+   "#d2262c"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#1d2a6b",
+    "trim": "#d2262c",
+    "shorts": "#ffffff",
+    "socks": "#d2262c",
+    "sockTrim": "#ffffff",
+    "numberColor": "#ffffff"
+   }
+  }
+ },
+ "three_lions": {
+  "name": "Three Lions",
+  "short": "TLI",
+  "colors": [
+   "#ffffff",
+   "#1d2a6b"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#f6f6f6",
+    "trim": "#1d2a6b",
+    "shorts": "#f6f6f6",
+    "socks": "#f6f6f6",
+    "sockTrim": "#1d2a6b",
+    "numberColor": "#1d2a6b"
+   }
+  }
+ },
+ "canarinho": {
+  "name": "Canarinho",
+  "short": "CAN",
+  "colors": [
+   "#f6d21d",
+   "#1f8a3a",
+   "#2a4fd0"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#f6d21d",
+    "trim": "#1f8a3a",
+    "shorts": "#2a4fd0",
+    "socks": "#ffffff",
+    "sockTrim": "#1f8a3a",
+    "numberColor": "#1f8a3a"
+   }
+  }
+ },
+ "oranje": {
+  "name": "Oranje",
+  "short": "ORA",
+  "colors": [
+   "#f47b20",
+   "#1d2a6b"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#f47b20",
+    "trim": "#1d2a6b",
+    "shorts": "#f47b20",
+    "socks": "#f47b20",
+    "numberColor": "#1d2a6b"
+   }
+  }
+ },
+ "zebras": {
+  "name": "Zebras",
+  "short": "ZEB",
+  "colors": [
+   "#111111",
+   "#ffffff"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#ffffff",
+    "shirt2": "#151515",
+    "pattern": "stripes",
+    "trim": "#151515",
+    "shorts": "#151515",
+    "socks": "#151515",
+    "numberColor": "#151515"
+   }
+  }
+ },
+ "sky_city": {
+  "name": "Sky City",
+  "short": "SKY",
+  "colors": [
+   "#8ccaf0",
+   "#ffffff"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#8ccaf0",
+    "trim": "#ffffff",
+    "shorts": "#ffffff",
+    "socks": "#8ccaf0",
+    "numberColor": "#1d2a6b"
+   }
+  }
+ },
+ "grunwald": {
+  "name": "Grunwald",
+  "short": "GRU",
+  "colors": [
+   "#c8102e",
+   "#ffffff"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#c8102e",
+    "shirt2": "#ffffff",
+    "pattern": "band",
+    "trim": "#ffffff",
+    "shorts": "#c8102e",
+    "socks": "#c8102e",
+    "numberColor": "#ffffff"
+   }
+  }
+ },
+ "referee": {
+  "name": "Referee",
+  "short": "REF",
+  "colors": [
+   "#151515"
+  ],
+  "kits": {
+   "home": {
+    "shirt": "#1b1b1f",
+    "trim": "#f2c230",
+    "shorts": "#1b1b1f",
+    "socks": "#1b1b1f",
+    "sockTrim": "#f2c230",
+    "badge": false
+   }
+  }
+ }
+}

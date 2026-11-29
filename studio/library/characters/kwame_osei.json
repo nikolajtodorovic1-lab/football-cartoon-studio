@@ -1,0 +1,26 @@
+{
+ "name": "Kwame Osei",
+ "role": "defender, the rock",
+ "voice": "am_onyx",
+ "skin": "deep",
+ "head": {
+  "w": 1.04,
+  "h": 1.02,
+  "jaw": 0.86
+ },
+ "hair": {
+  "style": "short",
+  "color": "black",
+  "line": 0.3
+ },
+ "brows": {
+  "thick": 1.2
+ },
+ "outfit": {
+  "type": "kit",
+  "team": "three_lions",
+  "number": 2,
+  "shirtName": "OSEI"
+ },
+ "id": "kwame_osei"
+}

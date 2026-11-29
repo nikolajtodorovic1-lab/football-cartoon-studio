@@ -1,0 +1,85 @@
+TITLE: The Kid From Sao Miguel
+CAST: hero=rico_mendoza, rival=marco_silva, coach=coach_romano, dad=dad_carlos, mum=mum_elena, agent=agent_mendes, reporter=journalist_amy, teammate=dani_ruiz, keeper=ivan_keeper, president=president_ford
+MUSIC: epic
+VOICE: am_michael
+
+# Hook
+The stadium was shaking. Ninety thousand fans were screaming his name.
+But one year earlier, doctors told Rico Mendoza he might never play again.
+This is the story of how a skinny kid from a dusty town became a legend.
+
+# Introduction
+Rico grew up in Sao Miguel, a tiny town where the only pitch was a field of dirt.
+In 2009 he was nine years old, and he played barefoot with a ball that was more tape than leather.
+His mother sewed his first football shirt from an old yellow curtain, and he wore it until it fell apart.
+Every evening his father came home tired from two jobs, but he always stopped to watch.
+DAD: One day, you will play in a real stadium.
+Rico laughed. He thought his father was joking.
+
+# Background
+At fourteen, Rico finally got a trial at the Aurora FC academy.
+The coach watched him for ten minutes, then shook his head.
+COACH: Too small. Too slow. Go home, kid.
+Rico walked home in the rain and cried the whole way.
+His mother found him sitting alone in the kitchen.
+MUM: Then get bigger. Get faster. And go back.
+
+# Development
+So he trained. Before school, after school, and long after the street lights came on.
+He ran up the hill behind his house until his legs were shaking.
+He juggled the ball one thousand times every single night.
+Two years later, he walked back into the academy, and this time the coach could not stop watching.
+In 2016 Rico signed his first professional contract. His father framed it and hung it above the sofa.
+On the day of his debut, the old coach put an arm around his shoulder.
+COACH: Remember me, kid? I was wrong about you.
+At eighteen he made his debut, and in his first game he scored twice.
+The newspapers called him "The Kid From Nowhere".
+By his third season he had scored 61 goals, and the biggest clubs in Europe were calling.
+
+# Conflict
+But success brought a new problem. His name was Marco Silva.
+Marco was the star of Port Royal, fast, arrogant, and loud.
+At a press conference, a journalist asked Marco about Rico.
+RIVAL: Rico? He is a nice story. But stories do not win finals.
+Rico read the headline the next morning and felt something burning inside him.
+Then, in a cold night match in February, everything went wrong.
+Rico chased a long ball, a defender slid in, and he heard a terrible crack.
+He was carried off the pitch, and the whole stadium went silent.
+At the hospital, the doctor did not even try to smile.
+The ligament in his knee was torn. Nine months out, maybe longer.
+Some people said his career was over.
+His agent tried to cheer him up in the hospital room.
+AGENT: Nine months is nothing. Legends always come back.
+But Rico just stared at the ceiling and said nothing.
+
+# Turning point
+For weeks Rico barely left his hotel room.
+Then one night his phone rang. It was his father.
+DAD: Do you remember the dirt field? You did not need a stadium then. You only needed a ball.
+The next morning, Rico was back at the training ground before anyone else.
+He walked with crutches. Then he walked without them. Then he ran.
+His coach watched from the side and could not believe what he was seeing.
+Seven months after the injury, Rico was fit again, just in time for the final.
+
+# Climax
+The final. Aurora FC against Port Royal. Rico against Marco.
+Marco scored after twenty minutes and ran to the Aurora fans with his finger on his lips.
+The score stayed one nil for over an hour. Time was running out.
+In the dugout, coach Romano was pacing up and down, shouting until he lost his voice.
+In the stands, his father held his mother's hand so tight that it hurt.
+In the 88th minute, Rico picked up the ball on the halfway line.
+He ran past one defender. Then two. Then three.
+He looked up, saw the keeper off his line, and struck it with everything he had.
+Goal! One all, and the stadium exploded.
+Two minutes later, the ball fell to Rico again on the edge of the box.
+Nobody breathed. He curled it into the top corner.
+Two one! Aurora FC were champions, and Rico slid across the grass on his knees.
+
+# Conclusion
+That night, Rico lifted the trophy above his head under a storm of confetti.
+Marco walked over and shook his hand. For once, he had nothing to say.
+In the stands, a tired man in a green shirt was crying the happiest tears of his life.
+A few months later, Rico won the award for the best young player in the world.
+On stage, he looked at the crowd and said just one thing.
+HERO: This is for the kid on the dirt field. Never let anyone tell you that you are too small.
+And somewhere in Sao Miguel, on a field of dirt, a little kid picked up a ball and started to dream.

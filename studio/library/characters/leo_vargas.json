@@ -1,0 +1,76 @@
+{
+ "name": "Leo Vargas",
+ "role": "striker, the prodigy",
+ "voice": "am_puck",
+ "skin": "light",
+ "head": {
+  "w": 0.96,
+  "h": 1.0,
+  "jaw": 0.74
+ },
+ "hair": {
+  "style": "long",
+  "color": "brown",
+  "headband": "#1b1b1f",
+  "length": 1.05
+ },
+ "nose": {
+  "type": "hook",
+  "size": 1
+ },
+ "build": {
+  "height": 0.94,
+  "width": 0.95,
+  "head": 1.04
+ },
+ "outfit": {
+  "type": "kit",
+  "team": "garnet_city",
+  "kit": "home",
+  "number": 10,
+  "shirtName": "VARGAS"
+ },
+ "variants": {
+  "kid": {
+   "build": {
+    "height": 0.66,
+    "width": 0.82,
+    "head": 1.12
+   },
+   "hair": {
+    "style": "short",
+    "headband": null
+   },
+   "outfit": {
+    "type": "kit",
+    "team": "celeste",
+    "number": 10
+   }
+  },
+  "veteran": {
+   "hair": {
+    "style": "short",
+    "headband": null
+   },
+   "beard": {
+    "style": "full",
+    "color": "darkbrown"
+   },
+   "outfit": {
+    "type": "kit",
+    "team": "celeste",
+    "kit": "home",
+    "number": 10
+   }
+  },
+  "casual": {
+   "outfit": {
+    "type": "casual",
+    "top": "#2b2f3a",
+    "trousers": "#3b4a6b",
+    "shoes": "#e8e8e8"
+   }
+  }
+ },
+ "id": "leo_vargas"
+}

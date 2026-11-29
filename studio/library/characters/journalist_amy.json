@@ -1,0 +1,29 @@
+{
+ "name": "Amy Clarke",
+ "role": "journalist",
+ "voice": "bf_emma",
+ "skin": "light",
+ "hair": {
+  "style": "bob",
+  "color": "blonde"
+ },
+ "brows": {
+  "color": "#8a5a32"
+ },
+ "head": {
+  "w": 0.94,
+  "jaw": 0.7
+ },
+ "features": {
+  "cheekLines": false
+ },
+ "accessories": [
+  "lanyard"
+ ],
+ "outfit": {
+  "type": "casual",
+  "top": "#f2f2f2",
+  "trousers": "#2b2f3a"
+ },
+ "id": "journalist_amy"
+}

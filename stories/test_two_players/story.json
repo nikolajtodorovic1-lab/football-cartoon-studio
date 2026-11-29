@@ -1,0 +1,33 @@
+{
+  "title": "Engine test: two players",
+  "scenes": [
+    { "id": "s001", "location": "stadium", "env": {"time": "night", "crowd": ["#d8262c", "#f2c230", "#2a4fa8"]}, "lighting": "night",
+      "narration": "Rico walked onto the pitch and spotted his old rival waiting near the halfway line.",
+      "actors": [
+        {"id": "rico_mendoza", "x": -0.05, "z": 0.1, "expr": "happy", "actions": [{"at": 0, "do": "walk", "to": {"x": 0.36}}, {"at": "w:spotted", "do": "wave", "dur": 1.6}]},
+        {"id": "marco_silva", "x": 0.7, "z": 0.12, "dir": "left", "expr": "neutral", "exprs": [{"at": "w:rival", "expr": "smug"}], "action": "arms_crossed"}
+      ],
+      "props": [{"type": "ball", "x": 0.58, "z": 0.05}],
+      "camera": {"shot": "wide", "move": "pan_right"}
+    },
+    { "id": "s002", "location": "stadium", "env": {"view": "crowd"}, "lighting": "night", "transition": "whip",
+      "lines": [{"speaker": "marco_silva", "text": "You came back? I thought you retired!"}, {"speaker": "rico_mendoza", "text": "Retired? I am just getting started."}],
+      "actors": [
+        {"id": "rico_mendoza", "x": 0.34, "z": 0.05, "dir": "right", "expr": "determined", "look": "marco_silva"},
+        {"id": "marco_silva", "x": 0.66, "z": 0.05, "dir": "left", "expr": "laughing", "exprs": [{"at": "seg:1", "expr": "surprised"}], "look": "rico_mendoza"}
+      ],
+      "camera": {"keys": [{"at": 0, "shot": "closeup", "focus": "marco_silva", "move": "push_in"}, {"at": "seg:1", "shot": "closeup", "focus": "rico_mendoza", "move": "push_in"}]},
+      "fx": [{"at": "w:Retired", "type": "exclaim", "target": "marco_silva"}]
+    },
+    { "id": "s003", "location": "stadium", "lighting": "night", "transition": "cut",
+      "narration": "Then he struck the ball so hard the whole stadium went silent.",
+      "actors": [
+        {"id": "rico_mendoza", "x": 0.3, "z": 0.1, "dir": "right", "expr": "determined", "actions": [{"at": "w:struck-0.45", "do": "kick", "dur": 1.2}], "exprs": [{"at": "w:silent", "expr": "excited"}]},
+        {"id": "marco_silva", "x": 0.78, "z": 0.3, "dir": "left", "expr": "neutral", "exprs": [{"at": "w:hard", "expr": "shocked"}], "actions": [{"at": "w:hard", "do": "react", "dur": 1.2}, {"at": "w:silent", "do": "hands_on_head"}]}
+      ],
+      "props": [{"type": "ball", "x": 0.37, "z": 0.08, "anim": {"type": "kick", "at": "w:struck", "dur": 0.7, "to": {"x": 1.3, "z": 0.6}, "height": 380}}],
+      "camera": {"shot": "full", "focus": "rico_mendoza", "move": "push_in"},
+      "fx": [{"at": "w:struck", "type": "punch"}, {"at": "w:struck", "type": "burst", "x": 0.42, "y": 0.8, "size": 0.7}, {"at": "w:silent", "type": "speedlines"}]
+    }
+  ]
+}

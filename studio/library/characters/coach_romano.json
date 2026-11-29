@@ -1,0 +1,49 @@
+{
+ "name": "Coach Romano",
+ "role": "manager",
+ "voice": "bm_lewis",
+ "skin": "light",
+ "head": {
+  "w": 1.02,
+  "h": 1.06,
+  "jaw": 0.82
+ },
+ "hair": {
+  "style": "bald",
+  "color": "grey",
+  "sides": true
+ },
+ "beard": {
+  "style": "full",
+  "color": "grey"
+ },
+ "nose": {
+  "type": "long"
+ },
+ "features": {
+  "wrinkles": true
+ },
+ "outfit": {
+  "type": "suit",
+  "jacket": "#2c2f3a",
+  "tie": "#a3192d",
+  "trousers": "#2c2f3a"
+ },
+ "variants": {
+  "coat": {
+   "outfit": {
+    "type": "coat",
+    "jacket": "#1f2230",
+    "scarf": "#a3192d"
+   }
+  },
+  "tracksuit": {
+   "outfit": {
+    "type": "tracksuit",
+    "top": "#1d2a6b",
+    "trousers": "#1d2a6b"
+   }
+  }
+ },
+ "id": "coach_romano"
+}

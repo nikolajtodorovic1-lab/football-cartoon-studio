@@ -1,0 +1,23 @@
+{
+ "name": "Elena",
+ "role": "mother",
+ "voice": "af_heart",
+ "skin": "light",
+ "hair": {
+  "style": "ponytail",
+  "color": "darkbrown"
+ },
+ "head": {
+  "w": 0.94,
+  "jaw": 0.7
+ },
+ "features": {
+  "cheekLines": false
+ },
+ "outfit": {
+  "type": "casual",
+  "top": "#c4503d",
+  "trousers": "#2b2f3a"
+ },
+ "id": "mum_elena"
+}

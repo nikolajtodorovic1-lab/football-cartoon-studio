@@ -1,0 +1,70 @@
+{
+ "name": "Ivan Petrov",
+ "role": "goalkeeper",
+ "voice": "am_fenrir",
+ "skin": "pale",
+ "hair": {
+  "style": "buzz",
+  "color": "blonde"
+ },
+ "head": {
+  "w": 1.04,
+  "jaw": 0.9
+ },
+ "build": {
+  "height": 1.05
+ },
+ "outfit": {
+  "type": "keeper",
+  "shirt": "#3fb54a",
+  "shirt2": "#2a8a36",
+  "pattern": "hoops",
+  "sleeve": "#3fb54a",
+  "shorts": "#1b1b1f",
+  "socks": "#3fb54a",
+  "number": 1,
+  "gloves": "#f2f2f2"
+ },
+ "id": "ivan_keeper",
+ "variants": {
+  "casual": {
+   "outfit": {
+    "type": "casual",
+    "top": "#3a4a5f",
+    "trousers": "#2b2f3a",
+    "shoes": "#e8e8e8"
+   }
+  },
+  "kid": {
+   "build": {
+    "height": 0.7,
+    "width": 0.85,
+    "head": 1.12
+   },
+   "outfit": {
+    "type": "keeper",
+    "shirt": "#f2c230",
+    "shirt2": "#e0a020",
+    "pattern": "plain",
+    "sleeve": "#f2c230",
+    "shorts": "#1b1b1f",
+    "socks": "#f2c230",
+    "number": 1,
+    "gloves": "#ffffff"
+   }
+  },
+  "grunwald": {
+   "outfit": {
+    "type": "keeper",
+    "shirt": "#1b1b1f",
+    "shirt2": "#c8102e",
+    "pattern": "band",
+    "sleeve": "#1b1b1f",
+    "shorts": "#1b1b1f",
+    "socks": "#1b1b1f",
+    "number": 1,
+    "gloves": "#f2f2f2"
+   }
+  }
+ }
+}

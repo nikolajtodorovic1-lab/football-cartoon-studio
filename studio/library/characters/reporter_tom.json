@@ -1,0 +1,23 @@
+{
+ "name": "Tom Reyes",
+ "role": "reporter",
+ "voice": "am_adam",
+ "skin": "tan",
+ "hair": {
+  "style": "curly",
+  "color": "darkbrown"
+ },
+ "beard": {
+  "style": "short",
+  "color": "darkbrown"
+ },
+ "accessories": [
+  "lanyard"
+ ],
+ "outfit": {
+  "type": "casual",
+  "top": "#e9e330",
+  "trousers": "#2b2f3a"
+ },
+ "id": "reporter_tom"
+}

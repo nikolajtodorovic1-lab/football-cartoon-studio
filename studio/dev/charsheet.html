@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Anton;src:url(../engine/fonts/Anton-Regular.ttf)}body{margin:0}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="../engine/core.js"></script><script src="../engine/character.js"></script><script src="../engine/expressions.js"></script><script src="../engine/actions.js"></script>
+<script>
+window.drawSheet = async (mode) => {
+  await document.fonts.load('40px Anton');
+  const ctx = document.getElementById('c').getContext('2d');
+  const g = ctx.createLinearGradient(0,0,0,1080); g.addColorStop(0,'#8fc9f0'); g.addColorStop(.62,'#cfe9f7'); g.addColorStop(.62,'#4f9a3c'); g.addColorStop(1,'#3d7f2e');
+  ctx.fillStyle = g; ctx.fillRect(0,0,1920,1080);
+  const C = FCS.Character;
+  const chars = [
+    {id:'a', skin:'tan', hair:{style:'curly',color:'black',highlight:'blonde'}, outfit:{type:'kit',shirt:'#d8262c',shirt2:'#f2c230',shorts:'#1d2a6b',socks:'#d8262c',number:19}},
+    {id:'b', skin:'deep', hair:{style:'short',color:'black'}, outfit:{type:'kit',shirt:'#f4f4f4',shorts:'#f4f4f4',socks:'#f4f4f4',trim:'#1d2a6b',number:2,numberColor:'#1d2a6b'}},
+    {id:'c', skin:'light', hair:{style:'long',color:'brown',headband:'#222'}, beard:{style:'stubble'}, outfit:{type:'kit',shirt:'#2a4fa8',shirt2:'#a3192d',pattern:'stripes',shorts:'#1d2a6b',socks:'#1d2a6b',number:10}},
+    {id:'d', skin:'pale', hair:{style:'fade',color:'lightbrown'}, beard:{style:'full'}, outfit:{type:'kit',shirt:'#ffffff',shorts:'#1d2a6b',socks:'#ffffff',number:3,numberColor:'#1d2a6b'}},
+    {id:'e', skin:'light', hair:{style:'bald',color:'grey'}, beard:{style:'full',color:'darkbrown'}, nose:{type:'long'}, outfit:{type:'suit',jacket:'#2c2f3a',tie:'#b02a2a',trousers:'#2c2f3a'}},
+    {id:'f', skin:'olive', hair:{style:'slick',color:'black'}, outfit:{type:'tracksuit',top:'#1e3d8f',trousers:'#1e3d8f'}},
+  ];
+  const exprs = mode === 'expr' ? FCS.Expr.names : null;
+  if (mode === 'expr') {
+    const c = C.normalize(chars[2]);
+    exprs.forEach((e, i) => { const col = i % 9, row = Math.floor(i / 9);
+      const P = Object.assign({}, FCS.Actions.BASE_POSE, { x: 96 + col * 212, y: row * 345 + 175 + 480 * 1.05, s: 1.05, dir: 1, front: (i%3===0)? 1 : 0, look:[.5,0], time:1 });
+      ctx.save(); ctx.beginPath(); ctx.rect(col*212, row*345, 212, 345); ctx.clip();
+      C.draw(ctx, c, P, FCS.Expr.get(e), 0); ctx.restore();
+      FCS.text(ctx, e, 106 + col * 212, 330 + row * 345 + 0, 22, '#fff', '#000', 5, 'Anton'); });
+    return;
+  }
+  const poses = ['idle','walk','run','talk','point','wave','celebrate','react'];
+  chars.forEach((c0, i) => {
+    const c = C.normalize(c0);
+    const act = mode === 'poses' ? poses[i % poses.length] : 'idle';
+    const P = Object.assign({}, FCS.Actions.BASE_POSE, FCS.Actions.A[act](.7, 2, {t:.7, seed:i, dist: 140}), { x: 190 + i * 300, y: 980, s: 1.25, dir: i % 2 ? -1 : 1, front: i===4 ? .5 : 0, time: 1 });
+    const ex = ['happy','surprised','neutral','angry','laughing','confused'][i];
+    C.draw(ctx, c, P, FCS.Expr.get(ex), 0);
+  });
+};
+</script></body></html>
