@@ -27,7 +27,7 @@ LOCATIONS = [  # (regex, location, env)
     (r'press conference|journalists|reporters|microphones|the media|interview', 'press_room', {}),
     (r'dressing room|locker room|half-?time|team talk', 'locker_room', {}),
     (r'hospital|surgery|doctor|ligament|operation|injur', 'hospital', {}),
-    (r'airport|flight|flew|plane|landed', 'airport', {}),
+    (r'airport|\bflights?\b|\bflew (to|home|back|out|in|over)\b|\b(boarded|caught) (a|the) (plane|flight)|\bplane\b|landed (in|at) (?!the mud|the grass|on)', 'airport', {}),
     (r'contract|signed|signature|negotiat|transfer fee|offer|deal', 'office', {}),
     (r'ballon|award|gala|ceremony|golden ball|best player in the world', 'stage', {}),
     (r'pundit|tv studio|on television|news anchor|debate', 'tv_studio', {}),
@@ -35,8 +35,8 @@ LOCATIONS = [  # (regex, location, env)
     (r'restaurant|dinner|lunch|meal', 'restaurant', {}),
     (r'hotel', 'hotel', {}),
     (r'train(ed|ing)|practi[cs]e|drills|academy|extra hours', 'training', {}),
-    (r'streets?|neighbou?rhood|barrio|town|alley', 'street', {}),
-    (r'kid|boy|child|young|little|age of|years old|backyard|park|dirt', 'park', {}),
+    (r'\bstreets?\b|neighbou?rhood|barrio|\balley\b|walked home|outside the', 'street', {}),
+    (r'\b(kid|boy|child|little)\b|age of|years old|backyard|\bpark\b|field of dirt|dirt field|dusty field', 'park', {}),
     (r'home|house|family|kitchen|bedroom|sofa|living room|watched on tv', 'home', {}),
     (r'final|stadium|match|game|scored|goal|fans|crowd|kick-?off|whistle|minute|pitch|derby|league|cup|debut|penalt', 'stadium', {}),
 ]
@@ -61,6 +61,8 @@ def parse(script):
         if line.startswith('#'):
             name = line.strip('# ').lower(); cur = {'act': ACT_ALIASES.get(name, re.sub(r'\W+', '_', name)), 'title': line.strip('# '), 'items': []}; acts.append(cur); continue
         if cur is None: cur = {'act': 'hook', 'title': 'Hook', 'items': []}; acts.append(cur)
+        if line.startswith('@'):   # shot-list line: starts a scene that Claude/the author directed
+            cur['items'].append(('shot', None, parse_shot(line[1:]))); continue
         d = re.match(r'^([A-Z][A-Za-z_ ]{1,20}):\s*["“]?(.+?)["”]?$', line)
         if d and d.group(1).lower().replace(' ', '_') in set(DEFAULT_CAST) | set(meta.get('CAST', '').lower().replace(' ', '').replace('=', ',').split(',')):
             cur['items'].append(('dialogue', d.group(1).lower().replace(' ', '_'), d.group(2)))
@@ -72,6 +74,28 @@ def parse(script):
 def has(rx, text): return re.search(rx, text, re.I) is not None
 
 
+LOCATION_NAMES = {'stadium', 'training', 'park', 'locker_room', 'press_room', 'home', 'street', 'restaurant', 'airport', 'hotel', 'office', 'stage', 'hospital', 'tv_studio', 'sky', 'flat', 'desk', 'bus',
+                  'pitch', 'training_ground', 'locker', 'dressing_room', 'press', 'press_conference', 'living_room', 'house', 'city', 'cafe', 'hotel_room', 'awards', 'ceremony', 'studio', 'backyard', 'youth'}
+MODIFIERS = {'night': ('time', 'night'), 'day': ('time', 'day'), 'sunset': ('time', 'sunset'), 'evening': ('time', 'night'),
+             'crowd': ('view', 'crowd'), 'goal': ('view', 'goal'), 'tunnel': ('view', 'tunnel'), 'pitch': ('view', 'pitch')}
+
+
+def parse_shot(spec):
+    """'stadium night goal | hero, rival | Okafor shoots left, Ivan dives and saves'  ->  dict"""
+    parts = [p.strip() for p in spec.split('|')]
+    where = parts[0].lower().split() if parts and parts[0] else []
+    shot = {'location': None, 'env': {}, 'kid': False, 'cast': [], 'intent': parts[2] if len(parts) > 2 else (parts[1] if len(parts) == 2 and not ',' in parts[1] and len(parts[1].split()) > 3 else '')}
+    for w in where:
+        if w in LOCATION_NAMES and not shot['location']: shot['location'] = w
+        elif w in MODIFIERS: k, v = MODIFIERS[w]; shot['env'][k] = v
+        elif w in ('kid', 'child', 'young'): shot['kid'] = True
+        elif w in ('adult', 'grown'): shot['kid'] = False
+        else: shot.setdefault('unknown', []).append(w)
+    if len(parts) > 1 and shot['intent'] != parts[1]:
+        shot['cast'] = [c.strip() for c in parts[1].split(',') if c.strip()]
+    return shot
+
+
 def run(script_path, story_dir, cast=None):
     meta, acts = parse(open(script_path, encoding='utf8').read())
     roles = dict(DEFAULT_CAST)
@@ -81,30 +105,38 @@ def run(script_path, story_dir, cast=None):
     hero = roles['hero']
     scenes, idx, last_loc, loc_run = [], 0, None, 0
     era_child = False
+    undirected, bad_cast, bad_words = [], [], []
     AGES = {w: i for i, w in enumerate('zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split())}
     for ai, act in enumerate(acts):
         # group items into scenes
-        groups, cur, words = [], [], 0
+        groups, specs, cur, words, spec = [], [], [], 0, None
         for it in act['items']:
+            if it[0] == 'shot':     # a shot-list line always starts a new scene and directs it
+                if cur: groups.append(cur); specs.append(spec)
+                cur, words, spec = [], 0, it[2]; continue
             n = len(it[2].split())
-            if cur and (act['act'] == 'hook' or words + n > 30 or (words >= 13) or (it[0] == 'dialogue' and len(cur) >= 2) or (it[0] == 'narration' and cur[-1][0] == 'dialogue')):
-                groups.append(cur); cur, words = [], 0
+            if cur and spec is None and (act['act'] == 'hook' or words + n > 30 or (words >= 13) or (it[0] == 'dialogue' and len(cur) >= 2) or (it[0] == 'narration' and cur[-1][0] == 'dialogue')):
+                groups.append(cur); specs.append(spec); cur, words = [], 0
             cur.append(it); words += n
-        if cur: groups.append(cur)
+        if cur: groups.append(cur); specs.append(spec)
         for gi, g in enumerate(groups):
             idx += 1
-            text = ' '.join(x[2] for x in g); low = text.lower()
+            spec = specs[gi]
+            if spec is None: undirected.append(f's{idx:03d}')
+            intent = (spec or {}).get('intent', '')
+            text = ' '.join(x[2] for x in g); low = (text + ' ' + intent).lower()   # the intent line drives actions too
             # location and era come from the narration only: dialogue words must not move the scene
             nlow = (' '.join(x[2] for x in g if x[0] == 'narration') or text).lower()
             first = g[0][2].lower() if (act['act'] == 'hook' and gi == 0) else nlow   # the hook opens where its first sentence is
             # location (keep the previous one when nothing in the text says otherwise; avoid long runs of one place)
             has_narr = any(x[0] == 'narration' for x in g)
             loc = next((L for rx, L, _ in LOCATIONS if has(rx, first)), None) if has_narr else last_loc
-            if loc == 'park' and act['act'] not in ('hook', 'intro', 'background') and not has(r'field of dirt|dirt field|dusty field|little kid', nlow): loc = None   # "the kid from nowhere" is not a childhood scene; a callback to the dirt field is
+            if spec and spec.get('location'): loc = spec['location']
+            elif loc == 'park' and act['act'] not in ('hook', 'intro', 'background') and not has(r'field of dirt|dirt field|dusty field|little kid', nlow): loc = None   # "the kid from nowhere" is not a childhood scene; a callback to the dirt field is
             if loc is None: loc = last_loc or ('stadium' if act['act'] in ('hook', 'climax') else 'street')
             loc_run = loc_run + 1 if loc == last_loc else 1
             stadium_view = None
-            if loc_run > 3 and loc == 'stadium' and not has(r'goal|scor|final|trophy|champion|celebrat|lifted', low):
+            if not spec and loc_run > 3 and loc == 'stadium' and not has(r'goal|scor|final|trophy|champion|celebrat|lifted', low):
                 stadium_view = 'tunnel' if idx % 2 else 'crowd'   # vary the angle, stay in the same place
             last_loc = loc
             # childhood continuity: an age cue sets the era until a later age or a time jump changes it
@@ -114,22 +146,40 @@ def run(script_path, story_dir, cast=None):
                 if a_: era_child = a_ <= 15
             if has(r'years later|professional|debut|signed|grew into', nlow) or act['act'] not in ('hook', 'intro', 'background'): era_child = False
             child = era_child or (act['act'] in ('intro', 'background') and has(r'\b(kid|boy|child|little)\b', nlow) and not has(r'skinny kid from', nlow))
+            if spec: child = era_child = bool(spec.get('kid'))   # the shot list decides the era
             night = has(r'night|evening|under the lights|final', low)
             sad = has(r'cry|cried|tears|heartbr|devastat|lost|defeat|lonely|alone|rejected|sad|dark', low)
-            # cast
-            present = [hero]
-            for role, rx in ROLE_WORDS.items():
-                if has(rx, low) and roles.get(role) in lib and roles[role] not in present: present.append(roles[role])
-            for x in g:
-                if x[0] == 'dialogue' and roles.get(x[1]) in lib and roles[x[1]] not in present: present.append(roles[x[1]])
-            if loc == 'press_room' and roles['reporter'] not in present and roles['reporter'] in lib: present.append(roles['reporter'])
-            present = present[:3]
+            # cast: the shot list names it; otherwise guess from the words
+            variants = {}
+            if spec and spec.get('cast'):
+                present = []
+                for c in spec['cast']:
+                    name, _, var = c.partition(':')
+                    cid = roles.get(name.strip().lower(), name.strip())
+                    if cid not in lib: bad_cast.append(f's{idx:03d}: "{name.strip()}"'); continue
+                    if cid not in present: present.append(cid)
+                    if var: variants[cid] = var.strip()
+                if not present: present = [hero]
+                for x in g:   # a speaker must be on screen to lip-sync
+                    if x[0] == 'dialogue' and roles.get(x[1]) in lib and roles[x[1]] not in present: present.append(roles[x[1]])
+                present = present[:4]
+                hero_here = hero in present
+            else:
+                present = [hero]
+                for role, rx in ROLE_WORDS.items():
+                    if has(rx, low) and roles.get(role) in lib and roles[role] not in present: present.append(roles[role])
+                for x in g:
+                    if x[0] == 'dialogue' and roles.get(x[1]) in lib and roles[x[1]] not in present: present.append(roles[x[1]])
+                if loc == 'press_room' and roles['reporter'] not in present and roles['reporter'] in lib: present.append(roles['reporter'])
+                present = present[:3]
+                hero_here = True
             n = len(present)
             actors = []
             for k, cid in enumerate(present):
                 a = {'id': cid, 'x': round(.5 if n == 1 else (.3 + .4 * k / (n - 1)), 2), 'z': .08 + .06 * (k % 2)}
                 a['dir'] = 'right' if a['x'] < .5 else 'left' if n > 1 else ('right' if idx % 2 else 'left')
-                if cid == hero and child and 'kid' in (lib[cid].get('variants') or {}): a['variant'] = 'kid'
+                if cid in variants: a['variant'] = variants[cid]
+                elif cid == hero and child and 'kid' in (lib[cid].get('variants') or {}): a['variant'] = 'kid'
                 elif loc in ('home', 'street', 'restaurant', 'hotel', 'airport', 'office', 'stage', 'tv_studio', 'hospital', 'press_room') and cid == hero and not child and 'casual' in (lib[cid].get('variants') or {}) and loc not in ('press_room', 'stage'):
                     a['variant'] = 'casual'
                 if n > 1: a['look'] = present[1] if k == 0 else present[0]
@@ -141,9 +191,11 @@ def run(script_path, story_dir, cast=None):
             first_word = lambda rx: next((w for w in re.findall(r"[A-Za-z0-9']+", text) if re.match(rx, w, re.I)), None)
             def at_word(rx, off=0.0):
                 w = first_word(rx); return (f'w:{w}' + (f'{off:+.2f}' if off else '')) if w else None
-            hero_keeper = ((lib.get(hero) or {}).get('outfit') or {}).get('type') == 'keeper'
+            hero_keeper = ((lib.get(H['id']) or {}).get('outfit') or {}).get('type') == 'keeper'
             striker = roles.get('rival') if roles.get('rival') in lib else roles.get('teammate')
-            if hero_keeper and loc in ('stadium', 'park', 'training') and has(r'sav(e|ed|es|ing)|dived|diving|flying|stopped|penalt|slipped|through his hands|scor|goal', low):
+            if spec and spec.get('cast') and striker not in present: striker = None   # the shot list decides who is there
+            # only an explicit save/dive/fumble makes a keeper scene, not every sentence that mentions a goal
+            if hero_keeper and loc in ('stadium', 'park', 'training') and has(r'\bsav(e|ed|es|ing)\b|\bdiv(e|ed|es|ing)\b|flying|\bstopped\b|slipped|through his hands|fumbl', low):
                 # keeper scenes: a striker shoots, the hero dives (or fumbles)
                 w = at_word(r'(sav|dive|dived|flying|stopp|shot|slipped|goal|scor|penalt)') or 1.2
                 H.update({'x': .68, 'dir': 'left', 'z': .2}); actors[:] = [H] + [a for a in actors[1:] if a['id'] != striker][:1]
@@ -227,7 +279,13 @@ def run(script_path, story_dir, cast=None):
             sc = {'id': f's{idx:03d}', 'act': act['act'], 'lines': lines, 'location': loc, 'env': {'time': 'night'} if night and loc in ('stadium', 'street', 'home', 'hotel') else {},
                   'lighting': 'night' if night and loc in ('stadium', 'street') else 'dramatic' if sad else 'warm' if child else ('indoor' if loc in ('home', 'restaurant', 'hotel', 'office') else 'day'),
                   'actors': actors, 'camera': cam}
-            if loc == 'stadium' and not props and (stadium_view or idx % 3 == 0): sc['env']['view'] = stadium_view or 'crowd'
+            if loc == 'stadium' and not props and (stadium_view or idx % 3 == 0) and not (spec and spec['env'].get('view')): sc['env']['view'] = stadium_view or 'crowd'
+            if spec:
+                sc['env'].update(spec['env'])
+                if spec['env'].get('time') == 'night' and loc in ('stadium', 'street'): sc['lighting'] = 'night'
+                elif spec['env'].get('time') == 'sunset': sc['lighting'] = 'sunset' if not child else 'warm'
+                if intent: sc['intent'] = intent
+                if spec.get('unknown'): bad_words.append(f"s{idx:03d}: {' '.join(spec['unknown'])}")
             if props: sc['props'] = props
             if fx: sc['fx'] = fx
             if ovs: sc['overlays'] = ovs
@@ -243,8 +301,13 @@ def run(script_path, story_dir, cast=None):
              '_autoboard': 'generated by tools/autoboard.py from ' + os.path.basename(script_path) + ' - refine freely'}
     out = os.path.join(story_dir, 'story.json')
     json.dump(story, open(out, 'w', encoding='utf8'), indent=1, ensure_ascii=False)
-    words = sum(len(x[2].split()) for a in acts for x in a['items'])
-    print(f'autoboard: {len(acts)} acts, {len(scenes)} scenes, {words} words (~{words / 150:.1f} min of voice) -> {out}')
+    words = sum(len(x[2].split()) for a in acts for x in a['items'] if x[0] != 'shot')
+    print(f'autoboard: {len(acts)} acts, {len(scenes)} scenes, {words} words (~{words / 150:.1f} min of voice), '
+          f'{len(scenes) - len(undirected)} directed by shot-list lines -> {out}')
+    if undirected:
+        print(f'  {len(undirected)} scenes had no "@" shot line, so location and cast were GUESSED from keywords: {", ".join(undirected[:12])}{" ..." if len(undirected) > 12 else ""}')
+    if bad_cast: print('  unknown cast (not a role or library character, skipped): ' + '; '.join(bad_cast))
+    if bad_words: print('  unknown words in "@" lines (not a location or modifier): ' + '; '.join(bad_words))
     return story
 
 

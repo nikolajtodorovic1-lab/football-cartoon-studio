@@ -6,8 +6,8 @@ description: Makes a 5 to 7 minute animated 2D football cartoon story for YouTub
 # /football-story
 
 ```
- idea ─► script.txt ─► story.json (storyboard) ─► voice + word timings ─► timeline ─► scenes ─► mix ─► MP4 ─► QC
-           you write     autoboard + you refine     fcs voice              fcs timeline  fcs render  fcs mix  fcs final  fcs qc
+ idea ─► script.txt + "@" shot lines ─► story.json ─► lint ─► review stills ─► voice ─► timeline ─► render ─► mix ─► MP4 ─► QC
+           you write (direct every scene)   fcs autoboard  fcs lint  fcs review     fcs voice  fcs timeline fcs render fcs mix  fcs final  fcs qc
 ```
 The engine lives in `studio/` at the repo root (this skill's folder is `skills/football-story`, so the repo root is two levels up).
 Everything runs through `fcs.cmd` on Windows (PowerShell): `.\fcs.cmd <command> <story>`; a story is a folder in `stories/`.
@@ -18,8 +18,17 @@ First use on a machine: `powershell -ExecutionPolicy Bypass -File setup.ps1`, th
 2. **Facts.** For real events, check names, dates, scores and quotes; hedge anything uncertain ("reportedly"). Never invent quotes and present them as real - dialogue in a cartoon is dramatised, so keep it plausible and in character.
 3. **Script** → `stories/<name>/script.txt` (format below). 850-1000 words of narration + dialogue gives 5.5-7 min with the default pacing (Kokoro speaks ~165 wpm; scenes add ~0.7 s of air each). Structure: `# Hook` (0-15 s: the most dramatic moment, a question) → `# Introduction` → `# Background` → `# Development` → `# Conflict` → `# Turning point` → `# Climax` → `# Conclusion`. One idea per sentence, concrete visual verbs (scored, signed, cried, ran, lifted, shook hands) - the storyboarder turns verbs into animation. Show the script to the user before rendering when they are around.
 4. **Cast.** Reuse `studio/library/characters/*.json` (17 original characters with kid/casual/suit/coach variants). New or real people: add `stories/<name>/characters/<id>.json` - same schema (see `docs/football-studio/CHARACTERS.md`): skin, head shape, hair style/colour/highlight, beard, brows, nose, eyes, build, outfit (`kit` with a team from `library/teams.json`, `suit`, `casual`, `tracksuit`, `coat`, `keeper`), number, shirtName, voice, variants. One file per person = the same face in every scene.
-5. **Storyboard.** `.\fcs.cmd autoboard stories/<name>/script.txt <name>` writes `story.json` (scenes with location, cast, actions, expressions, props, camera, fx, overlays, transitions). Then **refine by hand**: the hook, every goal, the climax and the ending deserve directed scenes (see the format and `stories/pilot_rico/story.json`, a fully hand-directed example). Check variety: no location more than 3 scenes running, alternate wide / medium / closeup, a camera move in every scene, characters react (`exprs`, `react`, `fx`) on the words that matter.
-6. **Preview cheaply.** `.\fcs.cmd timeline <name> --silent` then `.\fcs.cmd stills <name> s001@50%,s012@30%` (or `all`) → `stories/<name>/previews/`. Look at them: faces visible, nobody cut off, the action readable, the style consistent.
+5. **Direct every scene with a shot line** (the method of `/stick-figure`: each shot is chosen from the *meaning* of its line, never from keywords). In `script.txt`, put one `@` line above the sentences of each scene:
+   `@ <location> [night|day|sunset] [crowd|goal|tunnel] [kid] | <cast> | <intent: what we SEE, one sentence>`
+   e.g. `@ park sunset kid | hero:kid | little Ivan dives in the mud and laughs` above "Then he dived for his first save, landed in the mud, and laughed."
+   - **Location** = where the words say this moment happens. A place changes only when the story moves there. Keep one world per chapter.
+   - **Cast** = roles (hero, rival, coach, dad, mum, agent, reporter, president, keeper, fan, teammate, referee, captain) or character ids, `role:variant` for a variant (`hero:kid`, `hero:suit`). Speakers must be in it.
+   - **Intent** in visual verbs (shoots, dives, saves, signs, cries, lifts the trophy, shakes hands) - autoboard turns them into actions, so write the action you want to see.
+   - **A new idea gets a new setup**: change place, angle, cast or action from the previous scene. The hook starts in action on frame 1.
+   Then `.\fcs.cmd autoboard stories/<name>/script.txt <name>` → `story.json`. It obeys every `@` line for location, era and cast, and fills in timing, camera variety, effects and sounds. Scenes without an `@` line are *guessed* from keywords and listed in its output - add lines for them. Hand-edit `story.json` for anything special (see the format below and `stories/pilot_rico/story.json`, fully hand-directed).
+6. **Check before spending render time.**
+   - `.\fcs.cmd lint <name>`: flags places the lines don't support, the same setup 3× in a row (or 5× overall), a kid/adult mix-up, scenes where nobody reacts, a hook without action, speakers not on screen. Fix every WARN or decide it is intended.
+   - `.\fcs.cmd review <name>` (makes a silent timeline if needed): stills of the hook, every key action, the climax, each new chapter and the ending → `previews/review_sheet.jpg`. **Look at it** - faces visible, nobody cut off, the action readable, the right place and age - and fix what is wrong before going on. `.\fcs.cmd stills <name> s012@30%` for any other moment.
 7. **Voice.** `.\fcs.cmd voice <name>` (Kokoro, local, per-line cache; `--engine sapi` uses the built-in Windows voices). Then `.\fcs.cmd timeline <name>` puts every scene on the real voice clock and resolves word times.
 8. **Render + mix + final.** `.\fcs.cmd render <name>` (parallel, cached per scene, NVENC when present), `.\fcs.cmd mix <name>`, `.\fcs.cmd final <name>` → `output/<name>.mp4` + `.srt`. Or all at once: `.\fcs.cmd build <name>`.
 9. **QC.** `.\fcs.cmd qc <name>` → `build/qc_report.md` + `build/contact_sheet.jpg`. Read both. Fix failures, then `.\fcs.cmd render <name> --only s014,s022` and `.\fcs.cmd final <name>` (only the changed scenes re-render). Never hand over a video with QC failures without saying so.
@@ -32,9 +41,13 @@ CAST: hero=rico_mendoza, rival=marco_silva, coach=coach_romano, dad=dad_carlos, 
 MUSIC: epic            (epic | upbeat | tense | sad | triumph | mystery | calm)
 VOICE: am_michael      (narrator voice)
 # Hook
+@ stadium night | hero, rival | Rico stands over the ball, the crowd roaring behind him
 Narration sentence. Another sentence.
-COACH: Dialogue is ROLE: text - spoken in that character's own voice, with lip sync.
+@ home night kid | hero:kid, dad | dad comes home tired and asks Rico about practice
+His father worked two jobs.
+DAD: Dialogue is ROLE: text - spoken in that character's own voice, with lip sync.
 ```
+Every scene starts at an `@` line and runs until the next `@` line or `# Section`.
 Roles: hero, rival, coach, dad, mum, agent, reporter, president, keeper, fan, teammate, referee, captain.
 
 ## story.json scene format (all times can be seconds or word-synced)

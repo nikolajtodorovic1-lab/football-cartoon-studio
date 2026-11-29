@@ -6,7 +6,9 @@
   fcs catalog                         list locations, actions, expressions, props, fx, overlays, shots, moves
   fcs voice <story> [--engine sapi]   voice every line (cached per line) + word timings
   fcs timeline <story> [--silent]     lay out scenes on the voice clock (silent = estimate, no audio needed)
+  fcs lint <story>                    story sense: places the words support, repeated setups, eras, reactions
   fcs validate <story>                check every name a scene uses exists
+  fcs review <story>                  stills of the key moments (hook, actions, climax, ending) on one sheet
   fcs stills <story> [s001@50%,...]   render still frames to stories/<story>/previews/
   fcs render <story> [--only s003,s007] [--force] [--workers 6] [--encoder nvenc|x264]
   fcs mix <story>                     voice + sound effects + music -> build/mix.wav (+ subtitles.srt)
@@ -129,6 +131,43 @@ def concat_and_mux(sd):
     return out
 
 
+KEY_ACTIONS = {'kick', 'shoot', 'save', 'celebrate', 'lift_trophy', 'header', 'slide_tackle', 'injured', 'react', 'shocked', 'cry', 'shake_hands', 'hug'}
+
+
+def review(sd, tl):
+    """the original skill's rule: look at stills of the busiest moments before the full render"""
+    import glob
+    if not os.path.exists(tl):
+        import timeline; timeline.build(sd, silent=not os.path.exists(os.path.join(sd, 'audio', 'manifest.json')))
+    T = json.load(open(tl, encoding='utf8')); sc = T['scenes']
+    pick = []
+    def want(i, k, why):
+        if 0 <= i < len(sc) and sc[i]['id'] not in [p[0] for p in pick]: pick.append((sc[i]['id'], k, why))
+    want(0, .3, 'hook'); want(1, .5, 'hook')
+    for i, s in enumerate(sc):
+        acts = [x for a in s.get('actors', []) for x in a.get('actions', []) if x.get('do') in KEY_ACTIONS]
+        base = [a.get('action') for a in s.get('actors', [])]
+        if acts:
+            t = min(float(acts[0].get('at', 0) or 0) + .5, s['dur'] - .1); want(i, t / s['dur'], acts[0]['do'])
+        elif any((b.get('do') if isinstance(b, dict) else b) in KEY_ACTIONS for b in base): want(i, .5, 'action')
+        elif s.get('act') == 'climax': want(i, .5, 'climax')
+        elif (i == 0 or s.get('act') != sc[i - 1].get('act')): want(i, .6, 'new chapter')
+    want(len(sc) - 1, .7, 'ending')
+    pick = pick[:24]
+    lst = ','.join(f'{p[0]}@{p[1] * 100:.0f}%' for p in pick)
+    out = os.path.join(sd, 'previews')
+    node(os.path.join(TOOLS, 'render.cjs'), 'stills', tl, out, lst)
+    items = []
+    for sid, k, why in pick:
+        f = sorted(glob.glob(os.path.join(out, sid + '_*.jpg')), key=os.path.getmtime)
+        s = next(x for x in sc if x['id'] == sid)
+        if f: items.append({'img': f[-1], 'label': sid, 'sub': f"{why} | {s.get('location')} | {(s.get('intent') or '')[:40]}", 'status': 'ok'})
+    ij = os.path.join(out, 'review_items.json'); json.dump(items, open(ij, 'w', encoding='utf8'))
+    sheet = os.path.join(out, 'review_sheet.jpg')
+    node(os.path.join(TOOLS, 'sheet.cjs'), ij, sheet, '4')
+    print(f'review: {len(items)} key moments -> {sheet}  (look at it before the full render)')
+
+
 def main(argv):
     if not argv or argv[0] in ('-h', '--help', 'help'): print(__doc__); return
     cmd, args = argv[0], argv[1:]
@@ -153,6 +192,11 @@ def main(argv):
         import timeline
         t, p = timeline.build(sd, bool(flag(args, 'silent'))); print(f"{len(t['scenes'])} scenes, {t['duration']:.1f} s ({t['duration'] / 60:.2f} min) -> {p}"); return
     if cmd == 'validate': node(os.path.join(TOOLS, 'render.cjs'), 'validate', tl); return
+    if cmd == 'lint':
+        import lint
+        ne, _ = lint.run(sd); sys.exit(1 if ne else 0)
+    if cmd == 'review':
+        review(sd, tl); return
     if cmd == 'stills':
         node(os.path.join(TOOLS, 'render.cjs'), 'stills', tl, os.path.join(sd, 'previews'), args[1] if len(args) > 1 and not args[1].startswith('--') else 'all'); return
     if cmd == 'render':
@@ -173,7 +217,7 @@ def main(argv):
         rep = qc.run(sd, os.path.join(REPO, 'output', slug + '.mp4')); sys.exit(1 if rep['failures'] else 0)
     if cmd == 'build':
         t0 = time.time(); preview = bool(flag(args, 'preview'))
-        steps = ([] if preview else [['voice']]) + [['timeline'] + (['--silent'] if preview else []), ['validate'], ['render'] + [a for a in args[1:] if a != '--preview'], ['mix'], ['final'], ['qc']]
+        steps = [['lint']] + ([] if preview else [['voice']]) + [['timeline'] + (['--silent'] if preview else []), ['validate'], ['render'] + [a for a in args[1:] if a != '--preview'], ['mix'], ['final'], ['qc']]
         for st in steps:
             print(f'\n=== {st[0]} ===', flush=True)
             r = subprocess.run([venv_py, os.path.abspath(__file__), st[0], sd] + st[1:])
