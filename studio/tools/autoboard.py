@@ -101,7 +101,7 @@ def run(script_path, story_dir, cast=None):
     roles = dict(DEFAULT_CAST)
     for pair in (meta.get('CAST') or cast or '').split(','):
         if '=' in pair: k, v = pair.split('=', 1); roles[k.strip().lower()] = v.strip()
-    lib = common.load_library()['characters']
+    lib = common.load_library(story_dir)['characters']   # story-local characters count too
     hero = roles['hero']
     scenes, idx, last_loc, loc_run = [], 0, None, 0
     era_child = False
@@ -212,10 +212,10 @@ def run(script_path, story_dir, cast=None):
                 fx += [{'at': w or 1.45, 'type': 'punch'}]
                 if has(r'goal|scor', low): fx.append({'at': (w + '+0.9') if w else 2.3, 'type': 'confetti' if act['act'] in ('climax', 'conclusion') else 'speedlines'})
                 H['exprs'] = [{'at': (w + '+0.6') if w else 2, 'expr': 'excited'}]
-            elif has(r'trophy|champions?|won the|lifted|title|medal|piled on|celebrat|singing', low) and not sad and not has(r'semi', low):
+            elif has(r'trophy|champions?|won the|lifted|title|medal|piled on|celebrat|singing' if not spec else r'trophy|lift(s|ed)? the|medal', low) and not sad and not has(r'semi', low):   # a directed scene lifts a trophy only when its intent says so
                 H.update({'action': 'lift_trophy', 'hold': {'N': 'trophy'}, 'expr': 'excited', 'x': .5, 'dir': 'camera'})
                 for o in actors[1:]: o['action'] = {'do': 'celebrate', 'style': 'arms_up'}; o['expr'] = 'excited'
-                fx.append({'at': .3, 'type': 'confetti', 'dur': 6}); loc = 'stage' if loc not in ('stadium',) else loc
+                fx.append({'at': .3, 'type': 'confetti', 'dur': 6}); loc = 'stage' if loc not in ('stadium',) and not (spec and spec.get('location')) else loc
             elif has(r'injur|pain|hurt|limp|knee|ligament', low):
                 H.update({'action': 'injured' if loc == 'stadium' else 'sad', 'expr': 'crying' if has(r'cry|tears', low) else 'scared'})
             elif has(r'signed|contract|signature', low):
